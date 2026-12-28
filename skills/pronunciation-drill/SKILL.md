@@ -9,6 +9,28 @@ Arabic speakers do not mispronounce English randomly. The errors
 are predictable, because Arabic lacks certain sounds. Teach the
 contrast, not just the word.
 
+## Curriculum gate — phonics in programme order (mandatory)
+
+Check [`curriculum/`](../../curriculum/README.md) first
+(`curriculum.yaml` is machine-readable): drill the sound the
+current sequence actually teaches, with words from that
+sequence's lexis theme.
+
+- 4PS *School* (Term 1): **/ʊ/ vs /uː/** (*book* vs *school*-type
+  words) and **/ð/** (*the, this, that*). A *this/that* drill
+  here recycles 3PS *My Playtime* demonstratives — good design.
+- 5PS *Jobs, Occupations and Hobbies* (Term 1): **/ŋ/**
+  (*sing, reading* — hobbies in *-ing* after *like/love/enjoy*)
+  and **/ʃ/ vs /dʒ/** (*she* vs *job*-type words).
+- 3PS phonics placement per sequence is allotment-level detail:
+  verify with your inspector's annual allotment rather than
+  inventing a phonics order. Alphabet work belongs to the opening
+  sequence, *My First English Class*.
+
+Sounds outside the current sequence (the error map below) are
+remedial work: fine when a teacher reports the error, but label
+them as recycling/remediation, not as this sequence's phonics.
+
 ## The classic Arabic-speaker error map
 
 | Trap | Wrong | Right | Why |

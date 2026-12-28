@@ -46,6 +46,39 @@ get a colleague.
 | [`teacher-content`](skills/teacher-content/SKILL.md) | Dialect Facebook posts, utility tips, captions — hooks without engagement bait |
 | [`exam-maker`](skills/exam-maker/SKILL.md) | BEM-style exams (20 pts, 3 parts) + answer key + marking grid |
 
+## The real curriculum, built in
+
+Skills are only as good as the programme they teach inside.
+[`curriculum/`](curriculum/README.md) encodes the actual
+Algerian primary English programme — sourced from the
+**Didactic Guide 2022** (Ministry of National Education / CNP)
+and teachers' annual allotments:
+
+- **3PS** — 1h30/week, 28 weeks, 42h/year, 4 weeks assessment/
+  remediation. Seven sequences from *My First English Class* to
+  *My Fancy Birthday*; grammar capped at imperatives, contracted
+  *to be / have*, Wh-questions.
+- **4PS** — *Family and Friends · School | Fun Time and Games ·
+  Food and Health | Animals*; present simple, *there is / are*,
+  possessive adjectives, plurals; phonics /ʊ/ vs /uː/, /ð/.
+- **5PS** — *Jobs, Occupations and Hobbies | Hometown /
+  Directions / Signs | Holidays and Travelling*; *like / love /
+  enjoy*, yes/no + Wh-questions; phonics /ŋ/, /ʃ/ vs /dʒ/.
+  (Some allotments add Food & Health / Animals in Term 3 —
+  flagged in the files, not hidden.)
+
+Every content skill (`lesson-plan-dz`, `exit-ticket`,
+`worksheet-maker`, `exam-maker`, `pronunciation-drill`) must
+locate level + term + sequence in the curriculum before
+generating, and must never teach or test out-of-sequence
+grammar. Session rubrics (*I sing and have fun · I listen and
+repeat · I read and discover · I read and write · I play
+roles*), sequence progress checks, and December/March/May term
+exams are all in there. Machine-readable version:
+[`curriculum/curriculum.yaml`](curriculum/curriculum.yaml).
+Anything unsourced is marked "verify with your inspector's
+annual allotment" — this repo does not invent programme facts.
+
 ## Install
 
 Skills are just folders with a `SKILL.md` inside. Copy what you need.
@@ -69,15 +102,18 @@ cp -r teacher-agent-skills/skills/* .cursor/skills/
 Point your agent at the `skills/` folder, or paste a single
 `SKILL.md` into your system prompt / rules file. The format is
 plain Markdown with YAML frontmatter (`name`, `description`) —
-the open Agent Skills convention.
+the open Agent Skills convention. Keep `curriculum/` next to
+`skills/` so the curriculum gate in each skill can resolve its
+links; agents that only ingest one file should also be given
+`curriculum/curriculum.yaml`.
 
 ## Example prompts
 
 Once installed, just ask like a teacher:
 
-- *"Lesson plan, 4PS, Sequence 2 My Family, can/can't, 45 minutes,
-  board only."* → `lesson-plan-dz`
-- *"Exit ticket for today's past simple lesson, 5PS."* → `exit-ticket`
+- *"Lesson plan, 4PS, School sequence, there is/are, board only."*
+  → `lesson-plan-dz`
+- *"Exit ticket for today's like/love/enjoy lesson, 5PS."* → `exit-ticket`
 - *"Mark this composition with correction codes: …"* → `correction-codes`
 - *"My pupils say 'sheese' and 'fery'. Drill please."* → `pronunciation-drill`
 - *"Worksheet on prepositions of place, 4PS, 15 minutes."* → `worksheet-maker`
@@ -85,7 +121,9 @@ Once installed, just ask like a teacher:
 - *"Dialect post about correcting papers at midnight."* → `teacher-content`
 - *"BEM practice exam, topic: environment, with key."* → `exam-maker`
 
-See [`examples/`](examples/) for full sample outputs.
+See [`examples/`](examples/) for full sample outputs, including a
+[4PS School lesson plan](examples/lesson-plan-4ps-school-there-is-are.md)
+(facilities, school map, *there is / are*, phonics /ʊ/ vs /uː/).
 
 ## Design principles
 
@@ -127,6 +165,13 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 - 📘 Facebook: [facebook.com/aitadz.pro](https://facebook.com/aitadz.pro)
 - 📺 YouTube: [@aitadz](https://youtube.com/@aitadz)
 - ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
+
+## Changelog
+
+**v1.1.0** — the real curriculum: `curriculum/` folder (3PS /
+4PS / 5PS sequence maps + `curriculum.yaml`), curriculum gate
+added to five skills, out-of-programme examples corrected.
+Full history in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 

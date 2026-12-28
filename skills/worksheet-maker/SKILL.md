@@ -18,6 +18,30 @@ difficulty ramp: recognise → use → produce.
 
 State your assumptions in one line, then deliver. Don't interrogate.
 
+## Curriculum gate — check before you write (mandatory)
+
+Locate the worksheet in [`curriculum/`](../../curriculum/README.md)
+(level + term + sequence; `curriculum.yaml` is machine-readable).
+Exercises use **only that sequence's lexis theme and the level's
+grammar scope** — never out-of-sequence grammar, however fun the
+exercise type is:
+
+- 3PS *My Home* (Term 2): rooms + *next to / opposite*, recycling
+  *in / on / under*. No present-simple "He lives…" paradigms.
+- 4PS *Food and Health* (Term 2): healthy/unhealthy sorting,
+  body parts, health problems, plurals. No past-tense food diary.
+- 5PS *Hometown / Directions / Signs* (Term 2): amenities,
+  directions, signs, articles + prepositions. Map-labelling fits
+  the sequence; a comparative "bigger town" exercise does not.
+
+Revision worksheets sample only sequences already taught that
+term (term exams: December, March, May). If the requested topic
+belongs to another level's sequence — e.g. "jobs worksheet" for
+3PS, when jobs are 4PS *Family and Friends* / 5PS *Jobs,
+Occupations and Hobbies* — flag it and offer the in-programme
+alternative. Uncertain placement: verify with your inspector's
+annual allotment.
+
 ## Page architecture (top to bottom)
 
 1. Header: title, name/class/date line, one-line objective

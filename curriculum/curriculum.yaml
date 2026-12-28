@@ -1,0 +1,181 @@
+# Algerian Primary English curriculum — machine-readable.
+# Mirrors curriculum/3ps.md, 4ps.md, 5ps.md. If they disagree,
+# the Markdown files (and your inspector's annual allotment) win.
+# "verify" = not sourced; verify with your inspector's annual allotment.
+
+meta:
+  programme: Algerian primary English
+  levels: [3PS, 4PS, 5PS]
+  sources:
+    - Didactic Guide 2022 (Ministry of National Education / CNP) — 3PS timing, sequences, lexis, grammar
+    - Annual allotments circulated to primary English teachers — 4PS/5PS sequence order and term split
+  structure: [year, term, sequence, section, session]
+  session_rubrics:
+    - I sing and have fun
+    - I listen and repeat
+    - I read and discover
+    - I read and write
+    - I play roles
+  assessment:
+    diagnostic: start of year
+    progress_check: end of every sequence
+    term_exams:
+      term_1: December
+      term_2: March
+      term_3: May
+    rule: exams test only sequences already taught
+
+levels:
+  3PS:
+    timing:
+      weekly: 1h30
+      teaching_weeks: 28
+      yearly_hours: 42
+      assessment_remediation_weeks: 4
+      source: Didactic Guide 2022 (Ministry/CNP)
+    grammar_scope:
+      - imperatives
+      - contracted to be / have
+      - Wh-questions
+    terms:
+      1: [My First English Class, "Me, My Family and My Friends", My School]
+      2: [My Home, My Playtime]
+      3: [My Pets, My Fancy Birthday]
+    sequences:
+      - name: My First English Class
+        term: 1
+        opening_sequence: true
+        themes: [alphabet, classroom commands, greetings]
+        grammar: [imperatives]
+        phonics: verify
+        handwriting: verify
+      - name: Me, My Family and My Friends
+        term: 1
+        themes: [family members, numbers 0-10, introductions]
+        grammar: [contracted to be / have, Wh-questions]
+        phonics: verify
+        handwriting: verify
+      - name: My School
+        term: 1
+        themes: [school objects, colours, days of the week, subjects]
+        grammar: [prepositions in/on/under, to be, articles]
+        phonics: verify
+        handwriting: verify
+      - name: My Home
+        term: 2
+        themes: [rooms, house vs flat]
+        grammar: [prepositions next to/opposite]
+        phonics: verify
+        handwriting: verify
+      - name: My Playtime
+        term: 2
+        themes: [toys]
+        grammar: [Wh-questions, demonstrative this]
+        phonics: verify
+        handwriting: verify
+      - name: My Pets
+        term: 3
+        themes: [pet vocabulary, body parts, big/small]
+        grammar: [contracted to be / have (recycled)]
+        phonics: verify
+        handwriting: verify
+      - name: My Fancy Birthday
+        term: 3
+        themes: [birthday objects, face parts, feelings]
+        grammar: [articles]
+        phonics: verify
+        handwriting: verify
+
+  4PS:
+    timing:
+      weekly: verify
+      note: 3PS figures are sourced; do not assume identical 4PS volume
+    grammar_scope:
+      - present simple
+      - there is / there are
+      - possessive adjectives
+      - plurals
+    builds_on: 3PS grammar scope
+    terms:
+      1: [Family and Friends, School]
+      2: [Fun Time and Games, Food and Health]
+      3: [Animals]
+    sequences:
+      - name: Family and Friends
+        term: 1
+        themes:
+          - family and jobs
+          - friends, countries, nationalities, languages
+          - e-pals
+        grammar: [present simple, possessive adjectives]
+        phonics: verify
+        handwriting: verify
+      - name: School
+        term: 1
+        themes: [school facilities, mapping, prepositions]
+        grammar: [prepositions, there is / there are]
+        phonics: [/ʊ/ vs /uː/, /ð/]
+        handwriting: verify
+      - name: Fun Time and Games
+        term: 2
+        themes: [activities, games, seasons]
+        grammar: [present simple (recycled), plurals]
+        phonics: verify
+        handwriting: verify
+      - name: Food and Health
+        term: 2
+        themes: [healthy/unhealthy food, body parts, health problems]
+        grammar: [plurals, present simple (recycled)]
+        phonics: verify
+        handwriting: verify
+      - name: Animals
+        term: 3
+        themes: [farm animals, zoo animals]
+        grammar: [there is / there are, plurals, possessive adjectives (recycled)]
+        phonics: verify
+        handwriting: verify
+
+  5PS:
+    timing:
+      weekly: verify
+      note: 3PS figures are sourced; do not assume identical 5PS volume
+    grammar_scope:
+      - present simple with like / love / enjoy
+      - yes/no questions
+      - Wh-questions
+      - articles
+      - prepositions
+    builds_on: 3PS + 4PS grammar scope
+    terms:
+      1: [Jobs Occupations and Hobbies]
+      2: [Hometown/City/Village Amenities Directions and Signs]
+      3: [Holidays and Travelling]
+    allotment_variation:
+      note: >-
+        Some annual allotments also list Food and Health / Animals
+        in 5PS Term 3. Verify with your inspector's annual allotment
+        before planning Term 3 or writing the May exam.
+      sequences: [Food and Health, Animals]
+      term: 3
+    sequences:
+      - name: Jobs, Occupations and Hobbies
+        term: 1
+        themes: [jobs and occupations, hobbies]
+        grammar:
+          - present simple like/love/enjoy
+          - yes/no questions
+          - Wh-questions
+        phonics: [/ŋ/, /ʃ/ vs /dʒ/]
+        handwriting: verify
+      - name: Hometown/City/Village Amenities, Directions and Signs
+        term: 2
+        themes: [amenities, directions, signs]
+        grammar: [articles, prepositions]
+        phonics: verify
+        handwriting: verify
+      - name: Holidays and Travelling
+        term: 3
+        themes: [holidays, travelling]
+        grammar: [recycling of year scope; new grammar verify]
+        phonics: verify
+        handwriting: verify

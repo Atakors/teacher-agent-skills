@@ -6,7 +6,30 @@ description: Design 3-question exit tickets that check real understanding in the
 # Exit Ticket — 3 Questions, 5 Minutes, Real Data
 
 An exit ticket is not a mini-exam. It answers one question:
-"Did they learn today's objective, yes or no — and who didn't?"
+Did they learn today's objective, yes or no — and who didn't?
+
+## Curriculum gate — check before you write (mandatory)
+
+Locate the lesson in [`curriculum/`](../../curriculum/README.md)
+(level + term + sequence; `curriculum.yaml` is machine-readable).
+The ticket tests **only that sequence's lexis and grammar scope** —
+never grammar from a later year. Concrete anchors:
+
+- 3PS *My School* (Term 1): ticket may test school objects,
+  colours, *in / on / under*, articles. It may not test present
+  simple routines — that is 4PS.
+- 4PS *School* (Term 1): facilities + *there is / are* +
+  prepositions; a listening item may use the sequence phonics
+  /ʊ/ vs /uː/ and /ð/.
+- 5PS *Jobs, Occupations and Hobbies* (Term 1): *like / love /
+  enjoy* + yes/no and Wh-questions; phonics /ŋ/, /ʃ/ vs /dʒ/.
+
+A sequence-end ticket doubles as the sequence **progress check**;
+a term-end ticket samples only that term's sequences (term exams
+fall in December, March, May). If the teacher's topic sits in no
+sequence at that level, flag it and test the nearest taught
+sequence instead. Uncertain placement: verify with your
+inspector's annual allotment — say so, don't guess."
 
 ## Design rules
 

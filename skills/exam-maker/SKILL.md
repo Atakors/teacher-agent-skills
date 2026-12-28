@@ -46,6 +46,31 @@ Total 20 points, 2 hours. Three parts:
 - Always ask or assume: level, term, structures covered.
   State assumptions at the top. Never test untaught grammar.
 
+## Curriculum gate — primary term exams (mandatory)
+
+For 3PS/4PS/5PS, locate the exam in
+[`curriculum/`](../../curriculum/README.md) before writing a
+single item (`curriculum.yaml` is machine-readable). Term exams
+fall in **December, March, and May** and test **only that term's
+sequences**, inside the level's grammar scope:
+
+- 3PS December: *Me, My Family and My Friends* + *My School*
+  (family, numbers 0–10, school objects, colours, *in / on /
+  under*, articles). No present simple — that is 4PS.
+- 4PS March: *Fun Time and Games* + *Food and Health* (activities,
+  seasons, healthy/unhealthy food, plurals). *Animals* is Term 3 —
+  keep it out of the March paper.
+- 5PS May: *Holidays and Travelling* + year recycling. Food &
+  Health / Animals appear in some 5PS Term 3 allotments only —
+  include them **only** if taught; verify with your inspector's
+  annual allotment.
+
+Sequence-end tests are **progress checks**, not term exams: one
+sequence, its lexis and grammar only. A start-of-year paper is a
+**diagnostic** on the previous year's outcomes. Never test
+out-of-sequence grammar to "make the paper harder" — difficulty
+comes from new combinations of taught material.
+
 ## Text-writing rules
 
 - Write the text yourself; level the vocabulary, gloss at most

@@ -22,17 +22,48 @@ them at the top of the plan — never block on questions:
 - Duration: 45 or 60 minutes (default 45)
 - Materials available: board only / flashcards / audio / projector
 
-## Curriculum anchors (Algeria, primary English)
+## Curriculum gate — check before you plan (mandatory)
 
-- 3PS: greetings, numbers, colours, school objects, family, animals,
-  food, my body. Heavy oral work, songs, TPR, tracing.
-- 4PS: routines, jobs, house, weather, clothes, likes/dislikes,
-  can/can't, present simple, prepositions of place.
-- 5PS: town and directions, holidays, past simple (regular + common
-  irregulars), comparatives, future with "going to", short paragraphs.
+The real programme lives in [`curriculum/`](../../curriculum/README.md)
+(`3ps.md`, `4ps.md`, `5ps.md`, machine-readable `curriculum.yaml`).
+Before writing any plan:
 
-Keep language inside the level's wordlist. If a word is above level,
-gloss it in Arabic in brackets the first time.
+1. **Locate the request**: level + term + sequence. A topic maps to
+   exactly one sequence — "colours" is 3PS *My School* (Term 1),
+   "healthy food" is 4PS *Food and Health* (Term 2), "directions"
+   is 5PS *Hometown / Directions / Signs* (Term 2). If the topic
+   is in no sequence at that level, say so and offer the nearest
+   in-programme alternative.
+2. **Never teach out-of-sequence grammar.** Scope is cumulative:
+   - 3PS (1h30/week, 28 weeks, 42h/year — Didactic Guide 2022):
+     imperatives, contracted *to be / have*, Wh-questions.
+     Sequences: My First English Class · Me, My Family and My
+     Friends · My School | My Home · My Playtime | My Pets ·
+     My Fancy Birthday.
+   - 4PS adds: present simple, *there is / are*, possessive
+     adjectives, plurals. Sequences: Family and Friends · School |
+     Fun Time and Games · Food and Health | Animals.
+   - 5PS adds: present simple with *like / love / enjoy*, yes/no
+     + Wh-questions, articles/prepositions in context. Sequences:
+     Jobs, Occupations and Hobbies | Hometown / Directions / Signs |
+     Holidays and Travelling. (Some allotments add Food & Health /
+     Animals in 5PS Term 3 — verify with the teacher's inspector's
+     annual allotment.)
+3. **Name the session rubrics** the session uses (*I sing and have
+   fun / I listen and repeat / I read and discover / I read and
+   write / I play roles*) — inspectors look for them.
+4. Anything the curriculum files mark "verify" (exact section
+   titles, handwriting order, 4PS/5PS weekly volume) is presented
+   with that caveat, never invented.
+
+Example of the gate working: "5PS lesson on past simple holidays"
+→ Holidays and Travelling is Term 3, but past-simple narration is
+not in 5PS grammar scope. Plan the holiday lesson with present
+simple + *like/love/enjoy* recycling, and flag the grammar point
+to the teacher instead of silently teaching it.
+
+Keep language inside the sequence's lexis theme. If a word is
+above level, gloss it in Arabic in brackets the first time.
 
 ## The PDP framework (mandatory structure)
 
