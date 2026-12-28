@@ -37,7 +37,7 @@ inspector's annual allotment — say so, don't guess."
 2. Question 1 — Recall: the core vocabulary or fact of the lesson.
 3. Question 2 — Use: the target structure in a new sentence.
 4. Question 3 — Transfer or confidence: apply it to themselves, or
-   a self-rating ("I can do this: 😀 😐 😟" — 4PS+; for 3PS use «اليوم تعلمت…» / "Today I learned…", since can/can't is out of 3PS scope) plus one example.
+   a self-rating ("I can do this: 😀 😐 😟" — 4PS+; for 3PS use «اليوم تعلمت…» in Arabic only, since both can/can't and past tense are out of 3PS scope) plus one example.
 5. Every question must be answerable in under 90 seconds.
 6. No trick questions, no vocabulary that was not taught today.
 7. One question must separate "memorised" from "understood":
@@ -95,7 +95,7 @@ List the 2–3 errors you expect and the misconception behind each:
 
 ```
 Name: ____________  Class: ______  Date: ________
-Today I learned: _______________________________
+اليوم تعلمت: _______________________________   (3PS Arabic only — past tense out of scope)
 1. …
 2. …
 3. …

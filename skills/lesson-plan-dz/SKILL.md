@@ -98,7 +98,7 @@ Every plan follows Pre / During / Post:
 ### 5. Wrap-up (2 min)
 - Pupils say one thing they learned. Wording depends on level:
   *can/can't* is **not** in 3PS grammar scope, so 3PS pupils
-  say "Today I learned…" (or give the success criteria in
+  say «اليوم تعلمت…» in Arabic only — "Today I learned" is past tense, also out of 3PS scope (or give the success criteria in
   Arabic: «اليوم تعلمت…»). "Today I can…" is for 4PS+ only,
   and even there it is a fixed chunk pupils repeat, not taught
   grammar — never build an activity or assessment on it.
@@ -131,7 +131,7 @@ Session: [focus] | Duration: [x] min | Materials: [...]
 Learning objective: By the end, pupils can [observable verb] …
 Key vocabulary: … | Target structure: …
 Success criteria (pupil-friendly): 4PS+ "I can … / I can …"
-  (fixed chunk, not taught grammar); 3PS "Today I learned …"
+  (fixed chunk, not taught grammar); 3PS «اليوم تعلمت …» (Arabic only — past tense is out of 3PS scope)
   or Arabic «اليوم تعلمت…» — can/can't is out of 3PS scope
 
 | Stage | Time | Teacher does/says | Pupils do | Interaction |

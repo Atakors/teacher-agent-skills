@@ -87,14 +87,14 @@ Skills are just folders with a `SKILL.md` inside. Copy what you need.
 
 ```bash
 git clone https://github.com/Atakors/teacher-agent-skills.git
-mkdir -p ~/.claude/skills && cp -r teacher-agent-skills/skills/* ~/.claude/skills/ && cp -r teacher-agent-skills/curriculum ~/.claude/curriculum
+mkdir -p ~/.claude/skills ~/.claude/curriculum && cp -r teacher-agent-skills/skills/* ~/.claude/skills/ && cp -r teacher-agent-skills/curriculum/. ~/.claude/curriculum/
 ```
 
 ### Cursor
 
 ```bash
 git clone https://github.com/Atakors/teacher-agent-skills.git
-mkdir -p .cursor/skills && cp -r teacher-agent-skills/skills/* .cursor/skills/ && cp -r teacher-agent-skills/curriculum .cursor/curriculum
+mkdir -p .cursor/skills .cursor/curriculum && cp -r teacher-agent-skills/skills/* .cursor/skills/ && cp -r teacher-agent-skills/curriculum/. .cursor/curriculum/
 ```
 
 > **Why copy `curriculum/` too?** Five skills link to the
@@ -104,7 +104,13 @@ mkdir -p .cursor/skills && cp -r teacher-agent-skills/skills/* .cursor/skills/ &
 > resolves to `.cursor/curriculum` in your project. Copy only
 > `skills/` and the gate breaks — the agent can't find the
 > programme. The `mkdir -p` makes the copy work on a fresh
-> install where the skills folder doesn't exist yet.
+> install where the skills folder doesn't exist yet. The
+> `curriculum/.` (dot-slash) matters on reinstall: plain
+> `cp -r curriculum ~/.claude/curriculum` nests a
+> `curriculum/curriculum/` folder inside the old one, so
+> upgraders would keep reading the OLD programme. If you
+> already reinstalled that way, delete the nested folder
+> (`rm -rf ~/.claude/curriculum/curriculum`) and copy again.
 
 ### Any other agent
 

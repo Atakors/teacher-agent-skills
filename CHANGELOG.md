@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.1.2 — 2026-12-28
+
+### Fixed
+- Reinstalling over an existing install nested
+  `curriculum/curriculum/` and left skills reading the OLD
+  programme. Install commands now use `curriculum/.`
+  (dot-slash) with `mkdir -p` on the curriculum folder too;
+  README explains how to clean an already-nested install.
+- 3PS wrap-up is Arabic-only («اليوم تعلمت…»): the English
+  "Today I learned…" is past tense, also out of 3PS scope.
 ## v1.1.1 — 2026-12-28 · Install & consistency fixes
 
 Found by testing the skills in a real session; all five fixed.
