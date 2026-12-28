@@ -1,5 +1,32 @@
 # Changelog
 
+## v1.1.1 — 2026-12-28 · Install & consistency fixes
+
+Found by testing the skills in a real session; all five fixed.
+
+### Fixed
+
+- **Install broke the curriculum gate.** README copied only
+  `skills/`, so the five gated skills' `../../curriculum` links
+  pointed nowhere. Claude Code install now also copies
+  `curriculum/` to `~/.claude/curriculum`; Cursor install copies
+  it to `.cursor/curriculum` — the exact spots `../../curriculum`
+  resolves to from each skills folder. README explains why.
+- **`cp` failed on fresh installs** where the skills folder
+  doesn't exist yet. Both install commands now start with
+  `mkdir -p`.
+- **"I can…" wrap-up vs 3PS scope.** `lesson-plan-dz` required
+  "Today I can…" / "I can…" success criteria, but *can/can't*
+  is out of 3PS grammar scope. 3PS now uses "Today I learned…"
+  (or Arabic «اليوم تعلمت…»); "I can…" is 4PS+ only, as a fixed
+  chunk, never taught grammar or assessed.
+- **Exit-check count mismatch.** `lesson-plan-dz` said 2–3
+  questions; `exit-ticket` says exactly 3. Aligned to exactly 3.
+- **Worked example timings.** The 4PS School example had a 5'
+  wrap-up (template: 2') and no buffer. Now: wrap-up 2',
+  explicit 3' buffer row, exit check moved into Post, stages
+  sum to 45' (5+8+17+10+3+2).
+
 ## v1.1.0 — 2026-12-28 · The real curriculum
 
 The skills now teach inside the actual Algerian primary English

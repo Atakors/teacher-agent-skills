@@ -91,11 +91,17 @@ Every plan follows Pre / During / Post:
 ### 4. Post-stage — produce and check (8–10 min)
 - Pupils produce something personal: one sentence about themselves,
   a drawing + label, a 30-second talk to a partner.
-- Exit check: 2–3 questions (see the `exit-ticket` skill).
+- Exit check: exactly 3 questions (see the `exit-ticket` skill —
+  same rule there; more than 3 and you will not mark them).
 - Delayed error correction from your monitoring notes.
 
 ### 5. Wrap-up (2 min)
-- Pupils say one thing they learned ("Today I can…").
+- Pupils say one thing they learned. Wording depends on level:
+  *can/can't* is **not** in 3PS grammar scope, so 3PS pupils
+  say "Today I learned…" (or give the success criteria in
+  Arabic: «اليوم تعلمت…»). "Today I can…" is for 4PS+ only,
+  and even there it is a fixed chunk pupils repeat, not taught
+  grammar — never build an activity or assessment on it.
 - Homework: small, doable without internet, max 10 minutes.
 
 ## Timing rules
@@ -124,7 +130,9 @@ LESSON PLAN — [Level] · Sequence [n]: [title] · Section [n]
 Session: [focus] | Duration: [x] min | Materials: [...]
 Learning objective: By the end, pupils can [observable verb] …
 Key vocabulary: … | Target structure: …
-Success criteria (pupil-friendly): I can … / I can …
+Success criteria (pupil-friendly): 4PS+ "I can … / I can …"
+  (fixed chunk, not taught grammar); 3PS "Today I learned …"
+  or Arabic «اليوم تعلمت…» — can/can't is out of 3PS scope
 
 | Stage | Time | Teacher does/says | Pupils do | Interaction |
 |---|---|---|---|---|

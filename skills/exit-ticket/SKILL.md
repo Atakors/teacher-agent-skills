@@ -37,7 +37,7 @@ inspector's annual allotment — say so, don't guess."
 2. Question 1 — Recall: the core vocabulary or fact of the lesson.
 3. Question 2 — Use: the target structure in a new sentence.
 4. Question 3 — Transfer or confidence: apply it to themselves, or
-   a self-rating ("I can do this: 😀 😐 😟") plus one example.
+   a self-rating ("I can do this: 😀 😐 😟" — 4PS+; for 3PS use «اليوم تعلمت…» / "Today I learned…", since can/can't is out of 3PS scope) plus one example.
 5. Every question must be answerable in under 90 seconds.
 6. No trick questions, no vocabulary that was not taught today.
 7. One question must separate "memorised" from "understood":
@@ -51,7 +51,7 @@ Prefer formats you can scan in 10 seconds per pupil:
 - Complete: one gap, one word
 - Correct: fix the underlined mistake
 - Match: 3 items, draw lines
-- Write: one sentence with a starter ("I can … but I can't …")
+- Write: one sentence with a starter ("I can … but I can't …" — 4PS+ only; 3PS starter: "I like … / This is …" inside sequence lexis)
 
 Avoid open paragraphs. If you need writing, cap it at one sentence
 and give the starter.
@@ -99,7 +99,7 @@ Today I learned: _______________________________
 1. …
 2. …
 3. …
-How do you feel?  😀 I can do it   😐 Almost   😟 I need help
+How do you feel?  😀 I can do it   😐 Almost   😟 I need help   (3PS: 😀 تعلمت  😐 تقريباً  😟 أحتاج مساعدة)
 ```
 
 Keep it to half an A4 page so two tickets print per sheet.

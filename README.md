@@ -87,15 +87,24 @@ Skills are just folders with a `SKILL.md` inside. Copy what you need.
 
 ```bash
 git clone https://github.com/Atakors/teacher-agent-skills.git
-cp -r teacher-agent-skills/skills/* ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -r teacher-agent-skills/skills/* ~/.claude/skills/ && cp -r teacher-agent-skills/curriculum ~/.claude/curriculum
 ```
 
 ### Cursor
 
 ```bash
 git clone https://github.com/Atakors/teacher-agent-skills.git
-cp -r teacher-agent-skills/skills/* .cursor/skills/
+mkdir -p .cursor/skills && cp -r teacher-agent-skills/skills/* .cursor/skills/ && cp -r teacher-agent-skills/curriculum .cursor/curriculum
 ```
+
+> **Why copy `curriculum/` too?** Five skills link to the
+> programme as `../../curriculum` (the curriculum gate). From
+> `~/.claude/skills/<skill>/` that resolves to
+> `~/.claude/curriculum`; from `.cursor/skills/<skill>/` it
+> resolves to `.cursor/curriculum` in your project. Copy only
+> `skills/` and the gate breaks — the agent can't find the
+> programme. The `mkdir -p` makes the copy work on a fresh
+> install where the skills folder doesn't exist yet.
 
 ### Any other agent
 
@@ -168,6 +177,11 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 
 ## Changelog
 
+**v1.1.1** — install & consistency fixes: install commands now
+copy `curriculum/` too (the gate's `../../curriculum` links
+resolve), `mkdir -p` for fresh installs, 3PS wrap-up no longer
+uses out-of-scope *can*, exit check aligned to exactly 3,
+example timings fixed (2' wrap-up + 3' buffer).
 **v1.1.0** — the real curriculum: `curriculum/` folder (3PS /
 4PS / 5PS sequence maps + `curriculum.yaml`), curriculum gate
 added to five skills, out-of-programme examples corrected.

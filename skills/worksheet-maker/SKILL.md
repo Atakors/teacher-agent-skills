@@ -52,7 +52,7 @@ annual allotment.
 5. Exercise 3 — Produce: write sentences / mini-dialogue /
    draw-and-label (primary).
 6. Challenge corner (⭐): one stretch task, clearly optional.
-7. Self-check footer: "I can … 😀 😐 😟" + "My score: __/__"
+7. Self-check footer: "I can … 😀 😐 😟" + "My score: __/__" (3PS: «اليوم تعلمت… 😀 😐 😟» — can/can't is out of 3PS scope)
 
 ## Differentiation on the same page
 
