@@ -103,8 +103,8 @@ two rounds so no single activity exceeds 20 min)
 ### 5. Wrap-up (2 min)
 - Pupils say one thing they learned. Wording depends on level:
   *can/can't* is **not** in 3PS grammar scope, so 3PS pupils
-  say «اليوم تعلمت…» in Arabic only — "Today I learned" is past tense, also out of 3PS scope (or give the success criteria in
-  Arabic: «اليوم تعلمت…»). "Today I can…" is for 4PS+ only,
+  say «اليوم تعلمت…» in Arabic only — "Today I learned" is
+  past tense, also out of 3PS scope. "Today I can…" is for 4PS+ only,
   and even there it is a fixed chunk pupils repeat, not taught
   grammar — never build an activity or assessment on it.
 - Homework: small, doable without internet, max 10 minutes.
@@ -112,6 +112,11 @@ two rounds so no single activity exceeds 20 min)
 ## Timing rules
 
 - Timings must add up to the session length. Show minutes per stage.
+- The stage ranges above are for 60-minute sessions (their
+  minimums sum to ~50). For a 45-minute 5PS session use the
+  short set instead: Warm-up 3, Pre 5–7, During 15–18,
+  Post 8–10, Wrap-up 2, buffer 3 — minimums sum to 36,
+  leaving room to stretch During/Post to reach 45.
 - No single activity over 20 minutes for primary pupils;
   split longer stages into rounds (e.g. During = guided
   practice + pair practice).
@@ -138,8 +143,8 @@ Session: [focus] | Duration: [x] min | Materials: [...]
 Learning objective: By the end, pupils can [observable verb] …
 Key vocabulary: … | Target structure: …
 Success criteria (pupil-friendly): 4PS+ "I can … / I can …"
-  (fixed chunk, not taught grammar); 3PS «اليوم تعلمت …» (Arabic only — past tense is out of 3PS scope)
-  or Arabic «اليوم تعلمت…» — can/can't is out of 3PS scope
+  (fixed chunk, not taught grammar); 3PS «اليوم تعلمت …»
+  in Arabic only (can/can't and past tense are out of 3PS scope)
 
 | Stage | Time | Teacher does/says | Pupils do | Interaction |
 |---|---|---|---|---|
