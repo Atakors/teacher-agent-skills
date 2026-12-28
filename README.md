@@ -83,6 +83,11 @@ annual allotment" — this repo does not invent programme facts.
 
 Skills are just folders with a `SKILL.md` inside. Copy what you need.
 
+> **Already installed?** Don't clone again — you'll get
+> "destination path already exists". To update:
+> `git -C teacher-agent-skills pull`, then run the copy part
+> of your install command again.
+
 ### Claude Code
 
 ```bash
