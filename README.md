@@ -1,0 +1,134 @@
+# 🐸 Teacher Agent Skills
+
+### Turn any AI agent into an Algerian English teacher's assistant.
+
+**8 open-source skills** that teach Claude Code, Cursor, and any
+agent that reads `SKILL.md` files how to do real teacher work:
+lesson plans for 3/4/5PS, exit tickets, correction codes,
+pronunciation drills for Arabic speakers, differentiated
+worksheets, classroom-management scripts, teacher content in
+Algerian dialect, and BEM-style exams with marking scales.
+
+Built by **[aitadz](https://aitadz.pro)** 🇩🇿 — AI Teacher Assistant,
+for teachers who have 40 pupils, one board, and no time.
+
+---
+
+## Why this exists
+
+Generic AI writes generic lessons. It doesn't know that:
+
+- Algerian primary English runs on **sequences** (3PS, 4PS, 5PS)
+  and the **PDP framework**, in 45-minute sessions.
+- Arabic speakers say *bark* for **park**, *fery* for **very**,
+  and *com-for-TA-ble* — predictably, fixably.
+- A classroom may have **no projector, no internet, no printer**
+  — and the lesson still has to work.
+- Teachers comment on posts written in **their dialect**, in a
+  staff-room voice — not in brand-speak with hashtag spam.
+- A BEM exam is **20 points, 3 parts, 2 hours** — and the marking
+  scale matters as much as the questions.
+
+These skills encode that knowledge as instructions any agent can
+follow. No account, no subscription, no platform. Copy a folder,
+get a colleague.
+
+## The skills
+
+| Skill | What it does |
+|---|---|
+| [`lesson-plan-dz`](skills/lesson-plan-dz/SKILL.md) | Inspector-ready 3/4/5PS lesson plans, PDP framework, low-resource alternatives |
+| [`exit-ticket`](skills/exit-ticket/SKILL.md) | 3-question end-of-lesson checks + answer key + next-lesson decision rule |
+| [`correction-codes`](skills/correction-codes/SKILL.md) | Mark writing in half the time; pupils self-correct with codes |
+| [`pronunciation-drill`](skills/pronunciation-drill/SKILL.md) | Wrong-vs-right drills for Arabic-speaker errors, mouth cues, minimal pairs |
+| [`worksheet-maker`](skills/worksheet-maker/SKILL.md) | Printable A4 worksheets, 3 levels on one page, answer key included |
+| [`classroom-management`](skills/classroom-management/SKILL.md) | Attention signals, noise routines, exact scripts in English + Arabic |
+| [`teacher-content`](skills/teacher-content/SKILL.md) | Dialect Facebook posts, utility tips, captions — hooks without engagement bait |
+| [`exam-maker`](skills/exam-maker/SKILL.md) | BEM-style exams (20 pts, 3 parts) + answer key + marking grid |
+
+## Install
+
+Skills are just folders with a `SKILL.md` inside. Copy what you need.
+
+### Claude Code
+
+```bash
+git clone https://github.com/Atakors/teacher-agent-skills.git
+cp -r teacher-agent-skills/skills/* ~/.claude/skills/
+```
+
+### Cursor
+
+```bash
+git clone https://github.com/Atakors/teacher-agent-skills.git
+cp -r teacher-agent-skills/skills/* .cursor/skills/
+```
+
+### Any other agent
+
+Point your agent at the `skills/` folder, or paste a single
+`SKILL.md` into your system prompt / rules file. The format is
+plain Markdown with YAML frontmatter (`name`, `description`) —
+the open Agent Skills convention.
+
+## Example prompts
+
+Once installed, just ask like a teacher:
+
+- *"Lesson plan, 4PS, Sequence 2 My Family, can/can't, 45 minutes,
+  board only."* → `lesson-plan-dz`
+- *"Exit ticket for today's past simple lesson, 5PS."* → `exit-ticket`
+- *"Mark this composition with correction codes: …"* → `correction-codes`
+- *"My pupils say 'sheese' and 'fery'. Drill please."* → `pronunciation-drill`
+- *"Worksheet on prepositions of place, 4PS, 15 minutes."* → `worksheet-maker`
+- *"Class won't settle after break. Scripts?"* → `classroom-management`
+- *"Dialect post about correcting papers at midnight."* → `teacher-content`
+- *"BEM practice exam, topic: environment, with key."* → `exam-maker`
+
+See [`examples/`](examples/) for full sample outputs.
+
+## Design principles
+
+1. **Real classroom first.** 30–45 pupils, one board, chalk.
+   Every activity has a no-materials alternative.
+2. **Teacher time is sacred.** Answer keys, marking scales, and
+   decision rules ship with every output.
+3. **Arabic is a bridge, not a crutch.** Glosses and scripts in
+   Arabic/dialect where they help; English where learning happens.
+4. **No engagement bait, no invented facts.** Content skills ban
+   hashtag spam and fake ministry dates alike.
+5. **Open by default.** MIT licence. Fork it, translate it,
+   adapt it to your country — that's the point.
+
+## Roadmap
+
+- [ ] `flashcards-maker` — printable flashcard sets from a wordlist
+- [ ] `song-chant` — TPR songs/chants matched to sequences
+- [ ] `parent-message` — polite Arabic/French messages to parents
+- [ ] `inspector-visit` — ترسيم / inspection preparation checklist
+- [ ] Middle-school lesson plans (1AM–4AM)
+- [ ] French and Arabic subject skills (same format, new subjects)
+- [ ] Community skills for other countries' curricula
+
+## Contributing
+
+Teachers and developers both welcome. A new skill, a better
+script, a correction from your classroom — all valuable.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) first: one skill per PR,
+real-classroom tested, no stubs.
+
+## About aitadz
+
+**AI Teacher Assistant / aitadz** helps Algerian teachers teach
+English with AI — practical tools, honest content, dialect humour,
+and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
+
+- 🌐 [aitadz.pro](https://aitadz.pro)
+- 📘 Facebook: [facebook.com/aitadz.pro](https://facebook.com/aitadz.pro)
+- 📺 YouTube: [@aitadz](https://youtube.com/@aitadz)
+- ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
+
+## Licence
+
+[MIT](LICENSE) © Sadek Messaoud Khelifi (aitadz). Use it in your
+school, your app, your country. Attribution appreciated, not required.
