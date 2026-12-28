@@ -54,7 +54,7 @@ annual allotment.
 5. Exercise 3 — Produce: write sentences / mini-dialogue /
    draw-and-label (primary).
 6. Challenge corner (⭐): one stretch task, clearly optional.
-7. Self-check footer: "I can … 😀 😐 😟" + "My score: __/__" (3PS: «اليوم تعلمت… 😀 😐 😟» — can/can't is out of 3PS scope)
+7. Self-check footer: "I can … 😀 😐 😟" + "My score: __/__" (3PS: emoji only 😀 😐 😟 — no Arabic, can/can't out of scope)
 
 ## Differentiation on the same page
 
@@ -86,8 +86,8 @@ nobody is singled out.
   "Write…". Max 8 words for primary.
 - Every exercise starts with a worked example marked "Example:".
 - Number every item. Give the marks or points per exercise.
-- Arabic gloss for the instruction verb only, if level is low:
-  "Match (صِل)". Exercise content stays in English.
+- Instructions in simple English with a worked example.
+  No Arabic anywhere on the worksheet.
 
 ## Print-quality rules
 
