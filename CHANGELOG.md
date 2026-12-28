@@ -1,5 +1,28 @@
 # Changelog
 
+## v1.1.3 — 2026-12-28 · Maintainer corrections
+
+Corrections from the maintainer (a practising Algerian primary
+English teacher); his word overrides the sourced docs where
+they conflict.
+
+### Fixed
+- **3PS has 6 sequences, not 7.** *My First English Class* is a
+  pre-sequence (intro before Sequence 1). Renumbered everywhere:
+  `curriculum/3ps.md`, `curriculum/README.md`,
+  `curriculum/curriculum.yaml` (now `pre_sequence` + 6
+  `sequences`), README, and skills referencing 3PS sequences.
+  (The v1.1.0 entry below still says "7 sequences" — that is
+  the historical record, corrected here.)
+- **Session timing is 60 minutes for 3PS and 4PS.**
+  `lesson-plan-dz` now defaults to 60 minutes for 3PS/4PS
+  (5PS: verify, plan 45–60); the 4PS School example is retimed
+  to sum to 60' (5+10+25+15+3 buffer+2 wrap-up); session
+  duration rows added to `curriculum/3ps.md` / `4ps.md`.
+  3PS weekly volume stays 1h30/week as sourced.
+- README mini-changelog synced: v1.1.2 and v1.1.3 lines added
+  (it previously stopped at v1.1.1).
+
 ## v1.1.2 — 2026-12-28
 
 ### Fixed
@@ -10,6 +33,7 @@
   README explains how to clean an already-nested install.
 - 3PS wrap-up is Arabic-only («اليوم تعلمت…»): the English
   "Today I learned…" is past tense, also out of 3PS scope.
+
 ## v1.1.1 — 2026-12-28 · Install & consistency fixes
 
 Found by testing the skills in a real session; all five fixed.

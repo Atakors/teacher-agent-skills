@@ -19,7 +19,7 @@ for teachers who have 40 pupils, one board, and no time.
 Generic AI writes generic lessons. It doesn't know that:
 
 - Algerian primary English runs on **sequences** (3PS, 4PS, 5PS)
-  and the **PDP framework**, in 45-minute sessions.
+  and the **PDP framework**, in 60-minute sessions (3PS/4PS).
 - Arabic speakers say *bark* for **park**, *fery* for **very**,
   and *com-for-TA-ble* — predictably, fixably.
 - A classroom may have **no projector, no internet, no printer**
@@ -54,12 +54,13 @@ Algerian primary English programme — sourced from the
 **Didactic Guide 2022** (Ministry of National Education / CNP)
 and teachers' annual allotments:
 
-- **3PS** — 1h30/week, 28 weeks, 42h/year, 4 weeks assessment/
-  remediation. Seven sequences from *My First English Class* to
-  *My Fancy Birthday*; grammar capped at imperatives, contracted
-  *to be / have*, Wh-questions.
-- **4PS** — *Family and Friends · School | Fun Time and Games ·
-  Food and Health | Animals*; present simple, *there is / are*,
+- **3PS** — 60-minute sessions, 1h30/week, 28 weeks, 42h/year,
+  4 weeks assessment/remediation. A pre-sequence (*My First
+  English Class*) plus 6 sequences, from *Me, My Family and My
+  Friends* to *My Fancy Birthday*; grammar capped at imperatives,
+  contracted *to be / have*, Wh-questions.
+- **4PS** — 60-minute sessions. *Family and Friends · School |
+  Fun Time and Games · Food and Health | Animals*; present simple, *there is / are*,
   possessive adjectives, plurals; phonics /ʊ/ vs /uː/, /ð/.
 - **5PS** — *Jobs, Occupations and Hobbies | Hometown /
   Directions / Signs | Holidays and Travelling*; *like / love /
@@ -188,6 +189,14 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 
 ## Changelog
 
+**v1.1.3** — maintainer corrections: 3PS has 6 sequences
+(*My First English Class* is a pre-sequence, not a seventh);
+sessions are 60 minutes in 3PS and 4PS (example retimed);
+README changelog synced with CHANGELOG.md.
+**v1.1.2** — reinstall fix: install commands use
+`curriculum/.` so upgrading no longer nests
+`curriculum/curriculum/` and leaves skills reading the old
+programme; 3PS wrap-up Arabic-only (past tense out of scope).
 **v1.1.1** — install & consistency fixes: install commands now
 copy `curriculum/` too (the gate's `../../curriculum` links
 resolve), `mkdir -p` for fresh installs, 3PS wrap-up no longer

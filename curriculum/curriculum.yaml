@@ -28,6 +28,8 @@ meta:
 levels:
   3PS:
     timing:
+      session_minutes: 60
+      session_source: maintainer correction (v1.1.3)
       weekly: 1h30
       teaching_weeks: 28
       yearly_hours: 42
@@ -38,17 +40,19 @@ levels:
       - contracted to be / have
       - Wh-questions
     terms:
-      1: [My First English Class, "Me, My Family and My Friends", My School]
+      1: ["Me, My Family and My Friends", My School]
       2: [My Home, My Playtime]
       3: [My Pets, My Fancy Birthday]
+    # 3PS has 6 sequences. My First English Class is a
+    # pre-sequence (intro before Sequence 1), not a 7th sequence.
+    pre_sequence:
+      name: My First English Class
+      term: 1
+      themes: [alphabet, classroom commands, greetings]
+      grammar: [imperatives]
+      phonics: verify
+      handwriting: verify
     sequences:
-      - name: My First English Class
-        term: 1
-        opening_sequence: true
-        themes: [alphabet, classroom commands, greetings]
-        grammar: [imperatives]
-        phonics: verify
-        handwriting: verify
       - name: Me, My Family and My Friends
         term: 1
         themes: [family members, numbers 0-10, introductions]
@@ -88,6 +92,8 @@ levels:
 
   4PS:
     timing:
+      session_minutes: 60
+      session_source: maintainer correction (v1.1.3)
       weekly: verify
       note: 3PS figures are sourced; do not assume identical 4PS volume
     grammar_scope:

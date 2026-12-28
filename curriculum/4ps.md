@@ -9,6 +9,7 @@ Items not sourced are marked
 
 | Item | Value |
 |---|---|
+| Session duration | 60 minutes (per maintainer) |
 | Weekly / yearly volume | *Verify with your inspector's annual allotment* (3PS is 1h30/week, 28 weeks, 42h/year per the Didactic Guide 2022; do not assume identical figures for 4PS without checking) |
 | Assessment rhythm | Diagnostic at year start · progress check at each sequence end · term exams December / March / May |
 

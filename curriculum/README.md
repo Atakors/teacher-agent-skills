@@ -9,7 +9,7 @@ never happens.
 
 | File | Contents |
 |---|---|
-| [`3ps.md`](3ps.md) | Year 3 (first year of English): timing, term map, 7 sequences |
+| [`3ps.md`](3ps.md) | Year 3 (first year of English): timing, term map, pre-sequence + 6 sequences |
 | [`4ps.md`](4ps.md) | Year 4: timing, term map, 5 sequences |
 | [`5ps.md`](5ps.md) | Year 5: timing, term map, 3 sequences (+ allotment variation note) |
 | [`curriculum.yaml`](curriculum.yaml) | The same data, machine-readable — parse this, don't scrape the Markdown |
@@ -42,6 +42,8 @@ Year (3PS / 4PS / 5PS)
   *I read and discover* · *I read and write* · *I play roles*.
   A session combines rubrics; it is not one rubric per session
   unless the allotment says so.
+- 3PS opens with a **pre-sequence** (*My First English Class*)
+  before its 6 sequences; it is not a seventh sequence.
 - **Progress check** at the end of every sequence.
 - **Diagnostic** assessment at the start of the year, then
   **term exams** in December, March, and May.
@@ -70,11 +72,11 @@ Year (3PS / 4PS / 5PS)
 
 ## Timing at a glance
 
-| Level | Weekly | Weeks | Yearly | Assessment / remediation |
-|---|---|---|---|---|
-| 3PS | 1h30 | 28 | 42h | 4 weeks |
-| 4PS | verify with your inspector's annual allotment | — | — | progress check per sequence; term exams Dec / Mar / May |
-| 5PS | verify with your inspector's annual allotment | — | — | progress check per sequence; term exams Dec / Mar / May |
+| Level | Session | Weekly | Weeks | Yearly | Assessment / remediation |
+|---|---|---|---|---|---|
+| 3PS | 60 min | 1h30 | 28 | 42h | 4 weeks |
+| 4PS | 60 min | verify with your inspector's annual allotment | — | — | progress check per sequence; term exams Dec / Mar / May |
+| 5PS | verify with your inspector's annual allotment | verify with your inspector's annual allotment | — | — | progress check per sequence; term exams Dec / Mar / May |
 
 3PS timing is sourced from the Didactic Guide 2022. The same
 weekly volume is widely used in 4PS/5PS allotments, but it is

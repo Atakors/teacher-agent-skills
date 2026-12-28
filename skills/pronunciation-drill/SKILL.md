@@ -24,8 +24,9 @@ sequence's lexis theme.
   and **/ʃ/ vs /dʒ/** (*she* vs *job*-type words).
 - 3PS phonics placement per sequence is allotment-level detail:
   verify with your inspector's annual allotment rather than
-  inventing a phonics order. Alphabet work belongs to the opening
-  sequence, *My First English Class*.
+  inventing a phonics order. Alphabet work belongs to the
+  pre-sequence, *My First English Class* (3PS has 6 sequences;
+  the pre-sequence is the intro before Sequence 1).
 
 Sounds outside the current sequence (the error map below) are
 remedial work: fine when a teacher reports the error, but label
