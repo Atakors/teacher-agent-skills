@@ -26,12 +26,14 @@ Exercises use **only that sequence's lexis theme and the level's
 grammar scope** — never out-of-sequence grammar, however fun the
 exercise type is:
 
-- 3PS *My Home* (Term 2): rooms + *next to / opposite*, recycling
-  *in / on / under*. No present-simple "He lives…" paradigms.
-- 4PS *Food and Health* (Term 2): healthy/unhealthy sorting,
-  body parts, health problems, plurals. No past-tense food diary.
-- 5PS *Hometown / Directions / Signs* (Term 2): amenities,
-  directions, signs, articles + prepositions. Map-labelling fits
+- 3PS *Home* (Term 2): rooms + *next to / opposite*. Present
+  simple only as taught chunks (*be/have/live/love*) — no
+  paradigms, no past, no *can/can't*.
+- 4PS *Food & Health* (Term 2): healthy food, body parts,
+  health problems. No past-tense food diary.
+- 5PS *Hometown Amenities & Directions and Signs* (Term 2):
+  amenities, directions (imperative), signs, prepositions
+  *straight ahead / between*. Map-labelling fits
   the sequence; a comparative "bigger town" exercise does not.
 
 Revision worksheets sample only sequences already taught that

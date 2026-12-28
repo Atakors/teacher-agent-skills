@@ -1,5 +1,58 @@
 # Changelog
 
+## v1.2.0 — 2026-12-28 · Official Didactic Guides
+
+Curriculum rebuilt from the maintainer's official PDFs:
+*Didactic Guide of English — Key Stage 1* (Ministry of National
+Education / CNP, 2023, 3PS + 4PS) and *Key Stage 3* (2024,
+5PS). Summarised in our own words; no guide text copied.
+
+### Changed
+- `curriculum/3ps.md`, `4ps.md`, `5ps.md`, `curriculum.yaml`:
+  exact 2 sections per sequence with communicative objectives
+  from the guides' topics tables; year grammar, phonics,
+  handwriting, lexis themes, numbers range (3PS 0–10, 4PS
+  11–30, 5PS cardinals 31–100 + ordinals 1st–10th), reading /
+  writing targets, year projects (My Pictionary / Mini
+  Dictionary / My booklet).
+- Timing sourced for **all** levels: 1h30/week, 28 weeks,
+  42h/year, 4 assessment/remediation weeks, three assessment
+  pauses per year (3PS 3×2h, 4PS 3×2h15, 5PS 3×2h). 5PS
+  session length is 45 minutes per the guide (was "verify").
+- Session rubrics per level: 3PS 4/section, 4PS 5/section
+  (adds *I Read & Enjoy*), 5PS 8/section (*I Get Ready* …
+  *I Check my Progress*). Initial-situation → progress-check
+  rhythm documented.
+- Skill gates (`lesson-plan-dz`, `pronunciation-drill`,
+  `exam-maker`) updated to the guide facts.
+
+### Fixed (contradictions with the guides)
+- 5PS phonics: /ʒ/ (*pleasure*) — was written /ʃ/ vs /dʒ/;
+  full 5PS set is /j/ /ʒ/ /dʒ/ /ŋ/ /w/ + intonation.
+- *Can* is 5PS programme, for requests only (was absent);
+  still banned in 3PS/4PS scope.
+- 4PS grammar ceiling corrected: present continuous (as met),
+  *how many*, *do/does* yes/no, demonstratives, *the*,
+  *behind / in front of / on the left/right* — replacing the
+  allotment-only list (*there is/are*, possessive adjectives,
+  plurals as the headline scope).
+- 3PS grammar widened to the guide: present-simple chunks
+  (*be/have/live/love*), yes/no questions, prepositions
+  *in/on* + *in/next to/opposite*, articles *a/an*.
+- 4PS *Food & Health*: guide objective is healthy food (the
+  healthy/unhealthy sort is allotment practice); seasons moved
+  to allotment note. Sequence/section titles now match the
+  guides (e.g. 3PS *Birthday*, allotment title *My Fancy
+  Birthday* noted).
+
+### Kept (maintainer overrides / allotment detail)
+- ★ 3PS pre-sequence + 6 sequences; ★ 60-minute sessions in
+  3PS/4PS (guides say 45 — both figures shown).
+- December/March/May term exams and term split: annual
+  allotment (guides specify pauses, not exam months).
+- 5PS Term 3 Food & Health / Animals: allotment variation,
+  not in the guide — still flagged verify.
+
 ## v1.1.3 — 2026-12-28 · Maintainer corrections
 
 Corrections from the maintainer (a practising Algerian primary

@@ -15,14 +15,14 @@ Locate the lesson in [`curriculum/`](../../curriculum/README.md)
 The ticket tests **only that sequence's lexis and grammar scope** —
 never grammar from a later year. Concrete anchors:
 
-- 3PS *My School* (Term 1): ticket may test school objects,
-  colours, *in / on / under*, articles. It may not test present
-  simple routines — that is 4PS.
-- 4PS *School* (Term 1): facilities + *there is / are* +
-  prepositions; a listening item may use the sequence phonics
-  /ʊ/ vs /uː/ and /ð/.
+- 3PS *School* (Term 1): ticket may test school objects,
+  colours, subjects, days, prepositions, articles *a/an*.
+  It may not test past tense or *can/can't* — out of 3PS scope.
+- 4PS *School* (Term 1): facilities + mapping prepositions
+  (*on the left/right, behind, in front of*); a listening item
+  may use year phonics /ʊ/ vs /uː/ and /ð/.
 - 5PS *Jobs, Occupations and Hobbies* (Term 1): *like / love /
-  enjoy* + yes/no and Wh-questions; phonics /ŋ/, /ʃ/ vs /dʒ/.
+  enjoy* + gerund, yes/no and Wh-questions; phonics /ŋ/, /dʒ/, /ʒ/.
 
 A sequence-end ticket doubles as the sequence **progress check**;
 a term-end ticket samples only that term's sequences (term exams

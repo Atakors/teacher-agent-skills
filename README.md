@@ -50,21 +50,32 @@ get a colleague.
 
 Skills are only as good as the programme they teach inside.
 [`curriculum/`](curriculum/README.md) encodes the actual
-Algerian primary English programme — sourced from the
-**Didactic Guide 2022** (Ministry of National Education / CNP)
-and teachers' annual allotments:
+Algerian primary English programme — rebuilt from the official
+**Didactic Guides** (Ministry of National Education / CNP:
+Key Stage 1, 2023 for 3PS/4PS; Key Stage 3, 2024 for 5PS),
+with annual-allotment detail and maintainer corrections
+flagged where they apply:
 
-- **3PS** — 60-minute sessions, 1h30/week, 28 weeks, 42h/year,
-  4 weeks assessment/remediation. A pre-sequence (*My First
-  English Class*) plus 6 sequences, from *Me, My Family and My
-  Friends* to *My Fancy Birthday*; grammar capped at imperatives,
-  contracted *to be / have*, Wh-questions.
-- **4PS** — 60-minute sessions. *Family and Friends · School |
-  Fun Time and Games · Food and Health | Animals*; present simple, *there is / are*,
-  possessive adjectives, plurals; phonics /ʊ/ vs /uː/, /ð/.
-- **5PS** — *Jobs, Occupations and Hobbies | Hometown /
-  Directions / Signs | Holidays and Travelling*; *like / love /
-  enjoy*, yes/no + Wh-questions; phonics /ŋ/, /ʃ/ vs /dʒ/.
+- **3PS** — 60-minute sessions (guide: 45), 1h30/week,
+  28 weeks, 42h/year. A pre-sequence (*My First English Class*)
+  plus 6 sequences × 2 sections, *Family & Friends* to
+  *Birthday*, each section with its communicative objectives;
+  grammar capped at imperatives, contracted *to be / have*,
+  present-simple chunks, Wh-/yes-no questions — no past, no
+  *can/can't*.
+- **4PS** — 60-minute sessions (guide: 45), same weekly volume.
+  5 sequences × 2 sections: *Family & Friends · School |
+  Fun Time & Games · Food & Health | Animals*; adds *the*,
+  *behind / in front of / on the left/right*, demonstratives,
+  present continuous as met, *how many*; phonics /ʊ/ /ə/
+  /iː/ /ɑː/ /ɔː/ /ɜː/ /uː/, /θ/ /ð/ /ʃ/ /tʃ/; cursive
+  handwriting, form-filling.
+- **5PS** — 45-minute sessions (guide), same weekly volume.
+  3 sequences × 2 sections, 8 sessions per section:
+  *Jobs, Occupations & Hobbies | Hometown Amenities &
+  Directions and Signs | Holidays & Travelling*;
+  *like / love / enjoy* + gerund, *can* for requests only,
+  possessive *'s*; phonics /j/ /ʒ/ /dʒ/ /ŋ/ /w/ + intonation.
   (Some allotments add Food & Health / Animals in Term 3 —
   flagged in the files, not hidden.)
 
@@ -74,8 +85,10 @@ locate level + term + sequence in the curriculum before
 generating, and must never teach or test out-of-sequence
 grammar. Session rubrics (*I sing and have fun · I listen and
 repeat · I read and discover · I read and write · I play
-roles*), sequence progress checks, and December/March/May term
-exams are all in there. Machine-readable version:
+roles* — the rubric set differs per level, see
+`curriculum/README.md`), initial situations, sequence progress
+checks, assessment pauses, and December/March/May term exams
+(allotment) are all in there. Machine-readable version:
 [`curriculum/curriculum.yaml`](curriculum/curriculum.yaml).
 Anything unsourced is marked "verify with your inspector's
 annual allotment" — this repo does not invent programme facts.
@@ -189,6 +202,15 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 
 ## Changelog
 
+**v1.2.0** — curriculum rebuilt from the official Didactic
+Guides (Key Stage 1, 2023; Key Stage 3, 2024): exact sections
+and communicative objectives per sequence, year grammar /
+phonics / handwriting scope, session rubrics per level,
+assessment pauses, timing for all levels. Contradictions with
+the guides fixed (5PS phonics /ʒ/ not /ʃ/; *can* only in 5PS,
+for requests; present continuous in 4PS). Maintainer
+corrections kept on top: 3PS pre-sequence + 6 sequences,
+60-minute 3PS/4PS sessions.
 **v1.1.3** — maintainer corrections: 3PS has 6 sequences
 (*My First English Class* is a pre-sequence, not a seventh);
 sessions are 60 minutes in 3PS and 4PS (example retimed);

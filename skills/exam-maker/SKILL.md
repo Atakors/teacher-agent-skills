@@ -54,12 +54,13 @@ single item (`curriculum.yaml` is machine-readable). Term exams
 fall in **December, March, and May** and test **only that term's
 sequences**, inside the level's grammar scope:
 
-- 3PS December: *Me, My Family and My Friends* + *My School*
-  (family, numbers 0–10, school objects, colours, *in / on /
-  under*, articles). No present simple — that is 4PS.
-- 4PS March: *Fun Time and Games* + *Food and Health* (activities,
-  seasons, healthy/unhealthy food, plurals). *Animals* is Term 3 —
-  keep it out of the March paper.
+- 3PS December: *Family & Friends* + *School* (family,
+  numbers 0–10, school objects, colours, subjects, days,
+  prepositions *in / next to / opposite*, articles *a/an*,
+  contracted *to be / have* chunks). No past, no *can/can't*.
+- 4PS March: *Fun Time & Games* + *Food & Health* (activities,
+  games, healthy food, body parts, health problems).
+  *Animals* is Term 3 — keep it out of the March paper.
 - 5PS May: *Holidays and Travelling* + year recycling. Food &
   Health / Animals appear in some 5PS Term 3 allotments only —
   include them **only** if taught; verify with your inspector's

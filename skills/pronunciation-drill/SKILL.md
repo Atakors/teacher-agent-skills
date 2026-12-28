@@ -16,17 +16,24 @@ Check [`curriculum/`](../../curriculum/README.md) first
 current sequence actually teaches, with words from that
 sequence's lexis theme.
 
-- 4PS *School* (Term 1): **/ʊ/ vs /uː/** (*book* vs *school*-type
-  words) and **/ð/** (*the, this, that*). A *this/that* drill
-  here recycles 3PS *My Playtime* demonstratives — good design.
-- 5PS *Jobs, Occupations and Hobbies* (Term 1): **/ŋ/**
-  (*sing, reading* — hobbies in *-ing* after *like/love/enjoy*)
-  and **/ʃ/ vs /dʒ/** (*she* vs *job*-type words).
-- 3PS phonics placement per sequence is allotment-level detail:
-  verify with your inspector's annual allotment rather than
-  inventing a phonics order. Alphabet work belongs to the
-  pre-sequence, *My First English Class* (3PS has 6 sequences;
-  the pre-sequence is the intro before Sequence 1).
+Year phonics scope is set by the Didactic Guides (Key Stage 1
+2023 / Key Stage 3 2024); exact sound order inside a sequence
+follows the guide's learning plan / your allotment.
+
+- 3PS: sounding alphabet letters and numbers; vowel /ɪ/
+  (*live, in*); short vowels /æ/ /ɒ/ /e/ /ʌ/; consonant
+  discrimination. Alphabet work belongs to the pre-sequence,
+  *My First English Class* (3PS has 6 sequences; the
+  pre-sequence is the intro before Sequence 1).
+- 4PS: vowels /ʊ/ /ə/ and /iː/ /ɑː/ /ɔː/ /ɜː/ /uː/;
+  consonants /θ/ /ð/ /ʃ/ /tʃ/. E.g. *School* (Term 1) is a
+  natural home for **/ʊ/ vs /uː/** (*book* vs *school*) and
+  **/ð/** (*the, this, that*).
+- 5PS (implicit): consonants /j/ (*yes, young*), /ʒ/
+  (*pleasure, television*), /dʒ/ (*just, job*), /ŋ/ (*sing,
+  reading* — hobbies in *-ing* after *like/love/enjoy*), /w/
+  (*water, wet*); intonation of statements, Wh- and yes/no
+  questions, exclamations.
 
 Sounds outside the current sequence (the error map below) are
 remedial work: fine when a teacher reports the error, but label

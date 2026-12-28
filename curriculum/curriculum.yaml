@@ -1,187 +1,268 @@
 # Algerian Primary English curriculum — machine-readable.
 # Mirrors curriculum/3ps.md, 4ps.md, 5ps.md. If they disagree,
 # the Markdown files (and your inspector's annual allotment) win.
-# "verify" = not sourced; verify with your inspector's annual allotment.
+# "verify" = allotment-level detail, not in the Didactic Guides.
 
 meta:
   programme: Algerian primary English
   levels: [3PS, 4PS, 5PS]
   sources:
-    - Didactic Guide 2022 (Ministry of National Education / CNP) — 3PS timing, sequences, lexis, grammar
-    - Annual allotments circulated to primary English teachers — 4PS/5PS sequence order and term split
+    - Didactic Guide of English, Key Stage 1 (Ministry of National Education / CNP, 2023) — 3PS + 4PS syllabus, topics, planning
+    - Didactic Guide of English, Key Stage 3 (Ministry of National Education / CNP, 2024) — 5PS syllabus, topics, planning
+    - Annual allotments — term split, December/March/May term exams, 5PS Term 3 variation
+    - Maintainer corrections — 3PS pre-sequence + 6 sequences; 60-minute sessions in 3PS/4PS
   structure: [year, term, sequence, section, session]
-  session_rubrics:
-    - I sing and have fun
-    - I listen and repeat
-    - I read and discover
-    - I read and write
-    - I play roles
   assessment:
-    diagnostic: start of year
-    progress_check: end of every sequence
+    diagnostic: start of year / initial situation at Sequence 1 opening
+    progress_check: end of every sequence (same task types as initial situation)
+    pauses: 3 assessment/remediation/standardisation pauses per year (see level timing)
     term_exams:
       term_1: December
       term_2: March
       term_3: May
+      source: annual allotment (not specified in the guides)
     rule: exams test only sequences already taught
 
 levels:
   3PS:
     timing:
       session_minutes: 60
-      session_source: maintainer correction (v1.1.3)
+      session_source: maintainer correction (guide says 45 minutes twice a week)
       weekly: 1h30
       teaching_weeks: 28
       yearly_hours: 42
       assessment_remediation_weeks: 4
-      source: Didactic Guide 2022 (Ministry/CNP)
+      pauses: "3 x 2h after Sequences 2, 4, 6"
+      sections_per_sequence: 2
+      sessions_per_section: 4
+      session_rubrics:
+        - I Sing & Have Fun (10 min) + I Listen & Repeat (35 min)
+        - I Read & Discover
+        - I Read & Write
+        - I Play Roles
+      project: My Pictionary
+      reading_target_words: 30
     grammar_scope:
       - imperatives
       - contracted to be / have
-      - Wh-questions
+      - present simple chunks (to be / to have / to live / to love)
+      - Wh-questions (how, what, where, when)
+      - yes/no questions
+      - prepositions of time (in, on) and location (in, next to, opposite)
+      - articles a / an
+      - pronouns (as met in sequences)
+    phonics_scope:
+      - sounding alphabet letters and numbers
+      - vowel /ɪ/ (live, in)
+      - short vowels /æ/ /ɒ/ /e/ /ʌ/
+      - consonant discrimination
+    handwriting: print style, lower + upper case, numbers as numerals, sizing/spacing/alignment
+    lexis_themes: [salutations, numbers 0-10, days of the week, family/friends/mates, languages, colours, school things, school subjects, home (flat/house), toys, pets, adjectives, party lexis]
     terms:
-      1: ["Me, My Family and My Friends", My School]
-      2: [My Home, My Playtime]
-      3: [My Pets, My Fancy Birthday]
+      1: [Family & Friends, School]
+      2: [Home, Playtime]
+      3: [Pets, Birthday]
     # 3PS has 6 sequences. My First English Class is a
-    # pre-sequence (intro before Sequence 1), not a 7th sequence.
+    # pre-sequence (maintainer), not a 7th sequence; the guide
+    # lists the 6 sequences only.
     pre_sequence:
       name: My First English Class
       term: 1
       themes: [alphabet, classroom commands, greetings]
       grammar: [imperatives]
-      phonics: verify
-      handwriting: verify
+      source: maintainer structure
     sequences:
-      - name: Me, My Family and My Friends
+      - name: Family & Friends
         term: 1
-        themes: [family members, numbers 0-10, introductions]
-        grammar: [contracted to be / have, Wh-questions]
-        phonics: verify
-        handwriting: verify
-      - name: My School
+        sections:
+          - name: Family
+            objectives: introduce family members (relationship, name); ask/answer about names; greet and take leave
+          - name: Friends
+            objectives: introduce oneself (name, age, language, residence) and a friend (name, age); ask/answer about a friend's name and age
+      - name: School
         term: 1
-        themes: [school objects, colours, days of the week, subjects]
-        grammar: [prepositions in/on/under, to be, articles]
-        phonics: verify
-        handwriting: verify
-      - name: My Home
+        sections:
+          - name: School Objects
+            objectives: name, identify and locate classroom objects and colours; ask/answer about objects and colours
+          - name: School Subjects
+            objectives: name and identify school subjects and days of the week; ask/answer about subjects and days
+      - name: Home
         term: 2
-        themes: [rooms, house vs flat]
-        grammar: [prepositions next to/opposite]
-        phonics: verify
-        handwriting: verify
-      - name: My Playtime
+        sections:
+          - name: Describing a House
+            objectives: name and identify rooms in a flat/house; ask/answer about rooms
+          - name: Locating Rooms in a House
+            objectives: locate people and rooms; ask/answer about people in the home
+      - name: Playtime
         term: 2
-        themes: [toys]
-        grammar: [Wh-questions, demonstrative this]
-        phonics: verify
-        handwriting: verify
-      - name: My Pets
+        sections:
+          - name: Toys
+            objectives: name and identify toys; ask/answer about toys
+          - name: Favourite Toy
+            objectives: name favourite toys and colours; ask/answer about someone's favourite toy and its colour
+      - name: Pets
         term: 3
-        themes: [pet vocabulary, body parts, big/small]
-        grammar: [contracted to be / have (recycled)]
-        phonics: verify
-        handwriting: verify
-      - name: My Fancy Birthday
+        sections:
+          - name: Pets
+            objectives: name and identify pets; ask/answer about pets' names
+          - name: Pet's Body Parts
+            objectives: name and identify pets' body parts; ask/answer about them
+      - name: Birthday
         term: 3
-        themes: [birthday objects, face parts, feelings]
-        grammar: [articles]
-        phonics: verify
-        handwriting: verify
+        allotment_title: My Fancy Birthday
+        sections:
+          - name: Party Invitation
+            objectives: offers and invitations; express/respond to thanks; ask/answer about party time
+          - name: Party Celebration
+            objectives: name party objects and foods; express wishes, feelings and emotions in simple words
 
   4PS:
     timing:
       session_minutes: 60
-      session_source: maintainer correction (v1.1.3)
-      weekly: verify
-      note: 3PS figures are sourced; do not assume identical 4PS volume
+      session_source: maintainer correction (guide says 45 minutes twice a week)
+      weekly: 1h30
+      teaching_weeks: 28
+      yearly_hours: 42
+      assessment_remediation_weeks: 4
+      pauses: "3 x 2h15 (3 sessions)"
+      sections_per_sequence: 2
+      sessions_per_section: 5
+      session_rubrics:
+        - I Sing & Have Fun (10 min) + I Listen & Repeat (35 min)
+        - I Read & Discover
+        - I Read & Enjoy
+        - I Read & Write
+        - I Play Roles
+      project: Mini Dictionary
+      reading_target_words: 40
+      writing_target: complete a form with personal details
     grammar_scope:
-      - present simple
-      - there is / there are
-      - possessive adjectives
-      - plurals
+      - nouns and topic adjectives
+      - article the
+      - prepositions of location (on the left/right, behind, in front of)
+      - pronouns (they, you, we) and demonstratives (this, that, these, those)
+      - present simple chunks (love / like / prefer)
+      - present continuous (as met in sequences)
+      - Wh-questions (how, what, where, when, how many)
+      - yes/no questions (do/does, is/are, is there/are there)
+      - interjections
+    phonics_scope:
+      - vowels /ʊ/ /ə/ and /iː/ /ɑː/ /ɔː/ /ɜː/ /uː/
+      - consonants /θ/ /ð/ /ʃ/ /tʃ/
+    handwriting: print to connected (cursive); numbers in letters; complete forms
+    lexis_themes: [numbers 11-30, extended family, friends and keypals, languages and nationalities, school mapping, fun time, games, body, health, food, farm/zoo animals]
     builds_on: 3PS grammar scope
     terms:
-      1: [Family and Friends, School]
-      2: [Fun Time and Games, Food and Health]
+      1: [Family & Friends, School]
+      2: [Fun Time & Games, Food & Health]
       3: [Animals]
     sequences:
-      - name: Family and Friends
+      - name: Family & Friends
         term: 1
-        themes:
-          - family and jobs
-          - friends, countries, nationalities, languages
-          - e-pals
-        grammar: [present simple, possessive adjectives]
-        phonics: verify
-        handwriting: verify
+        sections:
+          - name: Family
+            objectives: introduce family members (relationship, name, age, occupation, residence); ask/answer about family members
+          - name: Friends
+            objectives: introduce friends/e-pals (name, age, occupation, nationality, residence, language); name countries and nationalities; ask/answer about friends/e-pals
       - name: School
         term: 1
-        themes: [school facilities, mapping, prepositions]
-        grammar: [prepositions, there is / there are]
-        phonics: [/ʊ/ vs /uː/, /ð/]
-        handwriting: verify
-      - name: Fun Time and Games
+        sections:
+          - name: Facilities
+            objectives: name school facilities; ask/answer about them
+          - name: Mapping
+            objectives: locate school facilities; ask/answer about their location
+      - name: Fun Time & Games
         term: 2
-        themes: [activities, games, seasons]
-        grammar: [present simple (recycled), plurals]
-        phonics: verify
-        handwriting: verify
-      - name: Food and Health
+        sections:
+          - name: Fun Time
+            objectives: name fun-time activities; ask/answer about favourite activities
+          - name: Games
+            objectives: name games (individual, team, physical, mental, digital); ask/answer about favourite games
+      - name: Food & Health
         term: 2
-        themes: [healthy/unhealthy food, body parts, health problems]
-        grammar: [plurals, present simple (recycled)]
-        phonics: verify
-        handwriting: verify
+        sections:
+          - name: Food (healthy food)
+            objectives: name healthy food; ask/answer about healthy food
+          - name: Health
+            objectives: name body parts; ask/answer about common health problems
       - name: Animals
         term: 3
-        themes: [farm animals, zoo animals]
-        grammar: [there is / there are, plurals, possessive adjectives (recycled)]
-        phonics: verify
-        handwriting: verify
+        sections:
+          - name: Farm
+            objectives: name farm animals; ask/answer about animals (name, food, body parts, size, colour)
+          - name: Zoo
+            objectives: name zoo animals; ask/answer about animals (name, food, body parts, colour, size, habitat)
 
   5PS:
     timing:
-      weekly: verify
-      note: 3PS figures are sourced; do not assume identical 5PS volume
+      session_minutes: 45
+      session_source: Didactic Guide Key Stage 3 (45 minutes twice a week)
+      weekly: 1h30
+      teaching_weeks: 28
+      yearly_hours: 42
+      assessment_remediation_weeks: 4
+      pauses: "3 x 2h after Sequences 1, 2, 3"
+      sections_per_sequence: 2
+      sessions_per_section: 8
+      session_rubrics:
+        - I Get Ready (Section 1 only, initial situation)
+        - I Listen & Interact
+        - I Listen & Discover
+        - I Read & Understand
+        - I Read & Discover
+        - I Learn & Enjoy
+        - I Learn to Write
+        - I Write
+        - I Check my Progress (Section 2 closing session)
+      project: My booklet
+      reading_target_words: 40
+      writing_target_words: 20
     grammar_scope:
-      - present simple with like / love / enjoy
-      - yes/no questions
-      - Wh-questions
-      - articles
-      - prepositions
+      - present simple with like / love / enjoy + gerund
+      - imperative (showing the way)
+      - modal can (requests only)
+      - possessive case 's
+      - prepositions (straight ahead, between; by, on)
+      - exclamations (what a...!)
+      - simple sentences, word order, subject-verb agreement
+      - Wh-questions and yes/no questions
+    phonics_scope:
+      - consonants /j/ /ʒ/ /dʒ/ /ŋ/ /w/
+      - intonation (simple sentences, Wh- and yes/no questions, exclamations)
+    handwriting: writing mechanics (capitalisation, punctuation incl. hyphen, spelling, word order); dictation
+    lexis_themes: [jobs and occupations, hobbies, hometown/village/city mapping, directions and signs, travelling, holidays, cardinals 31-100, ordinals 1st-10th]
     builds_on: 3PS + 4PS grammar scope
     terms:
-      1: [Jobs Occupations and Hobbies]
-      2: [Hometown/City/Village Amenities Directions and Signs]
-      3: [Holidays and Travelling]
+      1: [Jobs, Occupations & Hobbies]
+      2: [Hometown/City/Village Amenities & Directions and Signs]
+      3: [Holidays & Travelling]
     allotment_variation:
       note: >-
-        Some annual allotments also list Food and Health / Animals
-        in 5PS Term 3. Verify with your inspector's annual allotment
-        before planning Term 3 or writing the May exam.
-      sequences: [Food and Health, Animals]
+        Some annual allotments also list Food & Health / Animals
+        in 5PS Term 3; the Didactic Guide programme is the
+        3 sequences only. Verify with your inspector's annual
+        allotment before planning Term 3 or writing the May exam.
+      sequences: [Food & Health, Animals]
       term: 3
     sequences:
-      - name: Jobs, Occupations and Hobbies
+      - name: Jobs, Occupations & Hobbies
         term: 1
-        themes: [jobs and occupations, hobbies]
-        grammar:
-          - present simple like/love/enjoy
-          - yes/no questions
-          - Wh-questions
-        phonics: [/ŋ/, /ʃ/ vs /dʒ/]
-        handwriting: verify
-      - name: Hometown/City/Village Amenities, Directions and Signs
+        sections:
+          - name: Jobs and Occupations
+            objectives: name/identify jobs, occupations and places of work; ask/answer about family/friends' jobs
+          - name: Hobbies
+            objectives: identify/name hobbies and favourite hobbies; ask/answer about favourite hobbies
+      - name: Hometown/City/Village Amenities & Directions and Signs
         term: 2
-        themes: [amenities, directions, signs]
-        grammar: [articles, prepositions]
-        phonics: verify
-        handwriting: verify
-      - name: Holidays and Travelling
+        sections:
+          - name: Hometown / City / Village Amenities
+            objectives: name/identify amenities; ask/answer about amenities and their location
+          - name: Directions and Signs
+            objectives: ask for and show the way to amenities
+      - name: Holidays & Travelling
         term: 3
-        themes: [holidays, travelling]
-        grammar: [recycling of year scope; new grammar verify]
-        phonics: verify
-        handwriting: verify
+        sections:
+          - name: Holidays
+            objectives: name common holiday places; ask/answer about destinations
+          - name: Travelling
+            objectives: name/identify means of transportation; ask/answer about favourite way of travelling

@@ -1,107 +1,123 @@
 # 5PS — Year 5 Primary English
 
-Sequence order, lexis themes, and grammar below follow the
-annual allotments circulated to primary English teachers.
-Items not sourced are marked
-*verify with your inspector's annual allotment*.
+Source: *Didactic Guide of English — Key Stage 3* (Ministry of
+National Education / CNP, 2024), Year 5 syllabus, topics table
+and planning framework. Summarised here in our own words; the
+guide itself is the authority.
 
-> ⚠️ **Known allotment variation:** some annual allotments also
-> list **Food and Health / Animals** content in 5PS Term 3
-> (recycling or re-teaching 4PS sequences before the move to
-> middle school). Others end the year with Holidays and
-> Travelling only. **Verify with your inspector's annual
-> allotment** which version your school follows before planning
+> ⚠️ **Allotment variation (not in the guide):** some annual
+> allotments also list Food & Health / Animals content in 5PS
+> Term 3. The guide's programme is the 3 sequences below only.
+> Verify with your inspector's annual allotment before planning
 > Term 3 or writing the May exam.
 
 ## Timing
 
 | Item | Value |
 |---|---|
-| Weekly / yearly volume | *Verify with your inspector's annual allotment* (3PS is 1h30/week, 28 weeks, 42h/year per the Didactic Guide 2022; do not assume identical figures for 5PS without checking) |
-| Assessment rhythm | Diagnostic at year start · progress check at each sequence end · term exams December / March / May |
+| Session duration | 45 minutes, twice a week (guide). Plan 45 by default; stretch to 60 only if your allotment timetables it |
+| Weekly volume | 1h30 / week |
+| Teaching weeks | 28 weeks |
+| Yearly volume | 42 hours |
+| Assessment / remediation | 4 weeks of the year; three 2-hour pauses for assessment, remediation and standardisation |
+| Sequence structure | 3 sequences × 2 sections; each section = 6 hours over 4 weeks, 8 sessions (guide timing) |
+
+Domain timing in the guide: oral comprehension 17h, written
+comprehension 11h, written production 14h. Reading target:
+short messages of about 40 words. Writing target: a message of
+about 20 words from notes, plus dictation. Year project:
+**My booklet** (productions, drawings, maps, posters).
 
 ## Term map
 
-| Term | Sequences | Term exam |
+Term split follows the annual allotment; the guide's own rhythm
+is one sequence per term, each followed by a pause.
+
+| Term | Sequence | Pause / exam |
 |---|---|---|
-| Term 1 | Jobs, Occupations and Hobbies | December |
-| Term 2 | Hometown / City / Village Amenities, Directions and Signs | March |
-| Term 3 | Holidays and Travelling (+ Food & Health / Animals in some allotments — see variation note) | May |
+| Term 1 | 1. Jobs, Occupations & Hobbies | Pause 1 · December exam (allotment) |
+| Term 2 | 2. Hometown / City / Village Amenities & Directions and Signs | Pause 2 · March exam (allotment) |
+| Term 3 | 3. Holidays & Travelling (+ Food & Health / Animals in some allotments — see note) | Pause 3 · May exam (allotment) |
 
-## Grammar scope for the whole year (do not exceed)
+## Session rubrics (per section, guide order)
 
-- Present simple with *like / love / enjoy* (+ *-ing* after them,
-  as met in the Jobs & Hobbies sequence)
-- Yes/no questions and Wh-questions
-- Articles and prepositions (in the Hometown / Directions
-  sequence)
+Section 1 (8 sessions): *I Get Ready* (initial situation, only
+at the start of Section 1) · *I Listen & Interact* ·
+*I Listen & Discover* · *I Read & Understand* ·
+*I Read & Discover* · *I Learn & Enjoy* · *I Learn to Write* ·
+*I Write*.
 
-Built on 3PS + 4PS scope (imperatives, contracted *to be /
-have*, Wh-questions, prepositions, articles, present simple,
-*there is / are*, possessive adjectives, plurals). Do not import
-middle-school grammar (past narratives, comparatives systems,
-future forms) into 5PS materials unless the teacher's allotment
-explicitly includes it — *verify with your inspector's annual
-allotment*.
+Section 2 (8 sessions): same list without *I Get Ready*,
+closing with *I Check my Progress* (same task types as
+*I Get Ready*, kept in the pupil's portfolio for comparison).
 
-## Sequences
+Grammar and pronunciation are taught implicitly — through use,
+games and recycling, without terminology.
 
-Section titles follow the lexis themes of each sequence; exact
-section wording and handwriting progression —
-*verify with your inspector's annual allotment*.
+## Year grammar scope (implicit — do not exceed)
 
-### 1. Jobs, Occupations and Hobbies (Term 1)
+- Present simple with *like / love / enjoy* + gerund (*-ing*)
+  after them
+- Imperative for showing the way
+- Modal *can* — for requests only
+- Possessive case *'s*
+- Prepositions: location *straight ahead, between…*; movement
+  *by, on*
+- Exclamations (*what a…!*)
+- Simple sentences, word order, subject–verb agreement;
+  Wh-questions and yes/no questions (statements, instructions,
+  questions)
 
-| | |
+No past-tense narration, no comparative system, no future
+forms — those are middle-school programme.
+
+## Year phonics, handwriting, lexis
+
+- **Phonics (implicit):** consonants /j/ (*your, yes, young*),
+  /ʒ/ (*pleasure, division, television*), /dʒ/ (*just, age,
+  judge*), /ŋ/ (*sing, finger, link*), /w/ (*water, wet*);
+  intonation of simple sentences, Wh- and yes/no questions,
+  exclamations.
+- **Writing mechanics:** capitalisation, punctuation (including
+  hyphen), spelling, word order, subject–verb agreement;
+  dictation.
+- **Lexis themes:** jobs and occupations, hobbies,
+  hometown/village/city mapping, showing the way / directions
+  and signs, travelling, holidays; numbers: cardinals 31–100,
+  ordinals 1st–10th.
+
+## Sequences (2 sections each)
+
+### 1. Jobs, Occupations & Hobbies (Term 1)
+
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | Jobs and occupations · Hobbies and free-time likes |
-| Communicative objectives | Name jobs/occupations; say what people do; talk about hobbies with *like / love / enjoy*; ask and answer yes/no and Wh-questions about jobs and hobbies |
-| Lexis | Jobs/occupations; hobbies |
-| Grammar | Present simple with *like / love / enjoy*; yes/no questions; Wh-questions |
-| Phonics | /ŋ/ (e.g. *sing, reading* endings) · /ʃ/ vs /dʒ/ (e.g. *she* vs *job*-type contrast) |
-| Handwriting | Guided paragraph about a job/hobby — *verify with your inspector's annual allotment* |
-| Session rubrics | I listen and repeat · I read and discover · I read and write · I play roles |
+| 1. Jobs and Occupations | Name/identify common jobs and occupations and places of work; ask/answer about family members' and friends' jobs |
+| 2. Hobbies | Identify/name hobbies and family/friends' favourite hobbies; ask/answer about favourite hobbies |
 
-### 2. Hometown / City / Village Amenities, Directions and Signs (Term 2)
+### 2. Hometown / City / Village Amenities & Directions and Signs (Term 2)
 
-| | |
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | Amenities of my hometown/city/village · Asking for and giving directions · Signs |
-| Communicative objectives | Name local amenities; ask for and give simple directions; read common signs |
-| Lexis | Amenities/places in a town or village; direction language; signs |
-| Grammar | Articles; prepositions (recycled and extended) |
-| Phonics | *Verify with your inspector's annual allotment* |
-| Handwriting | Labelling a town map / writing directions — *verify with your inspector's annual allotment* |
-| Session rubrics | I read and discover · I play roles · I read and write |
+| 1. Hometown / City / Village Amenities | Name/identify amenities in the city/hometown/village; ask/answer about amenities and their location |
+| 2. Directions and Signs | Ask for and show the way to amenities in the city/hometown/village |
 
-### 3. Holidays and Travelling (Term 3)
+### 3. Holidays & Travelling (Term 3)
 
-| | |
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | Holidays · Travelling |
-| Communicative objectives | Talk about holidays and travelling with recycled present-simple and question forms |
-| Lexis | Holidays; travel |
-| Grammar | Recycling of the year's scope — new grammar: *verify with your inspector's annual allotment* |
-| Phonics | *Verify with your inspector's annual allotment* |
-| Handwriting | Holiday postcard / guided sentences — *verify with your inspector's annual allotment* |
-| Session rubrics | I sing and have fun · I read and discover · I read and write · I play roles |
-
-### Variation: Food and Health / Animals (Term 3, some allotments)
-
-Some allotments place Food & Health and/or Animals content in
-5PS Term 3. In 4PS these are Term 2 / Term 3 sequences
-respectively (see [`4ps.md`](4ps.md)). If your allotment
-includes them in 5PS, treat them as recycling at 5PS grammar
-scope, and include them in the May exam only if they were
-actually taught that year. *Verify with your inspector's annual
-allotment.*
+| 1. Holidays | Name common holiday places; ask/answer about destinations |
+| 2. Travelling | Name/identify means of transportation; ask/answer about favourite way of travelling |
 
 ## Assessment points
 
-- **Diagnostic** — start of year, on 4PS outcomes.
-- **Progress check** — end of each sequence.
-- **Term exams** — December (Jobs, Occupations and Hobbies),
-  March (Hometown / Directions / Signs), May (Holidays and
-  Travelling + year recycling; + Food & Health / Animals only
-  where the allotment taught them). Exams test only sequences
-  already taught.
+- **Initial situation** (*I Get Ready*) opens every sequence;
+  answers stay in the pupil's portfolio.
+- **Progress check** (*I Check my Progress*) closes every
+  sequence with the same task types.
+- **Pauses 1–3** — 2 hours each after Sequences 1, 2, 3:
+  assessment, remediation, standardisation.
+- **Term exams** December / March / May follow the annual
+  allotment (not specified in the guide) and test only
+  sequences already taught. Food & Health / Animals enter the
+  May paper only where the allotment actually taught them.

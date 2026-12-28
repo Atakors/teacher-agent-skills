@@ -1,142 +1,145 @@
 # 3PS — Year 3 Primary English (first year of English)
 
-Source: Didactic Guide 2022 (Ministry of National Education / CNP).
-Items not in the source are marked
-*verify with your inspector's annual allotment*.
+Source: *Didactic Guide of English — Key Stage 1* (Ministry of
+National Education / CNP, 2023), Year 3 syllabus, topics table
+and planning framework. Summarised here in our own words; the
+guide itself is the authority. Maintainer corrections (marked
+★) override the guide where they conflict.
 
 ## Timing
 
 | Item | Value |
 |---|---|
-| Session duration | 60 minutes (per maintainer) |
+| Session duration | ★ 60 minutes (maintainer). Guide: 45 minutes, twice a week |
 | Weekly volume | 1h30 / week |
 | Teaching weeks | 28 weeks |
 | Yearly volume | 42 hours |
-| Assessment / remediation | 4 weeks |
+| Assessment / remediation | 4 weeks of the year; three 2-hour pauses (after Sequences 2, 4 and 6) for assessment, remediation and standardisation |
+| Sequence structure | 6 sequences × 2 sections; each section = 3 hours over 2 weeks (guide timing) |
+| Sessions per section | 4 — see rubrics below |
+
+Domain timing in the guide: oral work dominates (29h), written
+comprehension 8h, written production 5h. Reading target: simple
+messages of about 30 words. Year project: **My Pictionary**.
 
 ## Term map
 
-| Term | Sequences | Term exam |
+Term split follows the annual allotment; the guide's own rhythm
+is sequence pairs separated by assessment pauses.
+
+| Term | Sequences | Pause / exam |
 |---|---|---|
-| Term 1 | My First English Class (pre-sequence) · 1. Me, My Family and My Friends · 2. My School | December |
-| Term 2 | 3. My Home · 4. My Playtime | March |
-| Term 3 | 5. My Pets · 6. My Fancy Birthday | May |
+| Term 1 | My First English Class (★ pre-sequence) · 1. Family & Friends · 2. School | Pause 1 · December exam (allotment) |
+| Term 2 | 3. Home · 4. Playtime | Pause 2 · March exam (allotment) |
+| Term 3 | 5. Pets · 6. Birthday | Pause 3 · May exam (allotment) |
 
-Diagnostic assessment at the start of the year; a progress check
-closes every sequence.
+★ *My First English Class* is a pre-sequence (intro before
+Sequence 1), not a seventh sequence. The guide's topics table
+lists the 6 sequences only; greetings/commands/alphabet work
+sits inside Sequence 1's opening in the guide.
 
-## Grammar scope for the whole year (do not exceed)
+## Session rubrics (per section, guide order)
 
-- Imperatives (classroom commands: *Stand up. Open your book.*)
-- Contracted *to be* and *have* (*I'm… / She's… / I've got…*)
-- Wh-questions (*What's this? Who's this? Where…?* — as met
-  inside each sequence)
+1. *I Sing & Have Fun* (10 min) + *I Listen & Repeat* (35 min)
+2. *I Read & Discover*
+3. *I Read & Write*
+4. *I Play Roles*
 
-No present-simple paradigms, no past, no *can/can't* system.
-If a generated activity needs grammar outside this list, it is
-out of programme for 3PS — simplify it.
+## Year grammar scope (implicit, in chunks — do not exceed)
 
-## Pre-sequence and sequences
+- Imperatives (classroom commands)
+- Contracted *to be / have* ('m, 's, 're, 've)
+- Present simple of *to be / to have / to live / to love* (chunks)
+- Statements; Wh-questions (*how, what, where, when*); yes/no questions
+- Prepositions: time *in, on*; location *in, next to, opposite*
+  (allotments also use *on / under* for locating objects — keep
+  to your allotment)
+- Articles *a, an*; pronouns (as met in sequences)
 
-3PS has **6 sequences**. *My First English Class* is a
-**pre-sequence** (introductory, before Sequence 1), not a
-seventh sequence.
+No past tense, no *can/can't* system, no present-simple
+paradigms beyond the verbs above.
 
-Section titles below follow the lexis themes of each sequence;
-exact section wording — *verify with your inspector's annual
-allotment*. Handwriting and phonics placement per sequence are
-likewise allotment-level detail unless stated.
+## Year phonics, handwriting, lexis
 
-### Pre-sequence. My First English Class (intro, Term 1)
+- **Phonics:** sounding alphabet letters and numbers; vowel /ɪ/
+  (as in *live, in*); short vowels /æ/ /ɒ/ /e/ /ʌ/; consonant
+  discrimination. Exact per-sequence placement is in the guide's
+  learning plan; if your allotment orders sounds differently,
+  follow the allotment.
+- **Capitalisation/punctuation:** capitals for sentence starts,
+  names of people/places/languages, days, pronoun *I*; full
+  stop, question mark, comma, apostrophe in contractions.
+- **Handwriting:** print (script) style, lower + upper case;
+  fine-motor lines/shapes first; numbers as numerals; sizing,
+  spacing, alignment; practice at letter → word → short
+  sentence level.
+- **Lexis themes:** salutations, numbers 0–10, days of the week,
+  family/friends/mates, languages, colours, school things,
+  school subjects, home (flat/house), toys, pets, adjectives,
+  party lexis.
 
-| | |
+## Sequences (2 sections each)
+
+### Pre-sequence ★. My First English Class (intro, Term 1)
+
+Alphabet, classroom commands, greetings. Objectives: greet and
+take leave, respond to commands, name letters. Grammar:
+imperatives. (Maintainer structure — see term map note.)
+
+### 1. Family & Friends (Term 1)
+
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | The alphabet · Classroom commands · Greetings |
-| Communicative objectives | Greet the teacher and classmates; respond to classroom commands; name letters |
-| Lexis | Alphabet letters; commands (*stand up, sit down, open/close your book, listen, look*); greetings (*hello, good morning, goodbye*) |
-| Grammar | Imperatives |
-| Phonics | Letter names / sounds introduction — *verify with your inspector's annual allotment* |
-| Handwriting | Letter formation begins — order: *verify with your inspector's annual allotment* |
-| Session rubrics | I sing and have fun · I listen and repeat · I play roles |
+| 1. Family | Introduce family members (relationship + name); ask/answer about names; greet and take leave |
+| 2. Friends | Introduce oneself (name, age, language, place of residence) and a friend (name, age); ask/answer about a friend's name and age |
 
-### 1. Me, My Family and My Friends (Term 1)
+### 2. School (Term 1)
 
-| | |
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | Family members · Numbers 0–10 · Introductions |
-| Communicative objectives | Introduce oneself and family members; count 0–10; ask and say names/age within taught forms |
-| Lexis | Family members; numbers 0–10 |
-| Grammar | Contracted *to be / have*; Wh-questions for introductions |
-| Phonics | *Verify with your inspector's annual allotment* |
-| Handwriting | Copying names/numbers — *verify with your inspector's annual allotment* |
-| Session rubrics | I listen and repeat · I read and discover · I play roles |
+| 1. School Objects | Name, identify and locate classroom objects and colours; ask/answer about objects and colours |
+| 2. School Subjects | Name and identify school subjects and days of the week; ask/answer about subjects and days |
 
-### 2. My School (Term 1)
+### 3. Home (Term 2)
 
-| | |
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | School objects · Colours · Days of the week · Subjects |
-| Communicative objectives | Name school objects and colours; say the day; name school subjects; locate objects (*in / on / under*) |
-| Lexis | School objects; colours; days of the week; school subjects |
-| Grammar | Prepositions *in / on / under*; *to be*; articles |
-| Phonics | *Verify with your inspector's annual allotment* |
-| Handwriting | Copying school-object words — *verify with your inspector's annual allotment* |
-| Session rubrics | I listen and repeat · I read and discover · I read and write |
+| 1. Describing a House | Name and identify rooms in a flat/house; ask/answer about rooms |
+| 2. Locating Rooms in a House | Locate people and rooms in a flat/house; ask/answer about people in the home |
 
-### 3. My Home (Term 2)
+### 4. Playtime (Term 2)
 
-| | |
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | Rooms of the house · Locating rooms · House vs flat |
-| Communicative objectives | Name rooms; say where rooms are (*next to / opposite*); describe own home type |
-| Lexis | Rooms; *house / flat* |
-| Grammar | Prepositions *next to / opposite* (building on *in / on / under*) |
-| Phonics | *Verify with your inspector's annual allotment* |
-| Handwriting | Labelling a house drawing — *verify with your inspector's annual allotment* |
-| Session rubrics | I read and discover · I read and write · I play roles |
+| 1. Toys | Name and identify toys; ask/answer about toys |
+| 2. Favourite Toy | Name favourite toys and their colours; ask/answer about someone's favourite toy and its colour |
 
-### 4. My Playtime (Term 2)
+### 5. Pets (Term 3)
 
-| | |
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | Toys · Asking about toys |
-| Communicative objectives | Name toys; ask and answer about toys with Wh-questions and *this* |
-| Lexis | Toys |
-| Grammar | Wh-questions; demonstrative *this* |
-| Phonics | *Verify with your inspector's annual allotment* |
-| Handwriting | Copying toy words — *verify with your inspector's annual allotment* |
-| Session rubrics | I sing and have fun · I listen and repeat · I play roles |
+| 1. Pets | Name and identify pets; ask/answer about pets' names |
+| 2. Pet's Body Parts | Name and identify pets' body parts; ask/answer about them |
 
-### 5. My Pets (Term 3)
+### 6. Birthday (Term 3)
 
-| | |
+(Allotments often title this *My Fancy Birthday*.)
+
+| Section | Communicative objectives |
 |---|---|
-| Sections / themes | Pet animals · Body parts · Describing size |
-| Communicative objectives | Name pets; name body parts; describe a pet as *big / small* |
-| Lexis | Pets; body parts; *big / small* |
-| Grammar | Contracted *to be / have* in descriptions (recycled) |
-| Phonics | *Verify with your inspector's annual allotment* |
-| Handwriting | Labelling a pet drawing — *verify with your inspector's annual allotment* |
-| Session rubrics | I listen and repeat · I read and discover · I read and write |
-
-### 6. My Fancy Birthday (Term 3)
-
-| | |
-|---|---|
-| Sections / themes | Birthday objects · Face parts · Feelings |
-| Communicative objectives | Name birthday objects and face parts; express feelings; use articles with birthday lexis |
-| Lexis | Birthday objects; face parts; feelings |
-| Grammar | Articles (recycled from My School) |
-| Phonics | *Verify with your inspector's annual allotment* |
-| Handwriting | Writing a birthday card line — *verify with your inspector's annual allotment* |
-| Session rubrics | I sing and have fun · I play roles · I read and write |
+| 1. Party Invitation | Make offers and invitations; express and respond to thanks; ask/answer about party time |
+| 2. Party Celebration | Name party objects and foods; express wishes, feelings and emotions in simple words |
 
 ## Assessment points
 
-- **Diagnostic** — start of year (before / during the
-  pre-sequence).
-- **Progress check** — end of each of the 6 sequences.
-- **Term exams** — December (Term 1 sequences), March (Term 2),
-  May (Term 3). Exams test only sequences already taught.
-- **4 weeks** of the year are reserved for assessment and
-  remediation — plan revision inside them, not new content.
+- **Diagnostic** — start of year / opening of Sequence 1
+  (initial situation tasks, revisited at sequence end).
+- **Progress check** — end of each sequence, same task types as
+  the initial situation.
+- **Pauses 1–3** — 2 hours each after Sequences 2, 4, 6:
+  assessment, remediation, standardisation.
+- **Term exams** December / March / May follow the annual
+  allotment (not specified in the guide) and test only
+  sequences already taught.
+- Formative tools named in the guide: non-verbal checks, emoji
+  self/peer assessment, portfolios, exit tickets.

@@ -9,61 +9,84 @@ never happens.
 
 | File | Contents |
 |---|---|
-| [`3ps.md`](3ps.md) | Year 3 (first year of English): timing, term map, pre-sequence + 6 sequences |
-| [`4ps.md`](4ps.md) | Year 4: timing, term map, 5 sequences |
-| [`5ps.md`](5ps.md) | Year 5: timing, term map, 3 sequences (+ allotment variation note) |
+| [`3ps.md`](3ps.md) | Year 3 (first year of English): timing, term map, pre-sequence + 6 sequences × 2 sections, objectives |
+| [`4ps.md`](4ps.md) | Year 4: timing, term map, 5 sequences × 2 sections, objectives |
+| [`5ps.md`](5ps.md) | Year 5: timing, term map, 3 sequences × 2 sections, objectives (+ allotment variation note) |
 | [`curriculum.yaml`](curriculum.yaml) | The same data, machine-readable — parse this, don't scrape the Markdown |
 
 ## Sources
 
-- **Didactic Guide 2022** (Ministry of National Education / CNP) —
-  timing, sequence titles, lexis themes, grammar scope for 3PS.
-- Annual allotments (التوزيع السنوي) as circulated to primary
-  English teachers for 4PS / 5PS sequence order and term split.
+- **Didactic Guide of English — Key Stage 1** (Ministry of
+  National Education / CNP, 2023) — 3PS + 4PS syllabus, topics
+  and communicative objectives, planning framework, assessment.
+- **Didactic Guide of English — Key Stage 3** (Ministry of
+  National Education / CNP, 2024) — the same for 5PS.
+- **Annual allotments** (التوزيع السنوي) — term split,
+  December/March/May term exams, and the 5PS Term 3 variation;
+  the guides specify assessment pauses, not term-exam months.
+- **Maintainer corrections** (★ in the level files) — 3PS has a
+  pre-sequence + 6 sequences; sessions run 60 minutes in
+  3PS/4PS (the guides say 45). The maintainer's word overrides
+  the guides where they conflict.
 
-Where a detail could not be sourced (exact section titles,
-handwriting letter order, some phonics placement), the files say
+Everything else here is summarised from the guides in our own
+words. Where a detail is allotment-level (exact sound order
+inside a sequence, term-exam months), the files say
 **"verify with your inspector's annual allotment"** instead of
-guessing. If your inspector's allotment differs from this folder,
-your inspector wins — and please open a PR with the correction.
+guessing. If your inspector's allotment differs from this
+folder, your inspector wins — and please open a PR.
 
 ## How the programme is structured
 
 ```
 Year (3PS / 4PS / 5PS)
-└── Term (1 · 2 · 3)
-    └── Sequence (e.g. 3PS "My School")
-        └── Section (a thematic chunk of the sequence)
+└── Term (1 · 2 · 3, per annual allotment)
+    └── Sequence (e.g. 3PS "School") — always 2 sections
+        └── Section (a thematic chunk, with its own objectives)
             └── Session (one lesson, built from session rubrics)
 ```
 
-- **Session rubrics** — the building blocks of a session:
-  *I sing and have fun* · *I listen and repeat* ·
-  *I read and discover* · *I read and write* · *I play roles*.
-  A session combines rubrics; it is not one rubric per session
-  unless the allotment says so.
-- 3PS opens with a **pre-sequence** (*My First English Class*)
+- **Session rubrics differ by level** (guide order):
+  - 3PS, 4 sessions/section: *I Sing & Have Fun* +
+    *I Listen & Repeat* · *I Read & Discover* ·
+    *I Read & Write* · *I Play Roles*.
+  - 4PS, 5 sessions/section: the 3PS set plus *I Read & Enjoy*
+    (reading games) before *I Read & Write*.
+  - 5PS, 8 sessions/section: *I Get Ready* (Section 1 only) ·
+    *I Listen & Interact* · *I Listen & Discover* ·
+    *I Read & Understand* · *I Read & Discover* ·
+    *I Learn & Enjoy* · *I Learn to Write* · *I Write*, with
+    *I Check my Progress* closing Section 2.
+- 3PS opens with a ★ **pre-sequence** (*My First English Class*)
   before its 6 sequences; it is not a seventh sequence.
-- **Progress check** at the end of every sequence.
-- **Diagnostic** assessment at the start of the year, then
-  **term exams** in December, March, and May.
+- Every sequence opens with an **initial situation** and closes
+  with a **progress check** using the same task types.
+- Three **assessment pauses** per year (assessment, remediation,
+  standardisation); 4 weeks/year are reserved for assessment
+  and remediation.
+- Grammar and pronunciation are taught **implicitly**, in
+  chunks, through use — not as rules with terminology.
+- Year projects: 3PS *My Pictionary* · 4PS *Mini Dictionary* ·
+  5PS *My booklet*.
 
 ## How agents must use this folder
 
-1. **Locate before generating.** Identify level + term + sequence
-   from the teacher's request. If the teacher names a topic,
-   find which sequence it belongs to (e.g. "colours" → 3PS
-   *My School*, Term 1). If it belongs to no sequence at that
-   level, say so and offer the nearest in-programme alternative.
-2. **Never teach out-of-sequence grammar.** Grammar scope is
-   cumulative and deliberately narrow: 3PS has imperatives,
-   contracted *to be / have*, and Wh-questions — no present
-   simple paradigms, no past. If a request needs grammar from
-   a later year, flag it and simplify to what the level owns.
+1. **Locate before generating.** Identify level + term +
+   sequence + section from the teacher's request. If the teacher
+   names a topic, find which sequence it belongs to (e.g.
+   "colours" → 3PS *School*, Section 1). If it belongs to no
+   sequence at that level, say so and offer the nearest
+   in-programme alternative.
+2. **Never teach out-of-scope grammar.** Scope is cumulative and
+   deliberately narrow — see each level file. 3PS has no past
+   and no *can/can't*; *can* appears only in 5PS, for requests.
+   If a request needs grammar from a later year, flag it and
+   simplify to what the level owns.
 3. **Lexis stays inside the sequence theme.** Gloss any word
    outside the theme in Arabic on first use.
-4. **Respect the term map.** Do not schedule Term 3 content in
-   Term 1 because it is "fun". Sequence order is the programme.
+4. **Respect the term map and section order.** Sequence order
+   is the programme; do not schedule Term 3 content in Term 1
+   because it is "fun".
 5. **Assessment only tests taught sequences.** A December exam
    covers Term 1 sequences only. See `exam-maker`.
 6. **Uncertain = flagged, not invented.** Anything marked
@@ -72,15 +95,15 @@ Year (3PS / 4PS / 5PS)
 
 ## Timing at a glance
 
-| Level | Session | Weekly | Weeks | Yearly | Assessment / remediation |
+| Level | Session | Weekly | Weeks | Yearly | Assessment |
 |---|---|---|---|---|---|
-| 3PS | 60 min | 1h30 | 28 | 42h | 4 weeks |
-| 4PS | 60 min | verify with your inspector's annual allotment | — | — | progress check per sequence; term exams Dec / Mar / May |
-| 5PS | verify with your inspector's annual allotment | verify with your inspector's annual allotment | — | — | progress check per sequence; term exams Dec / Mar / May |
+| 3PS | ★ 60 min (guide: 45) | 1h30 | 28 | 42h | 4 weeks; 3 pauses × 2h |
+| 4PS | ★ 60 min (guide: 45) | 1h30 | 28 | 42h | 4 weeks; 3 pauses × 2h15 |
+| 5PS | 45 min (guide) | 1h30 | 28 | 42h | 4 weeks; 3 pauses × 2h |
 
-3PS timing is sourced from the Didactic Guide 2022. The same
-weekly volume is widely used in 4PS/5PS allotments, but it is
-not asserted here until sourced — verify with your inspector's
+Weekly/yearly figures and pauses are from the Didactic Guides
+(Key Stage 1, 2023; Key Stage 3, 2024) and are identical for
+all three levels. December/March/May term exams come from the
 annual allotment.
 
 ## Contributing corrections
