@@ -114,9 +114,10 @@ two rounds so no single activity exceeds 20 min)
 - Timings must add up to the session length. Show minutes per stage.
 - The stage ranges above are for 60-minute sessions (their
   minimums sum to ~50). For a 45-minute 5PS session use the
-  short set instead: Warm-up 3, Pre 5–7, During 15–18,
+  short set instead: Warm-up 3, Pre 5–7, During 15–20,
   Post 8–10, Wrap-up 2, buffer 3 — minimums sum to 36,
-  leaving room to stretch During/Post to reach 45.
+  maximums sum to exactly 45. For slack, plan During 17–20
+  and Post 10–12 and let the buffer absorb the difference.
 - No single activity over 20 minutes for primary pupils;
   split longer stages into rounds (e.g. During = guided
   practice + pair practice).
