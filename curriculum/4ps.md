@@ -94,6 +94,8 @@ above is the ceiling — no past-simple system, no future forms.
 | 1. Facilities | Name school facilities (classrooms, library, canteen, schoolyard, staffroom, toilets…); ask/answer about them |
 | 2. Mapping | Locate school facilities; ask/answer about their location |
 
+School phonics by section (Key Stage 1 Guide, printed pp. 65–66): Facilities /ʊ/ vs /uː/; Mapping /ð/. Both sections use the guide's approximately 30-word reading target.
+
 ### 3. Fun Time & Games (Term 2)
 
 | Section | Communicative objectives |

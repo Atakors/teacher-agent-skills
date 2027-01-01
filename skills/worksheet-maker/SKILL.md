@@ -21,7 +21,7 @@ State your assumptions in one line, then deliver. Don't interrogate.
 ## Curriculum gate — check before you write (mandatory)
 
 Locate the worksheet in [`curriculum/`](../../curriculum/README.md)
-(level + term + sequence; `curriculum.yaml` is machine-readable).
+(level + term + sequence + section; `curriculum.yaml` is machine-readable).
 Exercises use **only that sequence's lexis theme and the level's
 grammar scope** — never out-of-sequence grammar, however fun the
 exercise type is:
@@ -47,14 +47,14 @@ annual allotment.
 ## Page architecture (top to bottom)
 
 1. Header: title, name/class/date line, one-line objective
-   ("Today I practise: can / can't").
+   ("Today I practise: school places" for a school-facilities lesson). Use today's target; no can/can't in 3PS/4PS, and 5PS can is only for requests when taught.
 2. Word bank or model box — the help pupils need, visible.
 3. Exercise 1 — Recognise: match, circle, tick, odd-one-out.
 4. Exercise 2 — Use: gap-fill, complete, reorder, correct.
 5. Exercise 3 — Produce: write sentences / mini-dialogue /
    draw-and-label (primary).
 6. Challenge corner (⭐): one stretch task, clearly optional.
-7. Self-check footer: "I can … 😀 😐 😟" + "My score: __/__" (3PS: emoji only 😀 😐 😟 — no Arabic, can/can't out of scope)
+7. Self-check footer: "How do you feel? 😀 😐 😟" + "My score: __/__". Use emoji-only confidence labels in primary.
 
 ## Differentiation on the same page
 
@@ -64,8 +64,7 @@ by symbol, never by labelling children "weak":
 - 🌱 Support: word bank given, sentence starters, fewer items,
   first letter hints.
 - 🌿 Core: the standard task, no bank or partial bank.
-- 🌳 Challenge: no support, extra transformation (make it
-  negative / a question / past tense), or "write your own example".
+- 🌳 Challenge: remove the scaffold or use the same taught structure in a new example. Transform a sentence only if that exact form has already been taught in the section. Never introduce past tense in primary or ability can/can't; 5PS requests with can only when taught.
 
 Mark levels with the symbols only. Same worksheet for everyone =
 nobody is singled out.
@@ -103,7 +102,7 @@ nobody is singled out.
 
 ## Content rules
 
-- Vocabulary inside the level's wordlist; gloss new words.
+- Vocabulary inside the taught section; use a picture, mime or a simple English model for clarification, never an Arabic gloss.
 - Contexts pupils recognise: school, family, market, football,
   holidays in Algeria — not snowmen in July.
 - Names: mix Algerian names (Amine, Yasmine, Mohamed, Lina,

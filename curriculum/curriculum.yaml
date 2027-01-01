@@ -169,8 +169,14 @@ levels:
         sections:
           - name: Facilities
             objectives: name school facilities; ask/answer about them
+            phonics: [/ʊ/, /uː/]
+            reading_target_words: 30
+            guide_page: 65
           - name: Mapping
             objectives: locate school facilities; ask/answer about their location
+            phonics: [/ð/]
+            reading_target_words: 30
+            guide_page: 66
       - name: Fun Time & Games
         term: 2
         sections:
@@ -233,7 +239,7 @@ levels:
     lexis_themes: [jobs and occupations, hobbies, hometown/village/city mapping, directions and signs, travelling, holidays, cardinals 31-100, ordinals 1st-10th]
     builds_on: 3PS + 4PS grammar scope
     terms:
-      1: [Jobs, Occupations & Hobbies]
+      1: ["Jobs, Occupations & Hobbies"]
       2: [Hometown/City/Village Amenities & Directions and Signs]
       3: [Holidays & Travelling]
     allotment_variation:

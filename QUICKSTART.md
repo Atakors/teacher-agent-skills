@@ -1,0 +1,80 @@
+# Teacher Agent Skills — From download to your first lesson
+
+No coding is required for the ordinary ChatGPT workflow. The pack is free and open source; the AI app you use may have separate access or usage requirements.
+
+## 1. Download and extract
+
+Open [Teacher Agent Skills on GitHub](https://github.com/Atakors/teacher-agent-skills), click **Code → Download ZIP**, then extract the ZIP (Windows: right-click → Extract All; Mac: double-click). Keep **skills/** and **curriculum/** together: the skills contain the teaching workflows and curriculum provides the grade, term, sequence and section rules.
+
+## 2. Easiest route: ordinary ChatGPT
+
+This is a manual context workflow, not native skill installation.
+
+1. Start a new chat.
+2. Upload the SKILL.md for the task you need, e.g. `skills/lesson-plan-dz/SKILL.md`.
+3. Upload `curriculum/README.md`, `curriculum/curriculum.yaml` and the grade file, e.g. `curriculum/4ps.md`.
+4. Ask:
+
+> Use the attached lesson-plan-dz skill and curriculum files. Identify the level, term, sequence and section first. Create a 60-minute 4PS School Mapping lesson using the board and notebooks only, with differentiation, exactly three exit checks and their answer key. English only. Keep grammar and phonics within the taught section.
+
+If Markdown or YAML uploads are unavailable, paste the relevant files' text instead. Reattach them in a fresh chat or use project materials where supported. Always review against the real Didactic Guide and your allotment.
+
+## 3. Optional: native desktop-agent installation
+
+Install and sign in to your chosen agent first, then copy the eight folders **inside** the extracted skills folder into its skills directory. Copy the files **inside** curriculum into the matching curriculum directory. Hidden folders start with a dot; show hidden files if needed.
+
+| Agent | Skills folder | Curriculum folder | Invoke |
+|---|---|---|---|
+| Claude Code | `~/.claude/skills/` | `~/.claude/curriculum/` | `/lesson-plan-dz` |
+| Cursor (inside your project) | `.cursor/skills/` | `.cursor/curriculum/` | Agent slash menu |
+| Codex (inside your project) | `.agents/skills/` | `.agents/curriculum/` | `$lesson-plan-dz` or CLI `/skills` |
+
+For Windows, your home folder is usually `C:\Users\YourName`; on macOS/Linux, `~` means your home folder. For Cursor or Codex, create a dedicated project folder such as TeacherWork and open that folder in the app.
+
+Your structure must look like this (example shown for Claude Code):
+
+```
+.claude/
+  skills/
+    lesson-plan-dz/
+      SKILL.md
+    exit-ticket/
+      SKILL.md
+    ...six more skill folders...
+  curriculum/
+    README.md
+    curriculum.yaml
+    3ps.md
+    4ps.md
+    5ps.md
+```
+
+Never nest `curriculum/curriculum/` or `skills/skills/`. Restart or reopen the agent if the skill list does not refresh. Use the native invocation and ask just like a teacher.
+
+## 4. Eight ready-to-use prompts
+
+| Skill | Try this |
+|---|---|
+| lesson-plan-dz | 4PS School Mapping, 60 min, board only |
+| exit-ticket | 3PS Family, exactly 3 questions and answer key |
+| worksheet-maker | 3PS Home, one 15-minute A4 worksheet with support/core/challenge |
+| pronunciation-drill | 4PS School Mapping, voiced /ð/, a 3-minute drill |
+| correction-codes | Mark this anonymised pupil sentence with correction codes |
+| classroom-management | My class won't settle after break; give me a quiet attention routine |
+| teacher-content | Write a natural Algerian Darija post about wait time |
+| exam-maker | Create an original BEM-style practice exam with a full key and marking grid |
+
+## 5. Before printing or sharing
+
+- Confirm the right grade, term, sequence and section.
+- Check grammar, vocabulary and sounds against the Didactic Guide and taught content.
+- No past tense or can/can't in 3PS/4PS pupil tasks; 5PS can only for taught requests.
+- Keep lesson plans, classroom worksheets and exit tickets English-only.
+- Check that the answer key matches, timings add up and responses are not pre-marked.
+- AI makes mistakes. Teachers retain final approval. Remove identifying pupil details before sharing pupil work with any AI service.
+
+## 6. Update
+
+Download the newest ZIP when a version changes. Back up your customisations, replace only these eight skill folders and their curriculum files, keep your other skills/configuration, and verify that no folder was nested. Reopen the app.
+
+Platform references: [Claude Code skills](https://code.claude.com/docs/en/skills) · [Cursor skills](https://cursor.com/docs/context/skills) · [Codex skills](https://developers.openai.com/codex/skills). Platform features and account requirements can change.

@@ -11,8 +11,8 @@ Did they learn today's objective, yes or no — and who didn't?
 ## Curriculum gate — check before you write (mandatory)
 
 Locate the lesson in [`curriculum/`](../../curriculum/README.md)
-(level + term + sequence; `curriculum.yaml` is machine-readable).
-The ticket tests **only that sequence's lexis and grammar scope** —
+(level + term + sequence + section; `curriculum.yaml` is machine-readable).
+The ticket tests **only that section's taught lexis and grammar** —
 never grammar from a later year. Concrete anchors:
 
 - 3PS *School* (Term 1): ticket may test school objects,
@@ -20,7 +20,7 @@ never grammar from a later year. Concrete anchors:
   It may not test past tense or *can/can't* — out of 3PS scope.
 - 4PS *School* (Term 1): facilities + mapping prepositions
   (*on the left/right, behind, in front of*); a listening item
-  may use year phonics /ʊ/ vs /uː/ and /ð/.
+  uses /ʊ/ vs /uː/ in Facilities and /ð/ in Mapping, only once taught.
 - 5PS *Jobs, Occupations and Hobbies* (Term 1): *like / love /
   enjoy* + gerund, yes/no and Wh-questions; phonics /ŋ/, /dʒ/, /ʒ/.
 
@@ -37,7 +37,7 @@ inspector's annual allotment — say so, don't guess."
 2. Question 1 — Recall: the core vocabulary or fact of the lesson.
 3. Question 2 — Use: the target structure in a new sentence.
 4. Question 3 — Transfer or confidence: apply it to themselves, or
-   a self-rating ("I can do this: 😀 😐 😟" — 4PS+; 3PS: emoji only 😀 😐 😟, no Arabic, since can/can't and past tense are out of 3PS scope) plus one example.
+   a self-rating (😀 😐 😟, emoji-only for primary) plus one example using today's taught target.
 5. Every question must be answerable in under 90 seconds.
 6. No trick questions, no vocabulary that was not taught today.
 7. One question must separate "memorised" from "understood":
@@ -51,7 +51,7 @@ Prefer formats you can scan in 10 seconds per pupil:
 - Complete: one gap, one word
 - Correct: fix the underlined mistake
 - Match: 3 items, draw lines
-- Write: one sentence with a starter ("I can … but I can't …" — 4PS+ only; 3PS starter: "I like … / This is …" inside sequence lexis)
+- Write: one sentence with a starter from today's taught section, e.g. "The library is ___ the staffroom." (4PS School Mapping). Do not introduce a new structure. Primary pupils: no can/can't in 3PS/4PS; 5PS can is for requests only when taught, never ability practice. No past tense in primary tasks.
 
 Avoid open paragraphs. If you need writing, cap it at one sentence
 and give the starter.
@@ -69,7 +69,7 @@ and give the starter.
 
 ### Answer key
 Exact expected answers, plus acceptable variants
-("went / go→went; accept 'goed'? No — that is the error we test").
+(e.g. accept "next to" if the pupil correctly locates the school facility). Mark only the structure the lesson teaches.
 
 ### 60-second marking system
 Sort tickets into 3 piles while pupils pack up:
@@ -89,17 +89,17 @@ Count the piles. That ratio is your lesson data.
 ### Common wrong answers — what they mean
 List the 2–3 errors you expect and the misconception behind each:
 - "He don't" → third-person -s not internalised; drill contrast.
-- Blank Q3 → confidence problem, not knowledge; lower the stakes.
+- Blank Q3 → check whether the pupil needs comprehension, vocabulary, writing or confidence support; do not infer the cause from a blank alone.
 
 ## Pupil-facing layout
 
 ```
 Name: ____________  Class: ______  Date: ________
-My new word: _______________________________   (3PS — no Arabic, no can/past tense)
+My new word: _______________________________
 1. …
 2. …
 3. …
-How do you feel?  😀 I can do it   😐 Almost   😟 I need help   (3PS: 😀 😐 😟 only)
+How do you feel?  😀 😐 😟
 ```
 
 Keep it to half an A4 page so two tickets print per sheet.

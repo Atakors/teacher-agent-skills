@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.2.1 — 2027-01-01 · Curriculum consistency
+
+- Correct School Mapping phonics to voiced /ð/ and distinguish Facilities /ʊ/ vs /uː/ (KS1 guide printed pp. 65–66); record both in the Markdown and YAML curriculum.
+- Remove conflicting Arabic gloss guidance from lesson plans and the common curriculum instructions, and keep pupil-facing plans, exit tickets and worksheets English-only.
+- Replace generic ability and past-tense prompts with section-taught targets; use emoji self-rating in primary and keep 5PS can for taught requests only.
+- Correct the School Mapping worked example and supply its three-item answer key, preserving 60 minutes and board-only materials.
+- Quote the 5PS Term 1 sequence name in YAML so the comma does not split it into two sequences.
+- Add skill-by-skill QA scenarios and limitations; this is not a claim of certification across every agent or classroom.
+
 ## v1.2.0 — 2026-12-28 · Official Didactic Guides
 
 Curriculum rebuilt from the maintainer's official PDFs:

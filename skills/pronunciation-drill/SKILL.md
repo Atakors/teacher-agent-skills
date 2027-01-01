@@ -26,18 +26,14 @@ follows the guide's learning plan / your allotment.
   *My First English Class* (3PS has 6 sequences; the
   pre-sequence is the intro before Sequence 1).
 - 4PS: vowels /ʊ/ /ə/ and /iː/ /ɑː/ /ɔː/ /ɜː/ /uː/;
-  consonants /θ/ /ð/ /ʃ/ /tʃ/. E.g. *School* (Term 1) is a
-  natural home for **/ʊ/ vs /uː/** (*book* vs *school*) and
-  **/ð/** (*the, this, that*).
+  consonants /θ/ /ð/ /ʃ/ /tʃ/. For *School* (Term 1), Facilities uses **/ʊ/ vs /uː/** and Mapping uses voiced **/ð/** (e.g. *the library, the staffroom*); KS1 guide printed pp. 65–66.
 - 5PS (implicit): consonants /j/ (*yes, young*), /ʒ/
   (*pleasure, television*), /dʒ/ (*just, job*), /ŋ/ (*sing,
   reading* — hobbies in *-ing* after *like/love/enjoy*), /w/
   (*water, wet*); intonation of statements, Wh- and yes/no
   questions, exclamations.
 
-Sounds outside the current sequence (the error map below) are
-remedial work: fine when a teacher reports the error, but label
-them as recycling/remediation, not as this sequence's phonics.
+Use the error map below for remediation only when the sound and words have already been taught at that level. Label it recycling/remediation, not this section's phonics. Do not use past-tense -ed practice or untaught grammar as primary remediation.
 
 ## The classic Arabic-speaker error map
 
@@ -67,8 +63,7 @@ Give a physical instruction, not "say it like me":
 - /p/: "Lips pop, air bursts — hold a tissue, it must move.
   /b/ = voice on, tissue still."
 - /v/: "Top teeth bite your bottom lip, buzz like a bee: vvv."
-- th: "Tongue tip between teeth, blow. It looks silly. That's
-  how you know it's right."
+- /θ/: tongue tip lightly between teeth, air out, voice off. /ð/: same tongue position, voice on (feel the throat vibrate).
 - ship vs sheep: "ship = short, relaxed, quick smile.
   sheep = long, big smile, hold it."
 - bad vs bed: "bad = mouth wide open, like a doctor visit.

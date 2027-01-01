@@ -82,8 +82,7 @@ Year (3PS / 4PS / 5PS)
    and no *can/can't*; *can* appears only in 5PS, for requests.
    If a request needs grammar from a later year, flag it and
    simplify to what the level owns.
-3. **Lexis stays inside the sequence theme.** Gloss any word
-   outside the theme in Arabic on first use.
+3. **Lexis stays inside the taught section.** Lesson plans, exit tickets and worksheets are English-only; clarify with pictures, gestures, mime or a simple English model, not Arabic glosses. Other skills keep their separate audience-specific language rules.
 4. **Respect the term map and section order.** Sequence order
    is the programme; do not schedule Term 3 content in Term 1
    because it is "fun".

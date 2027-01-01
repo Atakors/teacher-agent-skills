@@ -95,6 +95,8 @@ annual allotment" — this repo does not invent programme facts.
 
 ## Install
 
+New to skills? Start with the [step-by-step teacher quick-start](QUICKSTART.md), including a manual ChatGPT workflow and desktop installation options.
+
 Skills are just folders with a `SKILL.md` inside. Copy what you need.
 
 > **Already installed?** Don't clone again — you'll get
@@ -145,7 +147,7 @@ links; agents that only ingest one file should also be given
 
 Once installed, just ask like a teacher:
 
-- *"Lesson plan, 4PS, School sequence, there is/are, board only."*
+- *"Lesson plan, 4PS, School Mapping, there is/are, board only."*
   → `lesson-plan-dz`
 - *"Exit ticket for today's like/love/enjoy lesson, 5PS."* → `exit-ticket`
 - *"Mark this composition with correction codes: …"* → `correction-codes`
@@ -157,7 +159,7 @@ Once installed, just ask like a teacher:
 
 See [`examples/`](examples/) for full sample outputs, including a
 [4PS School lesson plan](examples/lesson-plan-4ps-school-there-is-are.md)
-(facilities, school map, *there is / are*, phonics /ʊ/ vs /uː/).
+(School Mapping, *there is / are*, location, voiced /ð/; Facilities uses /ʊ/ vs /uː/).
 
 ## Design principles
 
@@ -165,8 +167,7 @@ See [`examples/`](examples/) for full sample outputs, including a
    Every activity has a no-materials alternative.
 2. **Teacher time is sacred.** Answer keys, marking scales, and
    decision rules ship with every output.
-3. **Arabic is a bridge, not a crutch.** Glosses and scripts in
-   Arabic/dialect where they help; English where learning happens.
+3. **English-only where pupils learn English.** Lesson plans, exit tickets and worksheets use mime, pictures and clear English, not Arabic glosses. Teacher-facing social content and classroom-management support may use Arabic/Darija as appropriate.
 4. **No engagement bait, no invented facts.** Content skills ban
    hashtag spam and fake ministry dates alike.
 5. **Open by default.** MIT licence. Fork it, translate it,
@@ -201,6 +202,8 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 - ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
 
 ## Changelog
+
+**v1.2.1** — section-specific School phonics, English-only pupil and lesson materials, guide-scoped writing and challenge prompts, and regression checks. See [QA notes](QA-v1.2.1.md).
 
 **v1.2.0** — curriculum rebuilt from the official Didactic
 Guides (Key Stage 1, 2023; Key Stage 3, 2024): exact sections

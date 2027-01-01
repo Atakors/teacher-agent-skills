@@ -99,7 +99,7 @@ Every plan follows Pre / During / Post:
 
 ### 2. Pre-stage — set the scene (8–10 min)
 - Present the context with a picture, real object, mime, or a
-  3-sentence story. Elicit, don't tell: "What can you see?"
+  3-sentence story. Elicit, don't tell: "What's this?"
 - Pre-teach only the blocking vocabulary (max 5 items).
 
 ### 3. During-stage — guided practice (20–25 min, split into
@@ -120,14 +120,7 @@ two rounds so no single activity exceeds 20 min)
 - Delayed error correction from your monitoring notes.
 
 ### 5. Wrap-up (2 min)
-- Pupils say one thing they learned. Wording depends on level:
-  *can/can't* is **not** in 3PS grammar scope, so 3PS pupils
-  self-rate with 😀 😐 😟 and say one new word aloud —
-  "Today I can…" and "Today I learned…" are both out of
-  3PS scope (can + past tense), and plans carry no Arabic.
-  "Today I can…" is for 4PS+ only,
-  and even there it is a fixed chunk pupils repeat, not taught
-  grammar — never build an activity or assessment on it.
+- Pupils self-rate using 😀 😐 😟, say a taught word or model sentence aloud. No pupil-facing can/can't in 3PS/4PS and no past-tense wrap-up in primary. In 5PS can is for taught requests only, not ability self-rating. Teacher-facing learning objectives may use normal professional English.
 - Homework: small, doable without internet, max 10 minutes.
 
 ## Timing rules
@@ -154,7 +147,7 @@ alternative in one line: "No flashcards? Draw 4 quick sketches."
 
 - Support: sentence starters, word bank, pair with a stronger pupil.
 - Core: the task as written.
-- Challenge: extra sentence, question form, or helping a partner.
+- Challenge: extra sentence, a question using only a taught form, or helping a partner.
 
 ## Output format
 
@@ -163,9 +156,8 @@ LESSON PLAN — [Level] · Sequence [n]: [title] · Section [n]
 Session: [focus] | Duration: [x] min | Materials: [...]
 Learning objective: By the end, pupils can [observable verb] …
 Key vocabulary: … | Target structure: …
-Success criteria (pupil-friendly): 4PS+ "I can … / I can …"
-  (fixed chunk, not taught grammar); 3PS: emoji self-rating
-  😀 😐 😟 + one new word (no Arabic, no can/past tense)
+Success criteria: observable actions using today's target.
+Pupil self-rating: 😀 😐 😟 + one taught word or model sentence.
 
 | Stage | Time | Teacher does/says | Pupils do | Interaction |
 |---|---|---|---|---|
