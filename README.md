@@ -12,7 +12,7 @@ Algerian dialect, and BEM-style exams with marking scales.
 Built by **[aitadz](https://aitadz.pro)** 🇩🇿 — AI Teacher Assistant,
 for teachers who have 40 pupils, one board, and no time.
 
-**[⬇ Download Teacher Agent Skills v1.2.2 (ZIP)](https://github.com/Atakors/teacher-agent-skills/releases/download/v1.2.2/teacher-agent-skills-v1.2.2.zip)** · [Quick-start guide](QUICKSTART.md) · [Release notes](https://github.com/Atakors/teacher-agent-skills/releases/tag/v1.2.2)
+**[⬇ Download the latest Teacher Agent Skills release ZIP](https://github.com/Atakors/teacher-agent-skills/releases/latest)** · [Quick-start guide](QUICKSTART.md) · [All releases](https://github.com/Atakors/teacher-agent-skills/releases)
 
 
 ---
@@ -96,7 +96,7 @@ annual allotment" — this repo does not invent programme facts.
 
 ## Install
 
-New to skills? Use one grade-specific starter file in ordinary ChatGPT: [3PS](starters/3PS.txt) · [4PS](starters/4PS.txt) · [5PS](starters/5PS.txt). One upload, or copy/paste the text. Read the [step-by-step teacher quick-start](QUICKSTART.md) for the full pack and desktop installation options.
+New to skills? v1.2.2 introduces one grade-specific starter file in ordinary ChatGPT (also available in the source below): [3PS](starters/3PS.txt) · [4PS](starters/4PS.txt) · [5PS](starters/5PS.txt). One upload, or copy/paste the text. Read the [step-by-step teacher quick-start](QUICKSTART.md) for the full pack and desktop installation options.
 
 Skills are just folders with a `SKILL.md` inside. Copy what you need.
 

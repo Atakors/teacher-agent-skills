@@ -4,7 +4,7 @@ No coding is required for the ordinary ChatGPT workflow. The pack is free and op
 
 ## 1. Download and extract
 
-Click **[Download Teacher Agent Skills v1.2.2 (ZIP)](https://github.com/Atakors/teacher-agent-skills/releases/download/v1.2.2/teacher-agent-skills-v1.2.2.zip)** to get the tested release. Then extract the ZIP (Windows: right-click → Extract All; Mac: double-click). Keep **skills/** and **curriculum/** together: the skills contain the teaching workflows and curriculum provides the grade, term, sequence and section rules.
+Open **[the latest Teacher Agent Skills release](https://github.com/Atakors/teacher-agent-skills/releases/latest)** and download the named ZIP under Assets. The single-file starters are introduced in v1.2.2; older releases use the multi-file route below. Then extract the ZIP (Windows: right-click → Extract All; Mac: double-click). Keep **skills/** and **curriculum/** together: the skills contain the teaching workflows and curriculum provides the grade, term, sequence and section rules.
 
 For later versions, check the [latest release](https://github.com/Atakors/teacher-agent-skills/releases/latest) and download the named ZIP under **Assets**. GitHub's **Code → Download ZIP** is an alternative source snapshot, not the tested release asset.
 
