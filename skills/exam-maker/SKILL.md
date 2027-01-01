@@ -37,7 +37,7 @@ Illustrative practice skeleton: 20 points, 2 hours, three parts. Verify the curr
 
 ### Part Three: Written Expression (6 pts)
 - Topic linked to the text's theme, with guiding cues
-  (3–4 bullet prompts) so weak pupils can start.
+  (3–4 bullet prompts) so learners needing support can start.
 - Length guidance: 80–100 words for BEM.
 - State the marking grid in the key (below).
 
@@ -62,7 +62,7 @@ sequences**, inside the level's grammar scope:
 
 - 3PS December: *Family & Friends* + *School* (family,
   numbers 0–10, school objects, colours, subjects, days,
-  prepositions *in / next to / opposite*, articles *a/an*,
+  taught School Objects location *in / on / under*, articles *a/an*,
   contracted *to be / have* chunks). No past, no *can/can't*.
 - 4PS March: *Fun Time & Games* + *Food & Health* (activities,
   games, healthy food, body parts, health problems).
@@ -111,6 +111,12 @@ error" and "A memorised off-topic paragraph caps at 2/6".
 - [ ] Time is realistic: a mid-level pupil finishes with
       10 minutes to spare
 - [ ] Answer key matches the exam exactly, item by item
+
+## v1.3 assessment construction and independent solve
+
+For primary, use the [section index](../../curriculum/section-targets.yaml) and supplied taught objectives. Build a blueprint (task ID, assessed objective, skill, marks, answer evidence, expected time) before drafting. Primary 3PS should be image/word and taught handwriting or oral/listening as appropriate; 4PS use short reading and form/copy targets; 5PS use section-specific approximate reading and written-message targets. For teacher-read listening, include an exact script and permitted repetitions in the teacher key. Never import BEM tasks, word counts or marking rubric. If an official exam is requested, require current verified specification; otherwise label a practice assessment. BEM mode requires current source or teacher-provided format, not a generic marking split presented as authoritative.
+
+Solve each pupil task without looking at the draft key. For diagrams, check positions after layout. Validate every point total and all acceptable variants, remove independent-answer leakage, keep blank answer spaces and put the key on separate pages. If file tools are available, render and visually inspect the exam and key before calling it print-ready; otherwise deliver a text draft with honest limitations.
 
 ## Output format
 

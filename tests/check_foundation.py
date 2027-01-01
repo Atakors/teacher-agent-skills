@@ -35,7 +35,7 @@ for level in LEVELS:
     text=read(f'starters/{level}.txt')
     check(text==starter(level),f'{level} starter reproducible')
     check(text.startswith(f'Teacher Agent Skills v{VERSION} | {level}'),f'{level} version and grade')
-    check(text.count('===== BEGIN skills/')==len(SKILLS),f'{level} eight skill blocks')
+    check(len(re.findall(r'^===== BEGIN skills/[^/]+/SKILL\.md =====$',text,re.M))==len(SKILLS),f'{level} eight skill blocks')
     check(text.count('===== BEGIN curriculum/GATE.md =====')==1,f'{level} shared gate embedded')
     check(text.count('===== BEGIN curriculum/curriculum.yaml (grade subset) =====')==1,f'{level} grade data bundled')
     s=text.split('===== BEGIN curriculum/curriculum.yaml (grade subset) =====\n',1)[1].split('\n===== END curriculum/curriculum.yaml (grade subset) =====',1)[0]

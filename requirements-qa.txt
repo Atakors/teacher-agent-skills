@@ -1,0 +1,4 @@
+PyYAML>=6
+reportlab>=4
+pypdf>=4
+python-docx>=1

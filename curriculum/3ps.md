@@ -143,3 +143,7 @@ imperatives. (Maintainer structure — see term map note.)
   sequences already taught.
 - Formative tools named in the guide: non-verbal checks, emoji
   self/peer assessment, portfolios, exit tickets.
+
+## Section-specific resources
+
+Use the [section-targets index](section-targets.yaml) for verified print-letter families and named phonics. School Objects p.35 models in/on/under location; Party Invitation p.43 includes at for time. These are taught chunks, not a broad grammar system.

@@ -50,6 +50,7 @@ levels:
       - yes/no questions
       - prepositions of time (in, on) and location (in, next to, opposite)
       - articles a / an
+      - section-specific chunks in/on/under (School Objects) and at for party time (Party Invitation); see section-targets.yaml
       - pronouns (as met in sequences)
     phonics_scope:
       - sounding alphabet letters and numbers
@@ -147,7 +148,7 @@ levels:
       - yes/no questions (do/does, is/are, is there/are there)
       - interjections
     phonics_scope:
-      - vowels /ʊ/ /ə/ and /iː/ /ɑː/ /ɔː/ /ɜː/ /uː/
+      - vowels /ɪ/ /ʊ/ /iː/ /ɑː/ /ɔː/ /ɜː/ /uː/; Food p.69 prints /ɚ/ vs /ɜː/ (verify variety and notation)
       - consonants /θ/ /ð/ /ʃ/ /tʃ/
     handwriting: print to connected (cursive); numbers in letters; complete forms
     lexis_themes: [numbers 11-30, extended family, friends and keypals, languages and nationalities, school mapping, fun time, games, body, health, food, farm/zoo animals]

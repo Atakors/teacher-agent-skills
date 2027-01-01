@@ -67,6 +67,10 @@ Primary pupil-facing code legends and materials are English-only. If the teacher
 - First draft of a new genre: comment on ideas and organisation
   only; codes come on the second draft.
 
+## v1.3 feedback cycle
+
+Use the [section index](../../curriculum/section-targets.yaml) to distinguish the lesson target from incidental errors. Preserve the anonymous pupil's original meaning. Divide feedback into (a) what the pupil can fix using already taught codes and (b) teacher-only notes about untaught forms. For each selected error list its exact span, code, one short English cue, and a teacher-only correction. Check the count against those spans; do not code the same issue twice. Give a brief new in-scope sentence/word for a follow-up check and specify what counts as progress. Use small, age-appropriate steps: for emerging 3PS writers, trace/copy the correct letter or word with a visual model, not a composition rubric. Do not use pupil names, private marks or identifiers in shared data.
+
 ## Output format when a teacher pastes pupil writing
 
 1. The text with errors underlined and codes listed line by line

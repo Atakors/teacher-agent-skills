@@ -75,11 +75,11 @@ list]، وفي الأخير [punchline] 🤣🤣🤣 وانتوما واش صر�
 - Never open with السلام عليكم + long intro. Greet inside the
   flow if at all; the hook comes first.
 
-## Timing and rhythm (evidence-based defaults)
+## Timing and rhythm (starting hypotheses; verify page analytics)
 
-- Dialect text: early afternoon (~14:00) performs best.
-- Premium/carousel/video: evening (~20:30) for comments.
-- Breaking education news: post immediately, ignore the schedule.
+- Try early afternoon for dialect text only if the page insights support it.
+- Try an evening window for visuals/video and compare real reach and useful comments.
+- Education news: verify source and date first; prepare the draft promptly, let the page owner choose publication.
 - Two quality posts a day beat six weak ones. Kill formats that
   flop three times; sequel anything that explodes within 48h.
 
@@ -87,10 +87,13 @@ list]، وفي الأخير [punchline] 🤣🤣🤣 وانتوما واش صر�
 
 - Check the teacher's real situation before drafting: holidays,
   exam periods, corrected papers. Invented details destroy trust.
-- News posts: source and date in the pinned comment. If unsure,
-  say «حسب ما وصلنا» and update when confirmed.
+- News posts: source and date in the pinned comment. If not verified, hold the claim as a draft; do not forward rumours.
 - Never promise a resource, link, or "part 2 tomorrow" that does
   not exist yet.
+
+## v1.3 authenticity and post-readiness
+
+Start from the teacher's actual classroom observation or provided product; do not fabricate feedback, ministry claims, sales, download counts or testimonials. For Algerian Darija copy, write as one teacher to colleagues: a short recognisable observation, one useful teaching action, and a sincere optional question. English technical terms may remain in English. If the post references an app, release or price, verify the stated version, links and availability first; distinguish a draft, a public release and a paid product. Keep private work and pupil identity out of public copy. Deliver a caption, optional first-comment draft with the exact approved link, and a visual brief if wanted; never claim publication or post automatically.
 
 ## Output format
 

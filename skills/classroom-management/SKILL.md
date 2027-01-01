@@ -99,6 +99,10 @@ levels, materials, pair-work voice, asking for help (hand up +
 keep working), toilet/water rules, exit. Post them as 5 picture
 rules maximum, in pupils' words.
 
+## v1.3 routines for a large primary class
+
+State one observable behaviour (e.g. notebooks open and eyes on the board), one matter-of-fact teacher signal, a short rehearsal and a reset. For 35–45 pupils, use table/row roles, accessible non-verbal cues and calm individual follow-up; never shame, rank or punish a group for an individual's behaviour. Offer a board-only alternative to any projector or app. Distinguish silence during explanation from appropriate pair-work voices. Keep pupil-facing English cue simple; optional Darija explanation belongs in teacher notes. Give a one-minute indicator the teacher can observe tomorrow (e.g. number of tables ready on the first signal), not a promised percentage improvement. If behaviour persists or a pupil needs support, recommend school procedures and individual support; do not diagnose.
+
 ## Output format
 
 When a teacher describes a problem, deliver:

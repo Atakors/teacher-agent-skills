@@ -1,0 +1,249 @@
+# Maintainer's paraphrased section-level index. Source: KS1 2023, KS3 2024,
+# printed pages verified against guide page labels. Not a copy of official tables.
+# The pre-sequence is the maintainer's introduction, not a guide page.
+# Targets are ceilings, not evidence that a teacher has already taught them.
+3PS:
+  - id: '3PS-PRE'
+    section: My First English Class
+    source: Maintainer pre-sequence; no specific guide page asserted
+    lexis: classroom routines, greetings, alphabet sounds
+    grammar: imperative classroom commands; greeting chunks
+    phonics: alphabet sounds in familiar words
+    literacy: informal familiarisation; confirm taught letters
+  - id: '3PS-S1.1'
+    section: Family
+    pages: [33]
+    lexis: parents and immediate family including grandparents; dad, mum
+    grammar: be/have, contractions, who/what, personal pronouns; family introduction and name chunks
+    phonics: letters sounded in familiar family words; no named contrast on this page
+    handwriting: print lower-case i j l t u
+    literacy: read familiar words and associate letters with sounds
+  - id: '3PS-S1.2'
+    section: Friends
+    pages: [34]
+    lexis: friend, mate, age, language and residence; numbers 0–10
+    grammar: be/have/live, contractions, what/how old, pronouns, in; self-introduction and age chunks
+    phonics: short i sound /ɪ/ in in, six, live (guide prints /i/)
+    handwriting: print upper-case I J L T U; capital I
+    literacy: familiar words
+  - id: '3PS-S2.1'
+    section: School Objects
+    pages: [35]
+    lexis: classroom objects and colours (e.g. bag, book, chair, eraser, crayon, pen, table, tablet)
+    grammar: contracted be, this, where/what, a/an; model location in/on/under as shown in suggested situation
+    phonics: familiar topic words; no named contrast on this page
+    handwriting: print lower-case b h k m
+    literacy: familiar words
+  - id: '3PS-S2.2'
+    section: School Subjects
+    pages: [36]
+    lexis: names of school subjects and days of the week
+    grammar: when questions; on for days; taught have chunks
+    phonics: /ʌ/ spelt u, e.g. under
+    handwriting: print upper-case B H K M; capitalise days
+    literacy: familiar words
+  - id: '3PS-S3.1'
+    section: Describing a House
+    pages: [37]
+    lexis: home and rooms; numbers for rooms within taught range
+    grammar: be, this, a/an; there is/are and taught yes/no response chunks
+    phonics: familiar room words; no named contrast on this page
+    handwriting: print lower-case n p r
+    literacy: familiar words
+  - id: '3PS-S3.2'
+    section: Locating Rooms in a House
+    pages: [38]
+    lexis: rooms, family members, numbers within taught range
+    grammar: where; in, next to, opposite; locating a person or room
+    phonics: /p/ versus /b/ discrimination; guide example pen/Ben
+    handwriting: print upper-case N P R
+    literacy: familiar words
+  - id: '3PS-S4.1'
+    section: Toys
+    pages: [39]
+    lexis: common toys including ball, bike, car, doll, kite, robot, train
+    grammar: what questions; have you got and taught response chunks
+    phonics: familiar toy words; no named contrast on this page
+    handwriting: print lower-case c a d e g
+    literacy: familiar words
+  - id: '3PS-S4.2'
+    section: Favourite Toy
+    pages: [40]
+    lexis: toys and colours
+    grammar: what questions about favourite toy and colour; my favourite toy and its colour chunks
+    phonics: /æ/ spelt a, e.g. black, bag
+    handwriting: print upper-case C A D E G
+    literacy: familiar words
+  - id: '3PS-S5.1'
+    section: Pets
+    pages: [41]
+    lexis: pet, cat, dog, canary, chick, lamb, goldfish
+    grammar: what and yes/no questions; have you got, a/an, pet name chunks
+    phonics: familiar pet words; no named contrast on this page
+    handwriting: print lower-case o q f s
+    literacy: familiar words
+  - id: '3PS-S5.2'
+    section: Pet's Body Parts
+    pages: [42]
+    lexis: hair, tail, bill, feather, fin; big/small, long/short
+    grammar: what and yes/no questions; have/has got and a/an
+    phonics: /ɒ/ spelt o, e.g. on, dog
+    handwriting: print upper-case O Q F S
+    literacy: familiar words
+  - id: '3PS-S6.1'
+    section: Party Invitation
+    pages: [43]
+    lexis: birthday, guests, colours, numbers and days of week
+    grammar: be, at for party time, what questions, simple imperatives; offer, thanks and response
+    phonics: /e/ spelt e, e.g. ten
+    handwriting: print lower-case v w x y z
+    literacy: familiar words
+  - id: '3PS-S6.2'
+    section: Party Celebration
+    pages: [44]
+    lexis: face parts, colours, party objects and foods, size and feelings
+    grammar: a/an and imperatives; wishing, offering and thanking chunks
+    phonics: /f/ versus /v/ discrimination; guide example fan/van
+    handwriting: print upper-case V W X Y Z
+    literacy: familiar words
+4PS:
+  - id: '4PS-S1.1'
+    section: Family
+    pages: [63]
+    lexis: extended family, occupations, numbers 11–30
+    grammar: be/live/have, pronouns and possessive adjectives, there is/are, a/an, in, who/how old/what and do/does/is/are questions
+    phonics: short /ɪ/ versus long /iː/ (guide prints /i/ vs /i:/)
+    reading_words: 30
+    literacy: connected handwriting, capitals, punctuation, form filling
+  - id: '4PS-S1.2'
+    section: Friends
+    pages: [64]
+    lexis: countries, nationalities, languages, numbers 1–30 (section resource explicitly says 01–30)
+    grammar: be/live/have/speak, personal pronouns, possessives, nationality adjectives, there is/are, in/from, who/what/how old/where from, do/does/is/are questions
+    phonics: /ʃ/ versus /tʃ/ (guide uses ligature /ʧ/)
+    reading_words: 30
+    literacy: connected handwriting, capitals, punctuation, form filling
+  - id: '4PS-S2.1'
+    section: Facilities
+    pages: [65]
+    lexis: school facilities, trees/grass/flowers/taps, size and descriptive adjectives, colours
+    grammar: be, there is/are, a/an/the, in, yes/no is/are questions
+    phonics: /ʊ/ versus /uː/
+    reading_words: 30
+    literacy: connected handwriting, capitals, punctuation, form filling
+  - id: '4PS-S2.2'
+    section: Mapping
+    pages: [66]
+    lexis: school facilities
+    grammar: be, there is/are, a/an/the, in/next to/opposite/on the left/on the right/behind/in front of; where and is/are questions
+    phonics: voiced /ð/
+    reading_words: 30
+    literacy: connected handwriting, capitals, punctuation, form filling
+  - id: '4PS-S3.1'
+    section: Fun Time
+    pages: [67]
+    lexis: indoor/outdoor leisure, individual/team sport, music, seasons, weekend, feelings
+    grammar: be, love/prefer/like, possessive adjectives, on/in time, do questions
+    phonics: /ɔː/
+    reading_words: 35
+    literacy: connected handwriting, capitals, punctuation, form filling
+  - id: '4PS-S3.2'
+    section: Games
+    pages: [68]
+    lexis: individual/team/physical/mental/digital games, sport
+    grammar: be, love/prefer/like, possessive adjectives, time on/in, do and what questions
+    phonics: /ɑː/
+    reading_words: 35
+    literacy: connected handwriting, capitals, punctuation, form filling
+    caveat: Guide model includes a can phrase; maintainer excludes can/can't in 4PS pupil content.
+  - id: '4PS-S4.1'
+    section: Food (healthy food)
+    pages: [69]
+    lexis: bread, cereals, vegetables, fruit, meat, fish, dairy and drinks
+    grammar: love/prefer/like/eat/drink, plural, do/is/are and what questions, taught present continuous
+    phonics: 'Guide prints /ɚ/ versus /ɜː/; verify classroom pronunciation variety and notation before drilling'
+    reading_words: 35
+    literacy: connected handwriting, capitals, punctuation, form filling
+  - id: '4PS-S4.2'
+    section: Health
+    pages: [70]
+    lexis: body parts and familiar health problems
+    grammar: present simple, do/do not imperatives, what questions
+    phonics: unvoiced /θ/
+    reading_words: 35
+    literacy: connected handwriting, capitals, punctuation, form filling
+  - id: '4PS-S5.1'
+    section: Farm
+    pages: [71]
+    lexis: farm animals, body parts, foods, sizes and colours
+    grammar: a/an/the, plurals, there is/are and is/are there, do they eat questions
+    phonics: revision of sounds already taught; no new target
+    reading_words: 40
+    literacy: connected handwriting, capitals, punctuation, form filling
+  - id: '4PS-S5.2'
+    section: Zoo
+    pages: [72]
+    lexis: zoo animals, foods, body parts, habitat/countries, size and colour descriptions
+    grammar: a/an/the, plurals, there is/are and is/are there, do they eat questions
+    phonics: revision of sounds already taught; no new target
+    reading_words: 40
+    literacy: connected handwriting, capitals, punctuation, form filling
+5PS:
+  - id: '5PS-S1.1'
+    section: Jobs and Occupations
+    pages: [58, 59]
+    lexis: jobs and workplaces; job suffixes er/or/ist/ian
+    grammar: do/be/work, what job, is questions, a/an, in/at, contractions
+    phonics: /ʒ/ versus /dʒ/; statement and Wh-question intonation
+    reading_words: 20
+    writing_words: 10
+    literacy: connected handwriting, dictation and simple message mechanics
+  - id: '5PS-S1.2'
+    section: Hobbies
+    pages: [60, 61]
+    lexis: activities, hobbies, days, weekend
+    grammar: like/love/enjoy/prefer plus -ing, what and do questions, time on/at
+    phonics: /ŋ/ in activity -ing words; statements, questions and exclamation intonation
+    reading_words: 20
+    reading_resource_words: 25
+    writing_words: 10
+    literacy: connected handwriting, dictation and simple message mechanics
+    caveat: Objective specifies about 20 words; resource text says about 25. Use the objective target unless teacher confirms otherwise.
+  - id: '5PS-S2.1'
+    section: Hometown / City / Village Amenities
+    pages: [62, 63]
+    lexis: familiar amenities, streets and parks
+    grammar: be/have/find, is/are there, where, possessive 's, a/an/the, in/in front of/between/next to/opposite
+    phonics: /j/ versus /w/; statements, yes/no question and exclamation intonation
+    reading_words: 30
+    writing_words: 15
+    literacy: connected handwriting, dictation and simple message mechanics
+  - id: '5PS-S2.2'
+    section: Directions and Signs
+    pages: [64, 65]
+    lexis: roads, signs, landmarks, directions and taught ordinals
+    grammar: directions imperatives, between/up/down, request-only can, possessive 's and ordinals
+    phonics: revision of taught target sounds; instruction and request intonation
+    reading_words: 30
+    reading_resource_words: 35
+    writing_words: 15
+    literacy: connected handwriting, dictation and simple message mechanics
+    caveat: Objective specifies about 30 words; resource text says about 35. Use the objective target unless teacher confirms otherwise.
+  - id: '5PS-S3.1'
+    section: Holidays
+    pages: [66, 67]
+    lexis: holiday places and seasons
+    grammar: present continuous be + -ing in taught holiday-destination chunks; are/where questions and contractions; no separate future-tense system
+    phonics: revision of taught sounds; statements, questions, exclamation intonation
+    reading_words: 40
+    writing_words: 20
+    literacy: connected handwriting, dictation and simple message mechanics
+  - id: '5PS-S3.2'
+    section: Travelling
+    pages: [68, 69]
+    lexis: means of transport
+    grammar: like/love/enjoy/prefer + travelling, do and how questions, by/on
+    phonics: revision of taught sounds; statements, questions, exclamation intonation
+    reading_words: 40
+    writing_words: 20
+    literacy: connected handwriting, dictation and simple message mechanics

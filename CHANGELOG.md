@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3.0 — public review release
+
+- Read the exact section plans in Key Stage 1 pp.33–44,63–72 and Key Stage 3 pp.58–69; added section-by-section page references, phonics, literacy scope and taught-resource ceilings (28 official sections, one maintainer introduction).
+- Preserved grade-level maintainer exclusions and guide contradictions as teacher verification notes, including 5PS Holidays taught present continuous and section-specific reading lengths.
+- Upgraded all eight workflows, with age-appropriate assessment, observations, exact stage timing and actual output checks.
+- Added editable lesson-plan Markdown/Word template and a deterministic sample A4 worksheet and answer-key renderer.
+- Refreshed three one-file grade starters to embed the section index and template.
+- Released for teacher review; do not claim official certification.
+
 ## v1.2.2 — 2027-01-01 · One-file starters and curriculum safeguards
 
 - Added reproducible, grade-specific TXT starters; one upload or copy/paste, with eight skill workflows and the grade's curriculum embedded.

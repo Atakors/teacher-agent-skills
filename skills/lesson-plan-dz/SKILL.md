@@ -61,7 +61,7 @@ Before writing any plan:
      Food & Health | Animals.
    - 5PS (45-minute sessions) adds: *like/love/enjoy* + gerund,
      imperative for directions, *can* for requests only,
-     possessive *'s*, prepositions *straight ahead, between,
+     possessive *'s*, present continuous in taught Holidays destination chunks (pp.66–67), prepositions *straight ahead, between,
      by, on*, exclamations, subject–verb agreement. Sequences:
      Jobs, Occupations & Hobbies | Hometown Amenities &
      Directions and Signs | Holidays & Travelling. (Some
@@ -142,6 +142,12 @@ alternative in one line: "No flashcards? Draw 4 quick sketches."
 - Support: sentence starters, word bank, pair with a stronger pupil.
 - Core: the task as written.
 - Challenge: extra sentence, a question using only a taught form, or helping a partner.
+
+## v1.3 workflow — plan what the teacher will actually teach
+
+Read the [section-level index](../../curriculum/section-targets.yaml), then identify a single actual session rubric and the confirmed taught word/chunk allowlist. A listening-focused session should not become a full grammar lesson just because the subject permits those structures. If the rubric is unknown, label it pending; do not substitute an assessment rubric. Include a visible board layout, the model language pupils will produce, and a concrete task/evidence pair. A 3PS writing task uses the current print-letter family; 4PS form copy/fill and 5PS short-message length follow the section literacy target. For 5PS Holidays, see the verified present-continuous destination chunks, not a future-tense system.
+
+Use [the editable lesson-plan template](assets/lesson-plan-template.md) or its [Word version](assets/lesson-plan-template.docx) as an optional plain teacher template when a file is requested and tools can create it. Set one timing column to the applicable duration, populate real fields, verify the total, and ensure the file is actually editable and readable. Do not claim to create a Word file when only text was returned. The blank template is not an official ministry form.
 
 ## Output format
 

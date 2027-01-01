@@ -1,5 +1,7 @@
 # 🐸 Teacher Agent Skills
 
+> **v1.3.0 — public release for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
+
 ### Turn any AI agent into an Algerian English teacher's assistant.
 
 **8 open-source skills** that teach Claude Code, Cursor, and any
@@ -29,7 +31,7 @@ Generic AI writes generic lessons. It doesn't know that:
   — and the lesson still has to work.
 - Teachers comment on posts written in **their dialect**, in a
   staff-room voice — not in brand-speak with hashtag spam.
-- A BEM exam is **20 points, 3 parts, 2 hours** — and the marking
+- A typical BEM-style practice framework uses **20 points, 3 parts, 2 hours** (verify the current official specification) — and the marking
   scale matters as much as the questions.
 
 These skills encode that knowledge as instructions any agent can
@@ -39,9 +41,9 @@ follow. The pack is free and open source. Your chosen AI app may require an acco
 
 | Skill | What it does |
 |---|---|
-| [`lesson-plan-dz`](skills/lesson-plan-dz/SKILL.md) | Inspector-ready 3/4/5PS lesson plans, PDP framework, low-resource alternatives |
+| [`lesson-plan-dz`](skills/lesson-plan-dz/SKILL.md) | Teacher-reviewable 3/4/5PS lesson plans, PDP framework, low-resource alternatives |
 | [`exit-ticket`](skills/exit-ticket/SKILL.md) | 3-question end-of-lesson checks + answer key + next-lesson decision rule |
-| [`correction-codes`](skills/correction-codes/SKILL.md) | Mark writing in half the time; pupils self-correct with codes |
+| [`correction-codes`](skills/correction-codes/SKILL.md) | Focused feedback; pupils self-correct with codes |
 | [`pronunciation-drill`](skills/pronunciation-drill/SKILL.md) | Wrong-vs-right drills for Arabic-speaker errors, mouth cues, minimal pairs |
 | [`worksheet-maker`](skills/worksheet-maker/SKILL.md) | Printable A4 worksheets, 3 levels on one page, answer key included |
 | [`classroom-management`](skills/classroom-management/SKILL.md) | Attention signals, noise routines, exact scripts in English + Arabic |
@@ -69,7 +71,7 @@ flagged where they apply:
   5 sequences × 2 sections: *Family & Friends · School |
   Fun Time & Games · Food & Health | Animals*; adds *the*,
   *behind / in front of / on the left/right*, demonstratives,
-  present continuous as met, *how many*; phonics /ʊ/ /ə/
+  present continuous as met, *how many*; phonics /ɪ/ /ʊ/
   /iː/ /ɑː/ /ɔː/ /ɜː/ /uː/, /θ/ /ð/ /ʃ/ /tʃ/; cursive
   handwriting, form-filling.
 - **5PS** — 45-minute sessions (guide), same weekly volume.
@@ -77,7 +79,7 @@ flagged where they apply:
   *Jobs, Occupations & Hobbies | Hometown Amenities &
   Directions and Signs | Holidays & Travelling*;
   *like / love / enjoy* + gerund, *can* for requests only,
-  possessive *'s*; phonics /j/ /ʒ/ /dʒ/ /ŋ/ /w/ + intonation.
+  possessive *'s*, taught present continuous holiday-destination chunks; phonics /j/ /ʒ/ /dʒ/ /ŋ/ /w/ + intonation.
   (Some allotments add Food & Health / Animals in Term 3 —
   flagged in the files, not hidden.)
 
@@ -91,7 +93,7 @@ roles* — the rubric set differs per level, see
 checks, assessment pauses, and December/March/May term exams
 (allotment) are all in there. Machine-readable version:
 [`curriculum/curriculum.yaml`](curriculum/curriculum.yaml).
-Anything unsourced is marked "verify with your inspector's
+The [section-targets index](curriculum/section-targets.yaml) gives exact section pages and resources. Anything unsourced is marked "verify with your inspector's
 annual allotment" — this repo does not invent programme facts.
 
 ## Install
@@ -203,6 +205,8 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 - ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
 
 ## Changelog
+
+**v1.3.0** — original guide section page index (28 official sections plus maintainer introduction), eight upgraded workflows, optional editable template and deterministic A4 sample renderer. See QA-v1.3-preview.md.
 
 **v1.2.2** — grade-specific single-file ChatGPT starters, shared curriculum decision gate, exact timing defaults, primary correction and assessment modes, and observed-error pronunciation drills. See [QA notes](QA-v1.2.2.md).
 

@@ -95,6 +95,10 @@ Give a physical instruction, not "say it like me":
 - three/tree · thin/tin · think/sink · this/dis (contrast only)
 - chair/share · cheap/sheep · watch/wash · catch/cash
 
+## v1.3 section-target drill routing
+
+Look up the [section index](../../curriculum/section-targets.yaml). For a section marked familiar words or revision, do not invent a named sound or contrast; ask what has been taught. Model the target in a familiar phrase first, listen to a few pupils, then select an observed substitution only if it occurs. Distinguish hearing and production: if pupils do not discriminate the contrast, briefly model/listen/point before production; if they hear it but substitute a sound, use a physical cue and short contextual repetition. For uncertain printed phonetic notation (e.g. 4PS Food p.69) ask the teacher to confirm the local target rather than relabelling a vowel. Give one quick formative check and a next-step cue; no automated pronunciation score or accent diagnosis.
+
 ## Output format for one drill
 
 ```

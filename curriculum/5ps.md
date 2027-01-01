@@ -68,8 +68,7 @@ games and recycling, without terminology.
   Wh-questions and yes/no questions (statements, instructions,
   questions)
 
-No past-tense narration, no comparative system, no future
-forms — those are middle-school programme.
+Section-specific exception to the broad year summary: Holidays on printed pp. 66–67 uses present continuous be + -ing for taught destination questions and replies. Do not expand into a separate future-tense system. No past-tense narration or comparative system. See the section-targets index.
 
 ## Year phonics, handwriting, lexis
 

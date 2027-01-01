@@ -1,4 +1,4 @@
-Teacher Agent Skills v1.2.2 | 5PS | aitadz.pro
+Teacher Agent Skills v1.3.0 | 5PS | aitadz.pro
 One-file ordinary ChatGPT starter (manual context, not native installation).
 
 TEACHER: Attach this TXT once or paste its text. Start a normal request below:
@@ -8,7 +8,7 @@ Use a different starter when changing grades. An AI response is a draft, not an 
 INSTRUCTIONS FOR THE AI:
 This file contains the grade-specific curriculum, the shared curriculum gate and the eight original skill workflows. Use the selected workflow for the teacher's actual request; do not run all eight unless asked. The shared gate and confirmed section take precedence over generic examples. Relative file references in the embedded instructions refer to the corresponding labelled content below; use the embedded grade file and grade-specific YAML rather than assuming access to a filesystem or the internet. If a needed source, target or another grade is missing, ask or offer a labelled in-scope alternative. Do not claim native installation, a real PDF or generated picture without tools and verified output. Primary pupil-facing work is English-only; teacher content and management can use teacher-requested language. Primary assessments do not use BEM scoring. If only using one excerpt, include the shared gate and relevant grade section.
 
-3PS prior scope (only recycle if taught): imperatives; contracted to be / have; present simple chunks (to be / to have / to live / to love); Wh-questions (how, what, where, when); yes/no questions; prepositions of time (in, on) and location (in, next to, opposite); articles a / an; pronouns (as met in sequences)
+3PS prior scope (only recycle if taught): imperatives; contracted to be / have; present simple chunks (to be / to have / to live / to love); Wh-questions (how, what, where, when); yes/no questions; prepositions of time (in, on) and location (in, next to, opposite); articles a / an; section-specific chunks in/on/under (School Objects) and at for party time (Party Invitation); see section-targets.yaml; pronouns (as met in sequences)
 4PS prior scope (only recycle if taught): nouns and topic adjectives; article the; prepositions of location (on the left/right, behind, in front of); pronouns (they, you, we) and demonstratives (this, that, these, those); present simple chunks (love / like / prefer); present continuous (as met in sequences); Wh-questions (how, what, where, when, how many); yes/no questions (do/does, is/are, is there/are there); interjections
 
 ===== BEGIN curriculum/GATE.md =====
@@ -16,16 +16,95 @@ This file contains the grade-specific curriculum, the shared curriculum gate and
 
 Apply this before generating lesson content, pupil practice, feedback, assessment, or remediation for 3PS/4PS/5PS.
 
-1. **Resolve** level, term, sequence, section, and current session rubric/objective. A session rubric (e.g. I Play Roles) is not an assessment scoring rubric; if the rubric is unresolved, label it pending teacher confirmation. Use the grade file and curriculum.yaml (the grade file is the human-readable authority). The 3PS pre-sequence is not a seventh sequence. If a topic could belong to more than one section or level, ask one focused clarification or state a clearly labelled, reversible assumption and provide a conditional example. Never silently guess a grade or change a requested section.
-2. **Evidence**: record the grade-file section and communicative objective in a short teacher-facing scope line. Cite a printed guide page only if verified. Write a small, explicit allowlist of the confirmed taught words and chunks before composing pupil material; use only those targets, not plausible extras. A year-level inventory is a ceiling, not evidence that a particular sound, structure, number or word is taught in this section. Where the section data omit a target, request the taught target or the teacher's allotment; label it pending verification. Do not invent page numbers, circulars or official marking.
+1. **Resolve** level, term, sequence, section, and current session rubric/objective. A session rubric (e.g. I Play Roles) is not an assessment scoring rubric; if the rubric is unresolved, label it pending teacher confirmation. Use the grade file and curriculum.yaml, plus the [section-targets index](section-targets.yaml) for the exact printed page, target and grade-specific literacy resources. For a specific section prefer the newly verified section index over a broad year summary; retain maintainer exclusions (no can/can't before 5PS). The 3PS pre-sequence is not a seventh sequence. If a topic could belong to more than one section or level, ask one focused clarification or state a clearly labelled, reversible assumption and provide a conditional example. Never silently guess a grade or change a requested section.
+2. **Evidence**: record the grade-file section and communicative objective in a short teacher-facing scope line. Cite a printed guide page only if verified. Write a small, explicit allowlist of the confirmed taught words and chunks before composing pupil material; use only those targets, not plausible extras. Match the section-specific index to what the teacher confirms taught, including 3PS print-letter families and 4PS/5PS approximate word counts. A year-level inventory is a ceiling, not evidence that a particular sound, structure, number or word is taught in this section. Where the section data omit a target, request the taught target or the teacher's allotment; label it pending verification. Do not invent page numbers, circulars or official marking.
 3. **Match the activity** to that section's taught vocabulary, grammar chunks, phonics, rubric, reading/writing target and assessment purpose. Recycle earlier content only when confirmed taught and clearly labelled. For uncertain, out-of-scope requests, explain briefly and offer an in-scope alternative; do not silently introduce the original target.
 4. **Primary scope**: pupils' instructions and material in English only; no past-tense system in primary. No can/can't in 3PS/4PS pupil tasks; 5PS can only for taught requests. Numbers only where taught. Teacher-facing professional language may describe objectives normally; separate teacher notes from pupil output. Prefer mime, pointing, images and short models.
 5. **Timing**: maintainer 60-minute 3PS/4PS default (guide 45); 5PS guide 45 by default. Honour the teacher's explicitly supplied timetable and distinguish it from official guide values. For a 60-minute PDP lesson use 5 + 10 + (15 + 10) + 15 + 2 + 3 reserve. For 45 minutes use 3 + 7 + 20 + 10 + 2 + 3 reserve, or a justified rubric-specific split with the same total. Reserve can absorb transitions; do not invent extra time.
-6. **Output check**: verify all answered tasks and counts independently; for maps, use an explicit diagram with unambiguous positions, list all defensible in-scope answers or constrain the question, and check each against the diagram; matching must be shuffled with both endpoint dots, tick boxes blank, distinct model examples, writing space, one logical numbering sequence. Do not claim a printable file or illustration unless actually produced and checked. Readiness is teacher review, not official certification.
+6. **Output check**: verify all answered tasks and counts independently; count reading/writing sample words using a consistent rule (contractions one word), and solve each question without the draft key; if a person and season have multiple valid locations, constrain the question to one or list all acceptable answers; for maps, use an explicit diagram with unambiguous positions, list all defensible in-scope answers or constrain the question, and check each against the diagram; matching must be shuffled with both endpoint dots, tick boxes blank, distinct model examples, writing space, one logical numbering sequence. Do not claim a printable file or illustration unless actually produced and checked. Readiness is teacher review, not official certification.
 7. **Assessment**: test only confirmed taught objectives, not later sequences. Distinguish diagnostic, progress check, pause, formative practice and official term assessment. Term assignment comes from allotment; actual format/points/duration require verified specifications or a clearly labelled practice proposal. Do not transfer BEM marking grids to primary. Missing/unassessed evidence is not failure. Never collect pupil names or other identifying details in AI prompts; anonymise first.
 
 For middle-school requests, use the teacher's verified current programme/assessment specification rather than the primary grade map. Keep the scope explicit.
 ===== END curriculum/GATE.md =====
+
+===== BEGIN curriculum/section-targets.yaml (grade subset) =====
+5PS:
+- id: 5PS-S1.1
+  section: Jobs and Occupations
+  pages:
+  - 58
+  - 59
+  lexis: jobs and workplaces; job suffixes er/or/ist/ian
+  grammar: do/be/work, what job, is questions, a/an, in/at, contractions
+  phonics: /ʒ/ versus /dʒ/; statement and Wh-question intonation
+  reading_words: 20
+  writing_words: 10
+  literacy: connected handwriting, dictation and simple message mechanics
+- id: 5PS-S1.2
+  section: Hobbies
+  pages:
+  - 60
+  - 61
+  lexis: activities, hobbies, days, weekend
+  grammar: like/love/enjoy/prefer plus -ing, what and do questions, time on/at
+  phonics: /ŋ/ in activity -ing words; statements, questions and exclamation intonation
+  reading_words: 20
+  reading_resource_words: 25
+  writing_words: 10
+  literacy: connected handwriting, dictation and simple message mechanics
+  caveat: Objective specifies about 20 words; resource text says about 25. Use the
+    objective target unless teacher confirms otherwise.
+- id: 5PS-S2.1
+  section: Hometown / City / Village Amenities
+  pages:
+  - 62
+  - 63
+  lexis: familiar amenities, streets and parks
+  grammar: be/have/find, is/are there, where, possessive 's, a/an/the, in/in front
+    of/between/next to/opposite
+  phonics: /j/ versus /w/; statements, yes/no question and exclamation intonation
+  reading_words: 30
+  writing_words: 15
+  literacy: connected handwriting, dictation and simple message mechanics
+- id: 5PS-S2.2
+  section: Directions and Signs
+  pages:
+  - 64
+  - 65
+  lexis: roads, signs, landmarks, directions and taught ordinals
+  grammar: directions imperatives, between/up/down, request-only can, possessive 's
+    and ordinals
+  phonics: revision of taught target sounds; instruction and request intonation
+  reading_words: 30
+  reading_resource_words: 35
+  writing_words: 15
+  literacy: connected handwriting, dictation and simple message mechanics
+  caveat: Objective specifies about 30 words; resource text says about 35. Use the
+    objective target unless teacher confirms otherwise.
+- id: 5PS-S3.1
+  section: Holidays
+  pages:
+  - 66
+  - 67
+  lexis: holiday places and seasons
+  grammar: present continuous be + -ing in taught holiday-destination chunks; are/where
+    questions and contractions; no separate future-tense system
+  phonics: revision of taught sounds; statements, questions, exclamation intonation
+  reading_words: 40
+  writing_words: 20
+  literacy: connected handwriting, dictation and simple message mechanics
+- id: 5PS-S3.2
+  section: Travelling
+  pages:
+  - 68
+  - 69
+  lexis: means of transport
+  grammar: like/love/enjoy/prefer + travelling, do and how questions, by/on
+  phonics: revision of taught sounds; statements, questions, exclamation intonation
+  reading_words: 40
+  writing_words: 20
+  literacy: connected handwriting, dictation and simple message mechanics
+===== END curriculum/section-targets.yaml (grade subset) =====
 
 ===== BEGIN curriculum/5ps.md =====
 # 5PS — Year 5 Primary English
@@ -98,8 +177,7 @@ games and recycling, without terminology.
   Wh-questions and yes/no questions (statements, instructions,
   questions)
 
-No past-tense narration, no comparative system, no future
-forms — those are middle-school programme.
+Section-specific exception to the broad year summary: Holidays on printed pp. 66–67 uses present continuous be + -ing for taught destination questions and replies. Do not expand into a separate future-tense system. No past-tense narration or comparative system. See the section-targets index.
 
 ## Year phonics, handwriting, lexis
 
@@ -340,7 +418,7 @@ Before writing any plan:
      Food & Health | Animals.
    - 5PS (45-minute sessions) adds: *like/love/enjoy* + gerund,
      imperative for directions, *can* for requests only,
-     possessive *'s*, prepositions *straight ahead, between,
+     possessive *'s*, present continuous in taught Holidays destination chunks (pp.66–67), prepositions *straight ahead, between,
      by, on*, exclamations, subject–verb agreement. Sequences:
      Jobs, Occupations & Hobbies | Hometown Amenities &
      Directions and Signs | Holidays & Travelling. (Some
@@ -422,6 +500,12 @@ alternative in one line: "No flashcards? Draw 4 quick sketches."
 - Core: the task as written.
 - Challenge: extra sentence, a question using only a taught form, or helping a partner.
 
+## v1.3 workflow — plan what the teacher will actually teach
+
+Read the [section-level index](../../curriculum/section-targets.yaml), then identify a single actual session rubric and the confirmed taught word/chunk allowlist. A listening-focused session should not become a full grammar lesson just because the subject permits those structures. If the rubric is unknown, label it pending; do not substitute an assessment rubric. Include a visible board layout, the model language pupils will produce, and a concrete task/evidence pair. A 3PS writing task uses the current print-letter family; 4PS form copy/fill and 5PS short-message length follow the section literacy target. For 5PS Holidays, see the verified present-continuous destination chunks, not a future-tense system.
+
+Use [the editable lesson-plan template](assets/lesson-plan-template.md) or its [Word version](assets/lesson-plan-template.docx) as an optional plain teacher template when a file is requested and tools can create it. Set one timing column to the applicable duration, populate real fields, verify the total, and ensure the file is actually editable and readable. Do not claim to create a Word file when only text was returned. The blank template is not an official ministry form.
+
 ## Output format
 
 ```
@@ -495,8 +579,7 @@ inspector's annual allotment — say so, don't guess."
 1. Exactly 3 questions. More than 3 and you will not mark them.
 2. Question 1 — Recall: the core vocabulary or fact of the lesson.
 3. Question 2 — Use: the target structure in a new sentence.
-4. Question 3 — Transfer or confidence: apply it to themselves, or
-   a self-rating (😀 😐 😟, emoji-only for primary) plus one example using today's taught target.
+4. Question 3 — Transfer: apply the taught target in a new familiar context. Confidence (😀 😐 😟) is unscored and optional.
 5. Every question must be answerable in under 90 seconds.
 6. No trick questions, no vocabulary that was not taught today.
 7. One question must separate "memorised" from "understood":
@@ -531,16 +614,11 @@ Exact expected answers, plus acceptable variants
 (e.g. accept "next to" if the pupil correctly locates the school facility). Mark only the structure the lesson teaches.
 
 ### 60-second marking system
-Sort tickets into 3 piles while pupils pack up:
-- ✅ Got it (3/3 or 2/3 with Q2 correct)
-- 🟡 Almost (recall yes, use no)
-- 🔴 Lost (recall missing)
-
-Count the piles. That ratio is your lesson data.
+Sort completed tickets into the three assessed categories defined below; keep unassessed/incomplete tickets separate. Count and report both totals.
 
 ### Decision rule for next lesson
 - ≥ 80% ✅ → move on; start next lesson with 2 retrieval questions.
-- 50–79% ✅ → 5-minute re-teach of Q2's structure, new examples,
+- ≥50% and <80% ✅ → 5-minute re-teach of Q2's structure, new examples,
   pair the 🔴 pupils with ✅ pupils.
 - < 50% ✅ → do not move on. Re-teach differently tomorrow:
   change the examples, add movement or drawing, halve the content.
@@ -565,6 +643,18 @@ Keep it to half an A4 page so two tickets print per sheet.
 Large font (14pt+) for primary. Instructions in simple English
 only — no Arabic.
 
+## v1.3 evidence and next-day plan
+
+Use the [section-level index](../../curriculum/section-targets.yaml) plus the teacher's taught objective. Score independent evidence: move model texts/answers out of sight for recall and transfer unless the objective requires reading the source, and do not leak one answer in another prompt. The three scored checks are recall, use and transfer; confidence is an optional unscored emoji footer. Do not substitute it for the transfer item. Give the key (model plus all defensible variants) before reporting any score.
+
+For completed tickets classify with the following mutually exclusive priority:
+- Achieved: at least 2/3 correct AND Q2 (target use) correct.
+- Needs support: both Q1 and Q2 wrong (including entirely wrong completed tickets).
+- Partial: every other completed ticket.
+- Unassessed/incomplete: any item not observed/attempted. Do not silently treat it as wrong; follow up to gather evidence.
+
+Report counts for the three assessed categories and separately the incomplete count. Use completed tickets only as denominator; no recommendation from zero completed tickets. Preserve objective-specific errors: Q2/Q3 patterns may indicate a need for more modelling, not a diagnosis of a child. Thresholds use exact percentages (>=80%, >=50% and <80%, <50%); state sample size. For each group give one 5-minute in-scope next-lesson action and one check for progress. Example fixture: 20 achieved, 6 partial, 4 need support, 5 incomplete => 20/30 = 66.7%, not 20/35. Re-teach the target using new examples, then reassess; collect missing evidence separately. Use aggregate counts or anonymous codes; never upload named pupils. The optional [aggregate classifier](scripts/classify.py) accepts only anonymous three-value observations (true/false/null) and calculates the same rules deterministically. The thresholds are teacher options, not official rules.
+
 ## Output format
 
 1. The ticket (ready to print, half-page)
@@ -580,7 +670,7 @@ only — no Arabic.
   pupils copy instead of showing you the truth.
 - Questions copied verbatim from the board — you test memory of
   the board, not learning.
-- Punishing 🔴 pupils — the ticket grades the teaching first.
+- Punishing pupils who need support — the ticket grades the teaching first.
 ===== END skills/exit-ticket/SKILL.md =====
 
 ===== BEGIN skills/worksheet-maker/SKILL.md =====
@@ -698,6 +788,12 @@ nobody is singled out.
 - No exercise whose answer can be copied from the exercise above
   without thinking.
 
+## v1.3 actual A4 output and QA
+
+Use the [section index](../../curriculum/section-targets.yaml) for print letters, phonics and reading/writing limits. Match the worksheet to one confirmed taught objective with support/core/challenge variations; an optional challenge is the same target in a new context, not a new grammar form.
+
+When PDF tools are available, generate real A4 pages (pupil page and separate key), then render and inspect each page. The optional [print renderer](scripts/render_worksheet.py) accepts the [sample schema](examples/4ps-mapping.json); require explicit checked answers before use, and review source content against the guide. For map tasks, draw a clear actual map and check every answer; never label an unrendered description a finished worksheet. For classroom tasks, blank tick boxes, one numbering sequence, shuffled matching columns with a dot at both endpoints, no solved examples masquerading as tasks, writing lines with enough room, and readable black-and-white contrast. A teacher-facing key must match the final order. If rendering is unavailable, return an editable text draft labelled as such, with no claim PDF or images were generated.
+
 ## Output format
 
 1. The worksheet (clean markdown, print-ready structure)
@@ -814,6 +910,10 @@ Give a physical instruction, not "say it like me":
 - three/tree · thin/tin · think/sink · this/dis (contrast only)
 - chair/share · cheap/sheep · watch/wash · catch/cash
 
+## v1.3 section-target drill routing
+
+Look up the [section index](../../curriculum/section-targets.yaml). For a section marked familiar words or revision, do not invent a named sound or contrast; ask what has been taught. Model the target in a familiar phrase first, listen to a few pupils, then select an observed substitution only if it occurs. Distinguish hearing and production: if pupils do not discriminate the contrast, briefly model/listen/point before production; if they hear it but substitute a sound, use a physical cue and short contextual repetition. For uncertain printed phonetic notation (e.g. 4PS Food p.69) ask the teacher to confirm the local target rather than relabelling a vowel. Give one quick formative check and a next-step cue; no automated pronunciation score or accent diagnosis.
+
 ## Output format for one drill
 
 ```
@@ -906,6 +1006,10 @@ Primary pupil-facing code legends and materials are English-only. If the teacher
   (see the `exam-maker` skill).
 - First draft of a new genre: comment on ideas and organisation
   only; codes come on the second draft.
+
+## v1.3 feedback cycle
+
+Use the [section index](../../curriculum/section-targets.yaml) to distinguish the lesson target from incidental errors. Preserve the anonymous pupil's original meaning. Divide feedback into (a) what the pupil can fix using already taught codes and (b) teacher-only notes about untaught forms. For each selected error list its exact span, code, one short English cue, and a teacher-only correction. Check the count against those spans; do not code the same issue twice. Give a brief new in-scope sentence/word for a follow-up check and specify what counts as progress. Use small, age-appropriate steps: for emerging 3PS writers, trace/copy the correct letter or word with a visual model, not a composition rubric. Do not use pupil names, private marks or identifiers in shared data.
 
 ## Output format when a teacher pastes pupil writing
 
@@ -1026,6 +1130,10 @@ levels, materials, pair-work voice, asking for help (hand up +
 keep working), toilet/water rules, exit. Post them as 5 picture
 rules maximum, in pupils' words.
 
+## v1.3 routines for a large primary class
+
+State one observable behaviour (e.g. notebooks open and eyes on the board), one matter-of-fact teacher signal, a short rehearsal and a reset. For 35–45 pupils, use table/row roles, accessible non-verbal cues and calm individual follow-up; never shame, rank or punish a group for an individual's behaviour. Offer a board-only alternative to any projector or app. Distinguish silence during explanation from appropriate pair-work voices. Keep pupil-facing English cue simple; optional Darija explanation belongs in teacher notes. Give a one-minute indicator the teacher can observe tomorrow (e.g. number of tables ready on the first signal), not a promised percentage improvement. If behaviour persists or a pupil needs support, recommend school procedures and individual support; do not diagnose.
+
 ## Output format
 
 When a teacher describes a problem, deliver:
@@ -1118,11 +1226,11 @@ list]، وفي الأخير [punchline] 🤣🤣🤣 وانتوما واش صر�
 - Never open with السلام عليكم + long intro. Greet inside the
   flow if at all; the hook comes first.
 
-## Timing and rhythm (evidence-based defaults)
+## Timing and rhythm (starting hypotheses; verify page analytics)
 
-- Dialect text: early afternoon (~14:00) performs best.
-- Premium/carousel/video: evening (~20:30) for comments.
-- Breaking education news: post immediately, ignore the schedule.
+- Try early afternoon for dialect text only if the page insights support it.
+- Try an evening window for visuals/video and compare real reach and useful comments.
+- Education news: verify source and date first; prepare the draft promptly, let the page owner choose publication.
 - Two quality posts a day beat six weak ones. Kill formats that
   flop three times; sequel anything that explodes within 48h.
 
@@ -1130,10 +1238,13 @@ list]، وفي الأخير [punchline] 🤣🤣🤣 وانتوما واش صر�
 
 - Check the teacher's real situation before drafting: holidays,
   exam periods, corrected papers. Invented details destroy trust.
-- News posts: source and date in the pinned comment. If unsure,
-  say «حسب ما وصلنا» and update when confirmed.
+- News posts: source and date in the pinned comment. If not verified, hold the claim as a draft; do not forward rumours.
 - Never promise a resource, link, or "part 2 tomorrow" that does
   not exist yet.
+
+## v1.3 authenticity and post-readiness
+
+Start from the teacher's actual classroom observation or provided product; do not fabricate feedback, ministry claims, sales, download counts or testimonials. For Algerian Darija copy, write as one teacher to colleagues: a short recognisable observation, one useful teaching action, and a sincere optional question. English technical terms may remain in English. If the post references an app, release or price, verify the stated version, links and availability first; distinguish a draft, a public release and a paid product. Keep private work and pupil identity out of public copy. Deliver a caption, optional first-comment draft with the exact approved link, and a visual brief if wanted; never claim publication or post automatically.
 
 ## Output format
 
@@ -1184,7 +1295,7 @@ Illustrative practice skeleton: 20 points, 2 hours, three parts. Verify the curr
 
 ### Part Three: Written Expression (6 pts)
 - Topic linked to the text's theme, with guiding cues
-  (3–4 bullet prompts) so weak pupils can start.
+  (3–4 bullet prompts) so learners needing support can start.
 - Length guidance: 80–100 words for BEM.
 - State the marking grid in the key (below).
 
@@ -1209,7 +1320,7 @@ sequences**, inside the level's grammar scope:
 
 - 3PS December: *Family & Friends* + *School* (family,
   numbers 0–10, school objects, colours, subjects, days,
-  prepositions *in / next to / opposite*, articles *a/an*,
+  taught School Objects location *in / on / under*, articles *a/an*,
   contracted *to be / have* chunks). No past, no *can/can't*.
 - 4PS March: *Fun Time & Games* + *Food & Health* (activities,
   games, healthy food, body parts, health problems).
@@ -1259,6 +1370,12 @@ error" and "A memorised off-topic paragraph caps at 2/6".
       10 minutes to spare
 - [ ] Answer key matches the exam exactly, item by item
 
+## v1.3 assessment construction and independent solve
+
+For primary, use the [section index](../../curriculum/section-targets.yaml) and supplied taught objectives. Build a blueprint (task ID, assessed objective, skill, marks, answer evidence, expected time) before drafting. Primary 3PS should be image/word and taught handwriting or oral/listening as appropriate; 4PS use short reading and form/copy targets; 5PS use section-specific approximate reading and written-message targets. For teacher-read listening, include an exact script and permitted repetitions in the teacher key. Never import BEM tasks, word counts or marking rubric. If an official exam is requested, require current verified specification; otherwise label a practice assessment. BEM mode requires current source or teacher-provided format, not a generic marking split presented as authoritative.
+
+Solve each pupil task without looking at the draft key. For diagrams, check positions after layout. Validate every point total and all acceptable variants, remove independent-answer leakage, keep blank answer spaces and put the key on separate pages. If file tools are available, render and visually inspect the exam and key before calling it print-ready; otherwise deliver a text draft with honest limitations.
+
 ## Output format
 
 1. Exam paper (clean, print-ready, header: school/level/date/
@@ -1276,3 +1393,57 @@ error" and "A memorised off-topic paragraph caps at 2/6".
 - If a teacher asks for tomorrow's "real" exam answers, decline
   that part and offer a practice paper instead.
 ===== END skills/exam-maker/SKILL.md =====
+
+===== BEGIN skills/lesson-plan-dz/assets/lesson-plan-template.md =====
+# Primary English lesson plan
+
+Teacher: [optional]
+Level / term: [ ]
+Sequence / section: [ ]
+Session rubric: [actual guide rubric or pending confirmation]
+Source: [guide title and page; allotment or timing override]
+Duration: [60 or confirmed 45]
+Materials: [ ]
+Learning objective (observable): [ ]
+Success criteria: [ ]
+Confirmed taught vocabulary and chunks: [ ]
+Target sound / literacy goal: [ ]
+
+| Stage | Minutes | Teacher models / says | Pupils do / say | Interaction / evidence |
+|---|---:|---|---|---|
+| Warm-up | 5 / 3 | | | |
+| Pre | 10 / 7 | | | |
+| During A | 15 / 10 | | | |
+| During B | 10 / 10 | | | |
+| Post (includes exit checks) | 15 / 10 | | | |
+| Wrap-up | 2 / 2 | | | |
+| Reserve | 3 / 3 | Transitions, not new content | | |
+| Total | 60 / 45 | | | |
+
+Delete the timings that do not apply; check the actual total. Split any alternate activity into realistic rounds.
+
+## Differentiation
+
+- Support: [scaffold using the same target]
+- Core: [same target with less scaffolding]
+- Challenge: [new familiar context, no untaught grammar]
+
+## Board plan
+
+Left: [key words and sketches]
+Centre: [model and clear diagram]
+Right: [task instructions]
+
+## Assessment and follow-up
+
+1. [recall]
+2. [use]
+3. [transfer]
+
+Teacher-only key: [1, 2, 3 and acceptable variants]
+Evidence: [achieved / partial / needs support / unassessed]
+Next lesson: [targeted five-minute action]
+Homework / no-resource alternative: [ ]
+
+Teacher review before teaching: [scope, timings, task counts, answers, legibility]
+===== END skills/lesson-plan-dz/assets/lesson-plan-template.md =====

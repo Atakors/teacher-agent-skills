@@ -38,8 +38,7 @@ inspector's annual allotment — say so, don't guess."
 1. Exactly 3 questions. More than 3 and you will not mark them.
 2. Question 1 — Recall: the core vocabulary or fact of the lesson.
 3. Question 2 — Use: the target structure in a new sentence.
-4. Question 3 — Transfer or confidence: apply it to themselves, or
-   a self-rating (😀 😐 😟, emoji-only for primary) plus one example using today's taught target.
+4. Question 3 — Transfer: apply the taught target in a new familiar context. Confidence (😀 😐 😟) is unscored and optional.
 5. Every question must be answerable in under 90 seconds.
 6. No trick questions, no vocabulary that was not taught today.
 7. One question must separate "memorised" from "understood":
@@ -74,16 +73,11 @@ Exact expected answers, plus acceptable variants
 (e.g. accept "next to" if the pupil correctly locates the school facility). Mark only the structure the lesson teaches.
 
 ### 60-second marking system
-Sort tickets into 3 piles while pupils pack up:
-- ✅ Got it (3/3 or 2/3 with Q2 correct)
-- 🟡 Almost (recall yes, use no)
-- 🔴 Lost (recall missing)
-
-Count the piles. That ratio is your lesson data.
+Sort completed tickets into the three assessed categories defined below; keep unassessed/incomplete tickets separate. Count and report both totals.
 
 ### Decision rule for next lesson
 - ≥ 80% ✅ → move on; start next lesson with 2 retrieval questions.
-- 50–79% ✅ → 5-minute re-teach of Q2's structure, new examples,
+- ≥50% and <80% ✅ → 5-minute re-teach of Q2's structure, new examples,
   pair the 🔴 pupils with ✅ pupils.
 - < 50% ✅ → do not move on. Re-teach differently tomorrow:
   change the examples, add movement or drawing, halve the content.
@@ -108,6 +102,18 @@ Keep it to half an A4 page so two tickets print per sheet.
 Large font (14pt+) for primary. Instructions in simple English
 only — no Arabic.
 
+## v1.3 evidence and next-day plan
+
+Use the [section-level index](../../curriculum/section-targets.yaml) plus the teacher's taught objective. Score independent evidence: move model texts/answers out of sight for recall and transfer unless the objective requires reading the source, and do not leak one answer in another prompt. The three scored checks are recall, use and transfer; confidence is an optional unscored emoji footer. Do not substitute it for the transfer item. Give the key (model plus all defensible variants) before reporting any score.
+
+For completed tickets classify with the following mutually exclusive priority:
+- Achieved: at least 2/3 correct AND Q2 (target use) correct.
+- Needs support: both Q1 and Q2 wrong (including entirely wrong completed tickets).
+- Partial: every other completed ticket.
+- Unassessed/incomplete: any item not observed/attempted. Do not silently treat it as wrong; follow up to gather evidence.
+
+Report counts for the three assessed categories and separately the incomplete count. Use completed tickets only as denominator; no recommendation from zero completed tickets. Preserve objective-specific errors: Q2/Q3 patterns may indicate a need for more modelling, not a diagnosis of a child. Thresholds use exact percentages (>=80%, >=50% and <80%, <50%); state sample size. For each group give one 5-minute in-scope next-lesson action and one check for progress. Example fixture: 20 achieved, 6 partial, 4 need support, 5 incomplete => 20/30 = 66.7%, not 20/35. Re-teach the target using new examples, then reassess; collect missing evidence separately. Use aggregate counts or anonymous codes; never upload named pupils. The optional [aggregate classifier](scripts/classify.py) accepts only anonymous three-value observations (true/false/null) and calculates the same rules deterministically. The thresholds are teacher options, not official rules.
+
 ## Output format
 
 1. The ticket (ready to print, half-page)
@@ -123,4 +129,4 @@ only — no Arabic.
   pupils copy instead of showing you the truth.
 - Questions copied verbatim from the board — you test memory of
   the board, not learning.
-- Punishing 🔴 pupils — the ticket grades the teaching first.
+- Punishing pupils who need support — the ticket grades the teaching first.

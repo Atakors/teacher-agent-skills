@@ -7,7 +7,7 @@ from pathlib import Path
 import yaml
 
 ROOT=Path(__file__).resolve().parents[1]
-VERSION='1.2.2'
+VERSION='1.3.0'
 SKILLS=('lesson-plan-dz','exit-ticket','worksheet-maker','pronunciation-drill',
         'correction-codes','classroom-management','teacher-content','exam-maker')
 LEVELS=('3PS','4PS','5PS')
@@ -39,11 +39,16 @@ This file contains the grade-specific curriculum, the shared curriculum gate and
 """
     if prior:plan+='\n'+prior+'\n'
     plan+=block('curriculum/GATE.md',read('curriculum/GATE.md'))
+    targets=yaml.safe_load(read('curriculum/section-targets.yaml'))
+    plan+=block('curriculum/section-targets.yaml (grade subset)',yaml.safe_dump({level:targets[level]},sort_keys=False,allow_unicode=True).strip())
     plan+=block(f'curriculum/{level.lower()}.md',read(f'curriculum/{level.lower()}.md'))
     plan+=block('curriculum/curriculum.yaml (grade subset)',yaml.safe_dump(levelset,sort_keys=False,allow_unicode=True).strip())
     for name in SKILLS:
         path=f'skills/{name}/SKILL.md'
         plan+=block(path,read(path))
+    plan+=block('skills/lesson-plan-dz/assets/lesson-plan-template.md',read('skills/lesson-plan-dz/assets/lesson-plan-template.md'))
+    if level=='4PS':
+        plan+=block('skills/worksheet-maker/examples/4ps-mapping.json',read('skills/worksheet-maker/examples/4ps-mapping.json'))
     return plan
 
 def main():

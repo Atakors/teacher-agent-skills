@@ -1,0 +1,14 @@
+{
+  "title": "School Mapping",
+  "scope": "4PS · School · Mapping · Practice",
+  "diagram": {
+    "top": ["Library", "Classroom", "Staffroom"],
+    "bottom": ["Schoolyard", "Canteen", "Toilets"]
+  },
+  "tasks": [
+    {"type": "choice", "label": "Support", "instruction": "Tick one answer.", "prompt": "The canteen is next to the …", "options": ["schoolyard", "staffroom"], "answer": "schoolyard"},
+    {"type": "match", "label": "Core", "instruction": "Match.", "pairs": [["Library", "opposite the schoolyard"], ["Classroom", "opposite the canteen"], ["Staffroom", "opposite the toilets"]]},
+    {"type": "write", "label": "Challenge", "instruction": "Write one sentence.", "prompt": "Where are the toilets? Use next to.", "answer": "The toilets are next to the canteen. / They are next to the canteen."}
+  ],
+  "teacher_note": "Taught targets: next to and opposite. Support task 1, core task 2, challenge task 3. Model using a separate sketch before independent practice. Check position against the printed diagram and accept any equivalent in-scope response satisfying the prompt. Without printing, draw the same two rows separated by a corridor on the board."
+}

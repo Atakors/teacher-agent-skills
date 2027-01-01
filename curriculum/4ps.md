@@ -103,8 +103,7 @@ School phonics by section (Key Stage 1 Guide, printed pp. 65–66): Facilities /
 | 1. Fun Time | Name fun-time activities (indoor/outdoor, individual/team sport…); ask/answer about favourite activities |
 | 2. Games | Name games (individual, team, physical, mental, digital…); ask/answer about favourite games |
 
-(Seasons appear in some allotments around this sequence; they
-are not in the guide's objectives — follow your allotment.)
+(Seasons are listed in the Fun Time resources, printed p.67; the communicative objective remains leisure. Include only if actually taught.)
 
 ### 4. Food & Health (Term 2)
 

@@ -14,6 +14,7 @@ never happens.
 | [`5ps.md`](5ps.md) | Year 5: timing, term map, 3 sequences × 2 sections, objectives (+ allotment variation note) |
 | [`curriculum.yaml`](curriculum.yaml) | The same data, machine-readable — parse this, don't scrape the Markdown |
 | [`GATE.md`](GATE.md) | Shared scope, timing, assessment and QA decisions |
+| [`section-targets.yaml`](section-targets.yaml) | Verified section-level guide page index, phonics, literacy targets, grammar and lexis scope; 28 guide sections plus maintainer introduction |
 
 ## Sources
 
@@ -72,7 +73,7 @@ Year (3PS / 4PS / 5PS)
 
 ## How agents must use this folder
 
-Use [the shared curriculum gate](GATE.md). If exact section phonics or grammar are not recorded, confirm the taught target with the teacher; a year-level list is not a section-level assignment.
+Use [the shared curriculum gate](GATE.md). Use the section-targets index for the actual section-specific resources. Printed pages: KS1 (2023) pp. 33–44 and 63–72, KS3 (2024) pp. 58–69. The introduction is the maintainer pre-sequence. The index summarises source resources, not a guarantee of taught content; where the guide lists revision only, do not introduce new sounds. Resolve differences between year summaries, page-specific data and maintainer restrictions explicitly.
 
 1. **Locate before generating.** Identify level + term +
    sequence + section from the teacher's request. If the teacher

@@ -112,6 +112,12 @@ nobody is singled out.
 - No exercise whose answer can be copied from the exercise above
   without thinking.
 
+## v1.3 actual A4 output and QA
+
+Use the [section index](../../curriculum/section-targets.yaml) for print letters, phonics and reading/writing limits. Match the worksheet to one confirmed taught objective with support/core/challenge variations; an optional challenge is the same target in a new context, not a new grammar form.
+
+When PDF tools are available, generate real A4 pages (pupil page and separate key), then render and inspect each page. The optional [print renderer](scripts/render_worksheet.py) accepts the [sample schema](examples/4ps-mapping.json); require explicit checked answers before use, and review source content against the guide. For map tasks, draw a clear actual map and check every answer; never label an unrendered description a finished worksheet. For classroom tasks, blank tick boxes, one numbering sequence, shuffled matching columns with a dot at both endpoints, no solved examples masquerading as tasks, writing lines with enough room, and readable black-and-white contrast. A teacher-facing key must match the final order. If rendering is unavailable, return an editable text draft labelled as such, with no claim PDF or images were generated.
+
 ## Output format
 
 1. The worksheet (clean markdown, print-ready structure)
