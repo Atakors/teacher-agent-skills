@@ -76,15 +76,15 @@ Give a physical instruction, not "say it like me":
 ## The 3-minute drill routine
 
 1. **Hook (20s):** Write the wrong and right versions huge:
-   ❌ *com-for-TA-ble* ✅ COMFtable. Pupils guess which is real.
+   For 4PS School Mapping, model /də/ vs /ðə/ in *the library* if /d/ substitution has been observed.
 2. **Hear it (30s):** Teacher says both; pupils point left/right.
    Ears before mouths — if they can't hear it, they can't say it.
 3. **Mouth cue (30s):** One physical instruction. Everyone tries
    silently, then whisper, then voice.
 4. **Drill (60s):** Choral ×3 → half-class ×2 → 3 volunteers.
-   Fast, rhythmic, clap the stress.
+   Keep the target clear; use stress claps only for taught stress targets.
 5. **Use it (40s):** One sentence containing the word, said to a
-   partner. "I feel comfortable at home."
+   partner. For 4PS Mapping: "Where is the library?" "It is next to the staffroom."
 6. **Loop close:** Repeat the word once, whole class, as the
    "password" to sit down / leave / start the next activity.
 
@@ -100,23 +100,20 @@ Give a physical instruction, not "say it like me":
 ## Output format for one drill
 
 ```
-WORD: comfortable /ˈkʌmftəbəl/
-❌ Pupils say: com-for-TA-ble (4 syllables)
-✅ Correct: COMF-tə-ble (3 syllables, stress on COMF)
-Mouth cue: …
-Drill sentences: 1) … 2) … 3) …
-30-second check: pupils say the sentence to a partner;
-partner counts the beats on fingers.
-Arabic note: أقرب نطق تقريبي «كامفتبل» — but warn pupils the
-Arabic spelling is a crutch, not the sound.
+LEVEL / SECTION: 4PS — School Mapping (guide p. 66)
+TARGET: voiced /ð/ in the library, the staffroom
+Observed error: /d/ substituted for /ð/ (if heard)
+Target model: /ðə/ before a consonant
+Mouth cue: tongue tip between the teeth, gentle airflow, voice on
+Dialogue: Where is the library? It is next to the staffroom.
+30-second check: listen to /ð/ in the phrase, then provide feedback.
 ```
 
 ## Rules
 
 - One sound or one word per drill. Two targets = zero learning.
-- Always wrong-vs-right: the contrast is the teaching.
-- Approximations in Arabic script are allowed as a bridge for
-  beginners, always with the warning above.
+- Contrast the taught target with an observed error; do not invent errors or mock pupils.
+- Keep pupil-facing instructions and practice English-only; use gesture and modelling rather than Arabic transliteration.
 - Never mock a pupil's accent; celebrate the attempt, fix the
   sound. Accent is identity; intelligibility is the goal.
 - End every drill with pupils producing the word inside a

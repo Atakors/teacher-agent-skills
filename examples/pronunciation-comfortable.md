@@ -1,35 +1,34 @@
 # Example output — `pronunciation-drill`
 
-**Prompt:** *"My pupils say com-for-TA-ble. Drill please."*
+## 4PS · Sequence 2: School · Section 2: Mapping
 
----
+**Prompt:** "My 4PS pupils say /d/ instead of /ð/ in 'the library'. Give me a three-minute pronunciation drill for School Mapping."
 
-WORD: comfortable /ˈkʌmftəbəl/
+**Curriculum source:** Didactic Guide of English, Key Stage 1 (2023), printed p. 66; [4PS School Mapping](../curriculum/4ps.md). The target is the voiced consonant /ð/ and the communicative objective is locating school facilities. The dialogue below is an original classroom example aligned to that scope, not a quotation from the guide.
 
-❌ Pupils say: com-for-TA-ble (4 syllables, stress in the middle)
-✅ Correct: **COMF**-tə-ble (3 syllables, stress on COMF)
+**Target:** the /ðə/ before a consonant, as in **the library**, **the staffroom**.
 
-**Mouth cue:** "Swallow the middle. COMF — then relax:
-tə-ble, quick and quiet. Clap once, hard, on COMF.
-The other beats are whispers."
+- Error to listen for (only if observed): /də/ instead of /ðə/.
+- Target: /ðə/ with a gentle, continuous voiced sound, not a quick /d/ stop.
+- Mouth cue: "Tongue tip between your teeth. Blow gently and make a sound. Feel your throat."
+- Resources: board and two quick sketches of the library and staffroom, next to each other.
 
-**3-minute routine:**
-1. Hook: write both versions huge. "Which one is real English?
-   Vote." (Most will vote wrong. Good — now they're curious.)
-2. Hear it: say both; pupils point left (wrong) / right (right).
-3. Mouth cue + silent try → whisper → voice.
-4. Drill: COMFtable ×3 choral, clap on COMF; half-class ×2;
-   3 volunteers.
-5. Use it, to a partner: "I feel comfortable at home."
-   "This chair is comfortable."
-6. Password to sit: whole class, once — "COMFtable!"
+## Three-minute routine
 
-**30-second check:** Partner counts beats on fingers while you
-say the sentence. 3 beats = ✅. 4 beats = try again, swallow
-the middle.
+| Time | Teacher and pupils |
+|---|---|
+| 15 s | Point to the two sketches and say **the library**, **the staffroom**. |
+| 25 s | Say /də/ and /ðə/ in varying order; pupils point to two board symbols for the sounds. Model the target again. |
+| 25 s | Model the visible tongue position and voice; pupils try silently, then with voice. |
+| 50 s | Model each phrase; whole class repeats three times, then each half twice, then a few volunteers. |
+| 35 s | In pairs, point to the board and practise the dialogue below; swap roles. |
+| 30 s | Listen to a few pupils individually using **the** in the dialogue; model again if /d/ replaces /ð/. |
 
-**Arabic note:** أقرب تقريب «كامفتبل» — a bridge only; the real
-sound has a weak middle vowel Arabic spelling can't show.
+**Pair dialogue**
 
-**Same trap, next drills:** vegetable (VEJ-tə-ble),
-chocolate (CHOC-late), family (FAM-ly), Wednesday (WENS-day).
+A: "Where is the library?"  
+B: "It is next to the staffroom."
+
+**Quick check:** Listen for a voiced, continuous /ð/ in **the** before both school places; note pupils who need one more short practice. Do not assess spelling, accent generally, or untaught grammar in this drill.
+
+**Teaching note:** Keep all pupil-facing instructions in English; demonstrate the sound and position with gestures. Do not introduce additional phonics targets in this activity.

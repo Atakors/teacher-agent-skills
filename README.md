@@ -24,7 +24,7 @@ Generic AI writes generic lessons. It doesn't know that:
 - Algerian primary English runs on **sequences** (3PS, 4PS, 5PS)
   and the **PDP framework**, in 60-minute sessions (3PS/4PS).
 - Arabic speakers say *bark* for **park**, *fery* for **very**,
-  and *com-for-TA-ble* — predictably, fixably.
+  or substitute /d/ for /ð/ in *the library* — targeted practice helps.
 - A classroom may have **no projector, no internet, no printer**
   — and the lesson still has to work.
 - Teachers comment on posts written in **their dialect**, in a
@@ -154,7 +154,7 @@ Once installed, just ask like a teacher:
   → `lesson-plan-dz`
 - *"Exit ticket for today's like/love/enjoy lesson, 5PS."* → `exit-ticket`
 - *"Mark this composition with correction codes: …"* → `correction-codes`
-- *"My pupils say 'sheese' and 'fery'. Drill please."* → `pronunciation-drill`
+- *"4PS School Mapping: pupils substitute /d/ for /ð/ in the library. Give me a three-minute drill."* → [`pronunciation-drill` example](examples/pronunciation-comfortable.md)
 - *"Worksheet on prepositions of place, 4PS, 15 minutes."* → `worksheet-maker`
 - *"Class won't settle after break. Scripts?"* → `classroom-management`
 - *"Dialect post about correcting papers at midnight."* → `teacher-content`
