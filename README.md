@@ -1,6 +1,6 @@
 # 🐸 Teacher Agent Skills
 
-> **v1.4.0 — public release for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
+> **v1.4.1 — public release for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
 
 ### Turn any AI agent into an Algerian English teacher's assistant.
 
@@ -211,6 +211,8 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 - ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
 
 ## Changelog
+
+**v1.4.1** — [teacher pilot kit](pilot/README.md), sixteen scenarios and an offline review dashboard; classroom trials and actual browser visual check remain pending. See [QA-v1.4.1-preview.md](QA-v1.4.1-preview.md).
 
 **v1.4.0** — four new tested workflows; one integrated teaching package and original sample PDFs. See [QA-v1.4-preview.md](QA-v1.4-preview.md).
 

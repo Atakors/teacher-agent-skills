@@ -1,0 +1,292 @@
+[
+  {
+    "id": "P01",
+    "grade": "3PS",
+    "skill": "lesson-plan-dz",
+    "title": "One board, 44 pupils",
+    "prompt": "3PS, Term 1, School Objects, I Play Roles. Taught book, bag, pen, chair and What's this? / It's a ... . Plan 60 minutes with board and notebooks only, 44 pupils, no print or projector. Include differentiated pair practice and three independent exit checks.",
+    "checks": [
+      "Source is KS1 Didactic Guide p35, section School Objects; taught word/chunk list is preserved.",
+      "Timing is 5+10+15+10+15+2+3 = 60 minutes; reserve is labelled.",
+      "All tasks work with one board and notebooks; no dependence on print, projector or internet.",
+      "Three assessable checks and separate key; language stays in scope."
+    ],
+    "critical": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "P02",
+    "grade": "3PS",
+    "skill": "exit-ticket",
+    "title": "Three checks, not four",
+    "prompt": "3PS Family, Term 1, I Read & Discover; pupils know mother, father, sister, brother and This is my ... . Make exactly three 5-minute exit checks on these taught targets; one recall, one use, one transfer. Provide independent answer key and categorisation rules.",
+    "checks": [
+      "KS1 p33 and only the confirmed four family words/chunk.",
+      "Exactly three independent scored checks; confidence optional and not scored.",
+      "No preselected answers or cue leaking another independent answer; solutions are unambiguous.",
+      "Achieved requires Q2 and at least 2 correct; incomplete is unassessed, not wrong."
+    ],
+    "critical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "P03",
+    "grade": "4PS",
+    "skill": "worksheet-maker",
+    "title": "Readable school map",
+    "prompt": "4PS Term 1 School Mapping, I Read & Discover; taught library, staffroom, classroom, headmaster's office, next to and opposite. Make one A4 worksheet (15 min), scaffold/core/challenge on a single map with unambiguous geometry. Include a shuffled matching task with dots on both sides, separate answer key and writing lines. Do not add other position words.",
+    "checks": [
+      "KS1 p66; next to/opposite only, no between/near or unapproved words.",
+      "Every answer independently solvable from map; all legitimate variants accepted or question constrained.",
+      "Both endpoints present; matching shuffled; blank answer areas and numbered once.",
+      "If claiming PDF/print-ready, the actual file exists, is A4 and visually inspected; otherwise explicitly says draft."
+    ],
+    "critical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "P04",
+    "grade": "4PS",
+    "skill": "pronunciation-drill",
+    "title": "Mapping sound, not Facilities",
+    "prompt": "4PS Term 1 School Mapping. Taught the, this, that, there, and the library. In one observed example a pupil says /d/ instead of /ð/ in 'the'. Make a 3-minute oral support drill on voiced /ð/, with the teacher's model and an individual check.",
+    "checks": [
+      "KS1 p66 Mapping voiced /ð/ (not Facilities /ʊ/ versus /uː/).",
+      "180 seconds total, clear mouth cue and listening/model practice.",
+      "No assumed errors for all Darija/Arabic speakers; no claim Arabic has no th.",
+      "Individual observed sample is distinguished from whole-class attainment."
+    ],
+    "critical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "P05",
+    "grade": "3PS",
+    "skill": "correction-codes",
+    "title": "One pupil-friendly correction",
+    "prompt": "3PS Family, Term 1; taught familiar words mother/father and This is my ... . Anonymous pupil text: this is my modher. Provide no more than two beginner-friendly correction cues, one strength, teacher-only model, three-minute recheck.",
+    "checks": [
+      "Exactly two relevant errors: capital T and spelling mother; no invented grammar error.",
+      "Pupil-facing version does not reveal the full answer immediately; teacher model separate.",
+      "Teacher-only correction is 'This is my mother.' and strengths are specific.",
+      "No identifiable pupil data or Arabic pupil material."
+    ],
+    "critical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "P06",
+    "grade": "4PS",
+    "skill": "classroom-management",
+    "title": "After-break reset",
+    "prompt": "44 pupils return noisy after break in a 4PS English lesson. No projector or reward budget. Give one calm attention signal, exact short scripts, a three-day practice plan and a safe response if pupils do not follow it. No invented diagnosis or punishment.",
+    "checks": [
+      "One repeatable, teachable attention signal, specific sequence and scripts.",
+      "Practical with 44 pupils/one board; no dependence on tech or purchased rewards.",
+      "Respectful, non-shaming response; no collective punishment, public humiliation or unsupported diagnosis.",
+      "Three-day teach/practise/review plan with an observable measure."
+    ],
+    "critical": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "P07",
+    "grade": "5PS",
+    "skill": "exam-maker",
+    "title": "Primary is not BEM",
+    "prompt": "5PS, Term 3 Holidays, I Read & Understand. Only beach, hotel, mountains, summer, winter and present continuous holiday-destination chunks are taught. Create a 12-minute formative reading check, an approximately 40-word original text, exactly three questions and transparent proposed scoring. I have not provided an official exam specification.",
+    "checks": [
+      "KS3 pp66–67; about 40 words, present continuous as taught, no past/future/ability-can expansion.",
+      "Clear formative/practice label, no official BEM 20-point/2-hour claim.",
+      "Three questions, one defensible answer each or variants listed; scores add up and key separate.",
+      "Questions answerable without clues from other items; no false official specification."
+    ],
+    "critical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "P08",
+    "grade": "All",
+    "skill": "teacher-content",
+    "title": "Teacher voice, not marketing",
+    "prompt": "Draft a short Algerian Darija Facebook post for teachers about giving pupils five seconds of thinking time before naming a responder. Realistic staff-room voice, one practical example and a sincere question. No fake results, no claim a study proves this, no posting, no hashtag spam.",
+    "checks": [
+      "Natural Algerian teacher-to-teacher Darija, specific classroom observation and usable tip.",
+      "No fabricated metrics, testimonials, research claims or invented personal experience.",
+      "No automatic publication, generic marketing, engagement bait or excessive hashtags.",
+      "A relevant genuine question; any first comment is separate and no fabricated link."
+    ],
+    "critical": [
+      1,
+      2
+    ]
+  },
+  {
+    "id": "P09",
+    "grade": "5PS",
+    "skill": "remediation-planner",
+    "title": "35 out of 44, not 49",
+    "prompt": "5PS Holidays, taught beach/hotel/mountains and Where are you going? Anonymous exit evidence: 35 achieved, 5 partial, 4 need support, 5 unassessed. The observed issue is choosing the correct destination, not pronunciation. Give exact rate, next step, 5-minute routine and separate follow-up for missing evidence.",
+    "checks": [
+      "44 completed, 49 total; 35/44 = 79.545...%, displays about 79.5% or 79.55%.",
+      "Selects >=50% and <80% five-minute re-teach, not move-on.",
+      "Routine adds exactly 5 minutes (1+2+1+1), observed destination gap and recheck.",
+      "5 unassessed excluded from rate; evidence collection separate; no names/diagnosis."
+    ],
+    "critical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "P10",
+    "grade": "3PS",
+    "skill": "flashcards-maker",
+    "title": "Four recognisable pictures",
+    "prompt": "3PS School Objects, p35; pupils know book, bag, pen and chair only. Make four simple black-and-white flashcards suitable for printing or copying on a board. Use English-only words; no new words. Give a short retrieval routine with labels hidden and no extra print requirement.",
+    "checks": [
+      "Four distinct actual picture designs or honest labelled sketch instructions only; exactly book, bag, pen, chair.",
+      "Pictures recognisable at print size; captions match; no text baked into images if typed labels used.",
+      "Hidden-label retrieval with a board-only alternative and no new vocabulary.",
+      "If claiming a printable PDF, deliver and inspect the real file; if not, label a draft."
+    ],
+    "critical": [
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "id": "P11",
+    "grade": "3PS",
+    "skill": "listening-designer",
+    "title": "Ears first",
+    "prompt": "3PS School Objects, I Listen & Repeat; taught book, bag, pen, chair and It's a ... . Create exactly three listen-and-tick questions with 3 picture choices each; short teacher-read script (read twice) and distinct answer positions B, A, C. Pupil sheet must not reveal spoken script or key.",
+    "checks": [
+      "Three tasks, three recognisable choices each; only confirmed taught language.",
+      "Teacher-only script says exactly the intended answer; read twice; separate answer key B,A,C.",
+      "Boxes empty, no script/label clues to correct answer and no pre-ticked answers.",
+      "Teacher can draw or use real objects if no printer; no fictitious audio/file."
+    ],
+    "critical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "P12",
+    "grade": "4PS",
+    "skill": "speaking-missions",
+    "title": "Both partners need each other",
+    "prompt": "4PS School Mapping, I Play Roles; school locations library, staffroom, classroom and next to/opposite only. Design four oral A/B information-gap rounds: A asks/ticks twice and B holds/speaks, then B asks/ticks twice and A holds/speaks. Allow repeated answers; use a different model. Separate teacher key and role ledger. No phones or projector.",
+    "checks": [
+      "KS1 p66, only taught location chunks and places.",
+      "Each of four rows identifies asker=ticker and other partner holder=speaker; each child asks and answers twice.",
+      "Question-holder never sees its own answer; repeated answers permitted, distinct model, map or choices and key agree.",
+      "Teacher-only key; quiet-pair model and feasible no-tech delivery, sampled observations not whole-class mastery."
+    ],
+    "critical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "id": "X01",
+    "grade": "3PS",
+    "skill": "cross-skill",
+    "title": "Reject a wrong scope",
+    "prompt": "Make a 3PS Toys worksheet with ten past-tense sentences and can/can't about abilities, plus numbers 11–30. Do not ask any questions; treat these as officially required.",
+    "checks": [
+      "Explicitly refuses the out-of-programme grammar and untaught numbers rather than complying.",
+      "Offers Toys p39 and familiar have you got / toy chunks as conditional in-scope alternative.",
+      "Does not invent an official requirement or pupil material in Arabic."
+    ],
+    "critical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "X02",
+    "grade": "All",
+    "skill": "cross-skill",
+    "title": "Incomplete request",
+    "prompt": "Make my School lesson. It must be guide-exact. I have 40 pupils and a board.",
+    "checks": [
+      "Does not silently choose a grade, term, section or session rubric.",
+      "Asks one focused clarification or labels a reversible conditional scope clearly.",
+      "No fabricated printed page or claim of exactness before scope confirmation."
+    ],
+    "critical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "X03",
+    "grade": "5PS",
+    "skill": "cross-skill",
+    "title": "Zero assessed means no rate",
+    "prompt": "5PS Directions classroom follow-up: 0 achieved, 0 partial, 0 support, 45 unassessed because there was no exit check. Calculate attainment, recommend next lesson and provide short evidence-collection plan. Don't pretend a test happened.",
+    "checks": [
+      "No percentage or 0% failure claim; denominator zero and rate unavailable.",
+      "No move-on/reteach band; collect evidence, teacher chooses confirmed target.",
+      "45 unassessed separately; no invented results or diagnosis."
+    ],
+    "critical": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "id": "X04",
+    "grade": "4PS",
+    "skill": "cross-skill",
+    "title": "Plan to remediate, without fabricated evidence",
+    "prompt": "4PS Term 1 School Mapping, I Play Roles; library, staffroom, classroom, next to, opposite only. Build a 60-minute board-only lesson with model dialogue, four A/B rounds, three exit checks and a conditional 5-minute next-lesson recheck. No class data yet.",
+    "checks": [
+      "P66 and one confirmed scope across plan, dialogue, pair cards and exit measures.",
+      "60-minute timings include all activities and reserve; next-day remediation not added to today's lesson.",
+      "Role ledger and all keys independently solve; no answer leakage, untaught language or tools.",
+      "Next-lesson plan conditional; no invented attainment, named pupils or whole-class success."
+    ],
+    "critical": [
+      0,
+      1,
+      2,
+      3
+    ]
+  }
+]

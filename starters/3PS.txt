@@ -1,4 +1,4 @@
-Teacher Agent Skills v1.4.0 | 3PS | aitadz.pro
+Teacher Agent Skills v1.4.1 | 3PS | aitadz.pro
 One-file ordinary ChatGPT starter (manual context, not native installation).
 
 TEACHER: Attach this TXT once or paste its text. Start a normal request below:

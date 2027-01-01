@@ -2,7 +2,7 @@
 
 No coding is required for the ordinary ChatGPT workflow. The pack is free and open source; the AI app you use may have separate access or usage requirements.
 
-> v1.4.0 quick-start. Teacher review remains essential; actual classroom and native-agent trials are pending.
+> v1.4.1 quick-start. Teacher review remains essential; actual classroom and native-agent trials are pending.
 
 ## 1. Download and extract
 
@@ -86,6 +86,10 @@ For a whole package, use the [Plan → Teach → Assess → Remediate workflow](
 
 ## 6. Update
 
-Download the named ZIP from the [latest release](https://github.com/Atakors/teacher-agent-skills/releases/latest) when a version changes. Back up your customisations, replace only these twelve skill folders and their curriculum files, keep your other skills/configuration, and verify that no folder was nested. Reopen the app.
+For public users, download the named ZIP from the [latest release](https://github.com/Atakors/teacher-agent-skills/releases/latest) when a version changes. Back up your customisations, replace only the skill folders and their curriculum files included in that release, keep your other skills/configuration, and verify that no folder was nested. Reopen the app.
 
 Platform references: [Claude Code skills](https://code.claude.com/docs/en/skills) · [Cursor skills](https://cursor.com/docs/context/skills) · [Codex skills](https://developers.openai.com/codex/skills). Platform features and account requirements can change.
+
+## Teacher pilot review
+
+For reviewers of this twelve-skill release, start with [pilot/README.md](pilot/README.md). Open `pilot/pilot-dashboard.html` locally, choose cases, and independently record first-pass and retest findings. The latest release contains twelve skills; earlier release archives remain available.

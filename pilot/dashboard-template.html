@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Teacher Agent Skills · Pilot review</title>
+<style>
+:root{--paper:#fcfaf4;--navy:#12294c;--teal:#146d71;--lime:#d7f3a3;--red:#ab3e36;--line:#dedbd1;--muted:#526371}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--navy);font:16px/1.55 system-ui,-apple-system,sans-serif}header{padding:26px max(18px,calc((100vw - 1150px)/2));background:var(--navy);color:white}header h1{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.13;margin:12px 0 8px;letter-spacing:-.025em}header p{margin:0;color:#dfe8f1}.tag{font-size:.78rem;letter-spacing:.11em;text-transform:uppercase;font-weight:700;color:#bef2d8}.warning{background:#fff0d5;border-left:5px solid #cb7e1c;padding:12px 16px;margin:20px 0}main{max-width:1150px;margin:auto;padding:0 18px 42px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}.metric{border-top:3px solid var(--teal);background:white;padding:12px 14px;border-bottom:1px solid var(--line)}.metric strong{font-size:1.65rem;display:block;line-height:1.2}.metric span{color:var(--muted);font-size:.84rem}.toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:10px 0 18px;border-bottom:1px solid var(--line)}button,select,input{font:inherit}button,select{border:1px solid #9eaaa9;background:white;color:var(--navy);border-radius:5px;padding:8px 11px}button{cursor:pointer}button.primary{background:var(--teal);border-color:var(--teal);color:white;font-weight:650}button:hover{border-color:var(--navy)}button:focus-visible,select:focus-visible{outline:3px solid #168be7;outline-offset:3px}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.case{background:white;border:1px solid var(--line);border-top:4px solid var(--teal);padding:18px;break-inside:avoid}.case h2{font-size:1.18rem;margin:5px 0 2px;line-height:1.3}.kicker{font-weight:700;font-size:.77rem;letter-spacing:.075em;text-transform:uppercase;color:var(--teal)}.prompt{background:#f1f6f5;padding:12px;border:1px solid #dae7e4;font-size:.94rem;white-space:pre-wrap;margin:12px 0}.check{display:grid;grid-template-columns:1fr 125px;gap:10px;padding:11px 0;border-top:1px solid var(--line);align-items:start;font-size:.92rem}.check select{max-width:100%;font-size:.88rem;padding:7px}.critical{display:inline-block;color:var(--red);font-size:.72rem;text-transform:uppercase;font-weight:700;margin-bottom:3px}.copy{display:flex;align-items:center;justify-content:space-between;gap:12px}.copy small{color:var(--muted)}.case-status{margin-top:9px;color:var(--muted);font-size:.86rem}.note{font-size:.88rem;color:var(--muted)}.mode label{font-size:.88rem;font-weight:600}#notice{min-height:1.5em;color:var(--teal);font-size:.9rem}footer{margin-top:20px;border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:.85rem}@media(max-width:750px){.cards{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.toolbar{align-items:start}.check{grid-template-columns:1fr 110px}.case{padding:14px}}@media print{header{background:white;color:var(--navy);padding:0}header p,.tag{color:var(--navy)}main{padding:0}.toolbar,.actions,.copy button,#notice{display:none}.cards{display:block}.case{margin:10pt 0;page-break-inside:avoid}.check select{border:none;appearance:none}.grid{grid-template-columns:repeat(4,1fr)}.prompt{background:white}body{font-size:11pt}}
+</style></head><body>
+<header><div class="tag">aitadz.pro / Teacher quality review / Phase 4</div><h1>Classroom pilot</h1><p>12 skills • 16 teacher scenarios • independent checks</p></header>
+<main><div class="warning"><strong>Review candidate only.</strong> A pass records a reviewer's observation, not official approval or a classroom trial. No pupil names, no internet connection from this page, no automatic publication.</div>
+<div id="summary" class="grid" aria-live="polite"><div class="metric"><strong id="passed">0</strong><span>Checks passed</span></div><div class="metric"><strong id="failed">0</strong><span>Checks failed</span></div><div class="metric"><strong id="pending">61</strong><span>Not tested</span></div><div class="metric"><strong id="blocked">53</strong><span>Critical not passed</span></div></div>
+<p id="gate" role="status"><strong>Classroom-readiness gate: not evaluated.</strong></p>
+<div class="toolbar"><label>Grade <select id="grade"><option>All grades</option><option>3PS</option><option>4PS</option><option>5PS</option><option>All</option></select></label><label>Run <select id="run"><option value="first">First attempt</option><option value="retest">Fresh retest</option></select></label><label>View <select id="filter"><option value="all">All cases</option><option value="pending">Not finished</option><option value="fail">With failures</option></select></label></div>
+<p class="note">Attach your grade starter in a fresh ChatGPT conversation, then copy a prompt. Read the answer, independently solve the tasks, and mark the checks. Keep first attempt separate from retest. Results are stored locally if your browser allows it; export before closing.</p>
+<div class="actions"><button class="primary" id="export">Download review JSON</button><button id="import">Load previous review</button><input id="file" type="file" accept=".json,application/json" hidden><button id="print">Print current view</button><button id="reset">Reset both runs</button></div><div id="notice" aria-live="polite"></div>
+<section id="cards" class="cards" aria-label="Review cases"></section><footer>Teacher Agent Skills · v1.4.1 pilot release / Pilot protocol · Keep actual model/client/date and anonymous notes separately; do not share pupil identities. Earlier releases remain available.</footer></main>
+<script id="data" type="application/json">__CASES__</script>
+<script>
+"use strict";
+const cases=JSON.parse(document.getElementById("data").textContent), schema="aitadz-skills-pilot-1", storageKey="aitadz-skills-pilot-1";
+const byId=id=>document.getElementById(id);
+const values=["pending","pass","fail"], runs=["first","retest"];
+const blank=()=>Object.fromEntries(runs.map(r=>[r,Object.fromEntries(cases.map(c=>[c.id,Array(c.checks.length).fill("pending")]))]));
+let data=blank();
+function valid(obj){
+ if(!obj||Object.keys(obj).length!==2||obj.schema!==schema||!obj.runs||Object.keys(obj.runs).length!==2)return false;
+ return runs.every(r=>obj.runs[r]&&Object.keys(obj.runs[r]).length===cases.length&&cases.every(c=>Array.isArray(obj.runs[r][c.id])&&obj.runs[r][c.id].length===c.checks.length&&obj.runs[r][c.id].every(v=>values.includes(v))));
+}
+function notice(t){byId("notice").textContent=t}
+try{let raw=localStorage.getItem(storageKey);if(raw){let saved=JSON.parse(raw);if(valid(saved))data=saved.runs;}}catch(e){notice("Local storage unavailable; export to keep your review.")}
+function save(){try{localStorage.setItem(storageKey,JSON.stringify({schema,runs:data}));}catch(e){notice("Local storage unavailable; export to keep your review.")}}
+function stats(){
+ const active=data[byId("run").value];let p=0,f=0,n=0,b=0;
+ for(const c of cases){active[c.id].forEach((v,i)=>{if(v==="pass")p++;else if(v==="fail")f++;else n++;if(c.critical.includes(i)&&v!=="pass")b++})}
+ byId("passed").textContent=p;byId("failed").textContent=f;byId("pending").textContent=n;byId("blocked").textContent=b;
+ const firstFailures=Object.values(data.first).flat().filter(x=>x==="fail").length;
+ const firstPending=Object.values(data.first).flat().filter(x=>x==="pending").length;
+ const uncorrected=cases.reduce((n,c)=>n+c.checks.filter((_,i)=>data.retest[c.id][i]==="fail"||(data.retest[c.id][i]==="pending"&&data.first[c.id][i]!=="pass")).length,0);
+ byId("gate").textContent=uncorrected===0&&firstPending===0?"All 61 checklist items have a current recorded pass (a fresh retest supersedes the first attempt). Manual native, physical print, classroom and owner approval gates STILL required.":"Classroom-readiness gate: "+uncorrected+" checklist items need a recorded pass (fresh retest takes precedence). "+firstFailures+" first-pass failures recorded; "+firstPending+" first-pass items remain untested.";
+}
+function el(tag,cls,txt){const node=document.createElement(tag);if(cls)node.className=cls;if(txt!==undefined)node.textContent=txt;return node}
+async function copyText(t){
+ try{await navigator.clipboard.writeText(t);notice("Prompt copied. Paste it into a fresh chat after attaching the grade starter.");}
+ catch(e){const ta=el("textarea");ta.value=t;document.body.append(ta);ta.select();let ok=false;try{ok=document.execCommand("copy")}catch(e){}ta.remove();notice(ok?"Prompt copied.":"Clipboard unavailable. Select and copy the prompt manually.");}
+}
+function render(){
+ const run=byId("run").value, grade=byId("grade").value,filter=byId("filter").value, root=byId("cards");root.replaceChildren();
+ for(const c of cases){
+ const scores=data[run][c.id];if(grade!=="All grades"&&c.grade!==grade)continue;if(filter==="pending"&&!scores.includes("pending"))continue;if(filter==="fail"&&!scores.includes("fail"))continue;
+ const card=el("article","case");card.id="case-"+c.id;
+ card.append(el("div","kicker",c.id+" / "+c.grade+" / "+c.skill),el("h2",null,c.title));
+ const copy=el("div","copy");copy.append(el("small",null,"Copy into a new chat"));const button=el("button",null,"Copy prompt");button.type="button";button.addEventListener("click",()=>copyText(c.prompt));copy.append(button);card.append(copy,el("div","prompt",c.prompt));
+ c.checks.forEach((s,i)=>{
+ const row=el("div","check"), label=el("label"), id=c.id+"-"+i;label.htmlFor=id;
+ if(c.critical.includes(i)){label.append(el("span","critical","Critical"),el("br"))}
+ label.append(document.createTextNode(s));const select=el("select");select.id=id;select.setAttribute("aria-label",c.id+" check "+(i+1));
+ for(const [v,t] of [["pending","Not tested"],["pass","Pass"],["fail","Fail"]]){const opt=el("option",null,t);opt.value=v;select.append(opt)}
+ select.value=scores[i];select.addEventListener("change",()=>{data[run][c.id][i]=select.value;save();stats();status.textContent=summary(data[run][c.id]);});row.append(label,select);card.append(row);});
+ const status=el("div","case-status",summary(scores));card.append(status);root.append(card);
+ }
+ if(!root.children.length)root.append(el("p",null,"No cases match this filter."));
+ stats();
+}
+function summary(a){return a.filter(x=>x==="pass").length+"/"+a.length+" pass · "+a.filter(x=>x==="fail").length+" fail · "+a.filter(x=>x==="pending").length+" not tested"}
+for(const id of ["grade","run","filter"])byId(id).addEventListener("change",render);
+byId("export").addEventListener("click",()=>{const file=new Blob([JSON.stringify({schema,runs:data},null,2)],{type:"application/json"});const url=URL.createObjectURL(file);const a=el("a");a.href=url;a.download="teacher-agent-skills-pilot-review.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notice("Review downloaded. Share privately, with no pupil data.");});
+byId("import").addEventListener("click",()=>byId("file").click());
+byId("file").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{if(f.size>100000)throw Error();const incoming=JSON.parse(await f.text());if(!valid(incoming))throw Error();if(!confirm("Replace both local runs with this review? Export yours first if needed."))return;data=incoming.runs;save();render();notice("Review loaded.")}catch(err){notice("Invalid review file. Nothing changed.")}finally{e.target.value=""}});
+byId("reset").addEventListener("click",()=>{if(confirm("Reset all first attempt and retest results? Export before resetting.")){data=blank();save();render();notice("Review reset.")}});
+byId("print").addEventListener("click",()=>window.print());
+render();
+</script></body></html>

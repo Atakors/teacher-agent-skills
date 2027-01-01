@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.1 — public pilot release
+
+- Added 16 realistic review fixtures spanning all 12 workflows, plus an offline pass/fail/not-tested dashboard and anonymous review export/import.
+- Corrected stale eight-workflow wording in the 12-workflow starter; clarified documentation claims and public versus private update paths.
+- Expanded cross-helper threshold checks. Actual signed-in/native/classroom trials still require teacher review.
+
 ## v1.4.0 — public review release
 
 - Four additions: remediation-planner, flashcards-maker, listening-designer, speaking-missions.
