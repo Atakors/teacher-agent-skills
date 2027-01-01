@@ -7,9 +7,10 @@ from pathlib import Path
 import yaml
 
 ROOT=Path(__file__).resolve().parents[1]
-VERSION='1.3.0'
+VERSION='1.4.0'
 SKILLS=('lesson-plan-dz','exit-ticket','worksheet-maker','pronunciation-drill',
-        'correction-codes','classroom-management','teacher-content','exam-maker')
+        'correction-codes','classroom-management','teacher-content','exam-maker',
+        'remediation-planner','flashcards-maker','listening-designer','speaking-missions')
 LEVELS=('3PS','4PS','5PS')
 PROMPTS={
     '3PS':'3PS Term 1, Family & Friends, Family: create three exit checks on taught family words, with an answer key.',
@@ -35,10 +36,11 @@ TEACHER: Attach this TXT once or paste its text. Start a normal request below:
 Use a different starter when changing grades. An AI response is a draft, not an official document. Do not include pupil identifiers.
 
 INSTRUCTIONS FOR THE AI:
-This file contains the grade-specific curriculum, the shared curriculum gate and the eight original skill workflows. Use the selected workflow for the teacher's actual request; do not run all eight unless asked. The shared gate and confirmed section take precedence over generic examples. Relative file references in the embedded instructions refer to the corresponding labelled content below; use the embedded grade file and grade-specific YAML rather than assuming access to a filesystem or the internet. If a needed source, target or another grade is missing, ask or offer a labelled in-scope alternative. Do not claim native installation, a real PDF or generated picture without tools and verified output. Primary pupil-facing work is English-only; teacher content and management can use teacher-requested language. Primary assessments do not use BEM scoring. If only using one excerpt, include the shared gate and relevant grade section.
+This file contains the grade-specific curriculum, the shared curriculum gate and the twelve skill workflows. Use the selected workflow for the teacher's actual request; do not run all twelve unless asked. The shared gate and confirmed section take precedence over generic examples. Relative file references in the embedded instructions refer to the corresponding labelled content below; use the embedded grade file and grade-specific YAML rather than assuming access to a filesystem or the internet. If a needed source, target or another grade is missing, ask or offer a labelled in-scope alternative. Do not claim native installation, a real PDF or generated picture without tools and verified output. PDF binaries referenced below are in the extracted full pack; a pasted TXT alone does not attach those assets. Primary pupil-facing work is English-only; teacher content and management can use teacher-requested language. Primary assessments do not use BEM scoring. If only using one excerpt, include the shared gate and relevant grade section.
 """
     if prior:plan+='\n'+prior+'\n'
     plan+=block('curriculum/GATE.md',read('curriculum/GATE.md'))
+    plan+=block('WORKFLOW.md',read('WORKFLOW.md'))
     targets=yaml.safe_load(read('curriculum/section-targets.yaml'))
     plan+=block('curriculum/section-targets.yaml (grade subset)',yaml.safe_dump({level:targets[level]},sort_keys=False,allow_unicode=True).strip())
     plan+=block(f'curriculum/{level.lower()}.md',read(f'curriculum/{level.lower()}.md'))
@@ -47,6 +49,8 @@ This file contains the grade-specific curriculum, the shared curriculum gate and
         path=f'skills/{name}/SKILL.md'
         plan+=block(path,read(path))
     plan+=block('skills/lesson-plan-dz/assets/lesson-plan-template.md',read('skills/lesson-plan-dz/assets/lesson-plan-template.md'))
+    if level=='3PS':
+        plan+=block('examples/3ps-school-objects-package.md',read('examples/3ps-school-objects-package.md'))
     if level=='4PS':
         plan+=block('skills/worksheet-maker/examples/4ps-mapping.json',read('skills/worksheet-maker/examples/4ps-mapping.json'))
     return plan

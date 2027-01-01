@@ -1,10 +1,10 @@
 # 🐸 Teacher Agent Skills
 
-> **v1.3.0 — public release for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
+> **v1.4.0 — public release for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
 
 ### Turn any AI agent into an Algerian English teacher's assistant.
 
-**8 open-source skills** that teach Claude Code, Cursor, and any
+**12 open-source skills** that teach Claude Code, Cursor, and any
 agent that reads `SKILL.md` files how to do real teacher work:
 lesson plans for 3/4/5PS, exit tickets, correction codes,
 pronunciation drills for Arabic speakers, differentiated
@@ -49,6 +49,12 @@ follow. The pack is free and open source. Your chosen AI app may require an acco
 | [`classroom-management`](skills/classroom-management/SKILL.md) | Attention signals, noise routines, exact scripts in English + Arabic |
 | [`teacher-content`](skills/teacher-content/SKILL.md) | Dialect Facebook posts, utility tips, captions — hooks without engagement bait |
 | [`exam-maker`](skills/exam-maker/SKILL.md) | BEM-style exams (20 pts, 3 parts) + answer key + marking grid |
+| [`remediation-planner`](skills/remediation-planner/SKILL.md) | Anonymous evidence to targeted five-minute re-teach and recheck |
+| [`flashcards-maker`](skills/flashcards-maker/SKILL.md) | Guide-scoped picture/word cards and classroom retrieval |
+| [`listening-designer`](skills/listening-designer/SKILL.md) | Teacher-read scripts, actual listening picture choices and separate key |
+| [`speaking-missions`](skills/speaking-missions/SKILL.md) | Complementary A/B pair clues, role swapping and teacher reveal |
+
+[Plan → Teach → Assess → Remediate](WORKFLOW.md): use the same confirmed section across a complete lesson package. See the [worked 3PS sample](examples/3ps-school-objects-package.md).
 
 ## The real curriculum, built in
 
@@ -178,7 +184,7 @@ See [`examples/`](examples/) for full sample outputs, including a
 
 ## Roadmap
 
-- [ ] `flashcards-maker` — printable flashcard sets from a wordlist
+- [x] `flashcards-maker` — available; teacher review recommended
 - [ ] `song-chant` — TPR songs/chants matched to sequences
 - [ ] `parent-message` — polite Arabic/French messages to parents
 - [ ] `inspector-visit` — ترسيم / inspection preparation checklist
@@ -205,6 +211,8 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 - ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
 
 ## Changelog
+
+**v1.4.0** — four new tested workflows; one integrated teaching package and original sample PDFs. See [QA-v1.4-preview.md](QA-v1.4-preview.md).
 
 **v1.3.0** — original guide section page index (28 official sections plus maintainer introduction), eight upgraded workflows, optional editable template and deterministic A4 sample renderer. See QA-v1.3-preview.md.
 

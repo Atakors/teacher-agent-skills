@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.4.0 — public review release
+
+- Four additions: remediation-planner, flashcards-maker, listening-designer, speaking-missions.
+- Anonymous aggregate helper with clear assessed denominator, no pupil identifiers.
+- Original A4 3PS School Objects flashcards, teacher-read listening check and A/B cards with separate teacher key; no paid resource assets or audio claims.
+- Shared Plan → Teach → Assess → Remediate workflow and worked 60-minute lesson package.
+- Three grade-specific single-file starters updated to twelve skills.
+- No public deployment or release; explicit owner approval remains required.
+
 ## v1.3.0 — public review release
 
 - Read the exact section plans in Key Stage 1 pp.33–44,63–72 and Key Stage 3 pp.58–69; added section-by-section page references, phonics, literacy scope and taught-resource ceilings (28 official sections, one maintainer introduction).

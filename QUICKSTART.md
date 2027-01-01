@@ -2,7 +2,7 @@
 
 No coding is required for the ordinary ChatGPT workflow. The pack is free and open source; the AI app you use may have separate access or usage requirements.
 
-> v1.3.0 quick-start. Teacher review remains essential; actual classroom and native-agent trials are pending.
+> v1.4.0 quick-start. Teacher review remains essential; actual classroom and native-agent trials are pending.
 
 ## 1. Download and extract
 
@@ -14,7 +14,7 @@ For later versions, check the [latest release](https://github.com/Atakors/teache
 
 This is a manual context workflow, not native skill installation.
 
-1. Open the extracted `starters/` folder. Choose one file: [3PS.txt](starters/3PS.txt), [4PS.txt](starters/4PS.txt), or [5PS.txt](starters/5PS.txt). Each file contains the curriculum for that grade, the shared gate, exact section page/phonics/literacy index, eight skill instructions and the plain editable lesson template.
+1. Open the extracted `starters/` folder. Choose one file: [3PS.txt](starters/3PS.txt), [4PS.txt](starters/4PS.txt), or [5PS.txt](starters/5PS.txt). Each file contains the curriculum for that grade, the shared gate, exact section page/phonics/literacy index, twelve skill instructions and the plain editable lesson template.
 2. Start a new ChatGPT chat. Attach **that one TXT file** using + / Add photos & files. If upload is unavailable or your quota is reached, paste the text instead. For long pasted context, send labelled parts in the same chat and ask it to wait until you finish; app access and limits vary.
 3. Ask a specific request. For the 4PS starter, for example:
 
@@ -24,7 +24,7 @@ The original multi-file route still works where your upload quota allows: attach
 
 ## 3. Optional: native desktop-agent installation
 
-Install and sign in to your chosen agent first, then copy the eight folders **inside** the extracted skills folder into its skills directory. Copy the files **inside** curriculum into the matching curriculum directory. Hidden folders start with a dot; show hidden files if needed.
+Install and sign in to your chosen agent first, then copy the twelve folders **inside** the extracted skills folder into its skills directory. Copy the files **inside** curriculum into the matching curriculum directory. Hidden folders start with a dot; show hidden files if needed.
 
 | Agent | Skills folder | Curriculum folder | Invoke |
 |---|---|---|---|
@@ -43,7 +43,7 @@ Your structure must look like this (example shown for Claude Code):
       SKILL.md
     exit-ticket/
       SKILL.md
-    ...six more skill folders...
+    ...ten more skill folders...
   curriculum/
     README.md
     GATE.md
@@ -56,7 +56,7 @@ Your structure must look like this (example shown for Claude Code):
 
 Never nest `curriculum/curriculum/` or `skills/skills/`. Restart or reopen the agent if the skill list does not refresh. Use the native invocation and ask just like a teacher.
 
-## 4. Eight ready-to-use prompts
+## 4. Twelve ready-to-use prompts
 
 | Skill | Try this |
 |---|---|
@@ -67,7 +67,13 @@ Never nest `curriculum/curriculum/` or `skills/skills/`. Restart or reopen the a
 | correction-codes | Mark this anonymised pupil sentence with correction codes |
 | classroom-management | My class won't settle after break; give me a quiet attention routine |
 | teacher-content | Write a natural Algerian Darija post about wait time |
-| exam-maker | Create an original BEM-style practice exam with a full key and marking grid |
+| exam-maker | Create a labelled practice assessment using the verified grade and format |
+| remediation-planner | Use anonymous 3PS School Objects evidence to propose a five-minute re-teach |
+| flashcards-maker | Four picture-word cards for taught 3PS School Objects |
+| listening-designer | Three teacher-read School Objects listening items with separate key |
+| speaking-missions | A/B hidden-object partner cards with two asks and two answers each |
+
+For a whole package, use the [Plan → Teach → Assess → Remediate workflow](WORKFLOW.md).
 
 ## 5. Before printing or sharing
 
@@ -80,6 +86,6 @@ Never nest `curriculum/curriculum/` or `skills/skills/`. Restart or reopen the a
 
 ## 6. Update
 
-Download the named ZIP from the [latest release](https://github.com/Atakors/teacher-agent-skills/releases/latest) when a version changes. Back up your customisations, replace only these eight skill folders and their curriculum files, keep your other skills/configuration, and verify that no folder was nested. Reopen the app.
+Download the named ZIP from the [latest release](https://github.com/Atakors/teacher-agent-skills/releases/latest) when a version changes. Back up your customisations, replace only these twelve skill folders and their curriculum files, keep your other skills/configuration, and verify that no folder was nested. Reopen the app.
 
 Platform references: [Claude Code skills](https://code.claude.com/docs/en/skills) · [Cursor skills](https://cursor.com/docs/context/skills) · [Codex skills](https://developers.openai.com/codex/skills). Platform features and account requirements can change.

@@ -1,4 +1,4 @@
-Teacher Agent Skills v1.3.0 | 4PS | aitadz.pro
+Teacher Agent Skills v1.4.0 | 4PS | aitadz.pro
 One-file ordinary ChatGPT starter (manual context, not native installation).
 
 TEACHER: Attach this TXT once or paste its text. Start a normal request below:
@@ -6,7 +6,7 @@ TEACHER: Attach this TXT once or paste its text. Start a normal request below:
 Use a different starter when changing grades. An AI response is a draft, not an official document. Do not include pupil identifiers.
 
 INSTRUCTIONS FOR THE AI:
-This file contains the grade-specific curriculum, the shared curriculum gate and the eight original skill workflows. Use the selected workflow for the teacher's actual request; do not run all eight unless asked. The shared gate and confirmed section take precedence over generic examples. Relative file references in the embedded instructions refer to the corresponding labelled content below; use the embedded grade file and grade-specific YAML rather than assuming access to a filesystem or the internet. If a needed source, target or another grade is missing, ask or offer a labelled in-scope alternative. Do not claim native installation, a real PDF or generated picture without tools and verified output. Primary pupil-facing work is English-only; teacher content and management can use teacher-requested language. Primary assessments do not use BEM scoring. If only using one excerpt, include the shared gate and relevant grade section.
+This file contains the grade-specific curriculum, the shared curriculum gate and the twelve skill workflows. Use the selected workflow for the teacher's actual request; do not run all twelve unless asked. The shared gate and confirmed section take precedence over generic examples. Relative file references in the embedded instructions refer to the corresponding labelled content below; use the embedded grade file and grade-specific YAML rather than assuming access to a filesystem or the internet. If a needed source, target or another grade is missing, ask or offer a labelled in-scope alternative. Do not claim native installation, a real PDF or generated picture without tools and verified output. PDF binaries referenced below are in the extracted full pack; a pasted TXT alone does not attach those assets. Primary pupil-facing work is English-only; teacher content and management can use teacher-requested language. Primary assessments do not use BEM scoring. If only using one excerpt, include the shared gate and relevant grade section.
 
 3PS prior scope (only recycle if taught): imperatives; contracted to be / have; present simple chunks (to be / to have / to live / to love); Wh-questions (how, what, where, when); yes/no questions; prepositions of time (in, on) and location (in, next to, opposite); articles a / an; section-specific chunks in/on/under (School Objects) and at for party time (Party Invitation); see section-targets.yaml; pronouns (as met in sequences)
 
@@ -16,7 +16,7 @@ This file contains the grade-specific curriculum, the shared curriculum gate and
 Apply this before generating lesson content, pupil practice, feedback, assessment, or remediation for 3PS/4PS/5PS.
 
 1. **Resolve** level, term, sequence, section, and current session rubric/objective. A session rubric (e.g. I Play Roles) is not an assessment scoring rubric; if the rubric is unresolved, label it pending teacher confirmation. Use the grade file and curriculum.yaml, plus the [section-targets index](section-targets.yaml) for the exact printed page, target and grade-specific literacy resources. For a specific section prefer the newly verified section index over a broad year summary; retain maintainer exclusions (no can/can't before 5PS). The 3PS pre-sequence is not a seventh sequence. If a topic could belong to more than one section or level, ask one focused clarification or state a clearly labelled, reversible assumption and provide a conditional example. Never silently guess a grade or change a requested section.
-2. **Evidence**: record the grade-file section and communicative objective in a short teacher-facing scope line. Cite a printed guide page only if verified. Write a small, explicit allowlist of the confirmed taught words and chunks before composing pupil material; use only those targets, not plausible extras. Match the section-specific index to what the teacher confirms taught, including 3PS print-letter families and 4PS/5PS approximate word counts. A year-level inventory is a ceiling, not evidence that a particular sound, structure, number or word is taught in this section. Where the section data omit a target, request the taught target or the teacher's allotment; label it pending verification. Do not invent page numbers, circulars or official marking.
+2. **Evidence**: record the grade-file section and communicative objective in a short teacher-facing scope line. Cite a printed Didactic Guide page only if verified; label it as the Didactic Guide (KS1 or KS3), not a pupil textbook page. Write a small, explicit allowlist of the confirmed taught words and chunks before composing pupil material; use only those targets, not plausible extras. Match the section-specific index to what the teacher confirms taught, including 3PS print-letter families and 4PS/5PS approximate word counts. A year-level inventory is a ceiling, not evidence that a particular sound, structure, number or word is taught in this section. Where the section data omit a target, request the taught target or the teacher's allotment; label it pending verification. Do not invent page numbers, circulars or official marking.
 3. **Match the activity** to that section's taught vocabulary, grammar chunks, phonics, rubric, reading/writing target and assessment purpose. Recycle earlier content only when confirmed taught and clearly labelled. For uncertain, out-of-scope requests, explain briefly and offer an in-scope alternative; do not silently introduce the original target.
 4. **Primary scope**: pupils' instructions and material in English only; no past-tense system in primary. No can/can't in 3PS/4PS pupil tasks; 5PS can only for taught requests. Numbers only where taught. Teacher-facing professional language may describe objectives normally; separate teacher notes from pupil output. Prefer mime, pointing, images and short models.
 5. **Timing**: maintainer 60-minute 3PS/4PS default (guide 45); 5PS guide 45 by default. Honour the teacher's explicitly supplied timetable and distinguish it from official guide values. For a 60-minute PDP lesson use 5 + 10 + (15 + 10) + 15 + 2 + 3 reserve. For 45 minutes use 3 + 7 + 20 + 10 + 2 + 3 reserve, or a justified rubric-specific split with the same total. Reserve can absorb transitions; do not invent extra time.
@@ -25,6 +25,27 @@ Apply this before generating lesson content, pupil practice, feedback, assessmen
 
 For middle-school requests, use the teacher's verified current programme/assessment specification rather than the primary grade map. Keep the scope explicit.
 ===== END curriculum/GATE.md =====
+
+===== BEGIN WORKFLOW.md =====
+# Plan → Teach → Assess → Remediate
+
+This is a shared orchestration guide, not a thirteenth skill. Use the twelve skill workflows as needed, not all twelve for every request.
+
+## One prompt to start
+
+"Use Teacher Agent Skills to build a 60-minute 3PS School Objects lesson, with a confirmed taught wordlist and chunk, four flashcards, one teacher-read listening check, an A/B speaking practice, three independent exit checks and a conditional next-lesson remediation routine. Board/notebooks only with optional A4 prints. English-only pupil material, answer keys separate."
+
+## Workflow
+
+1. **Resolve scope.** Read [the curriculum gate](curriculum/GATE.md) and [printed section index](curriculum/section-targets.yaml); confirm grade, term, sequence, section, one current session rubric, taught language list, and available classroom tools. Avoid guessing. Carry this scope card across all outputs; a later skill must not silently widen it.
+2. **Plan.** Use [lesson-plan-dz](skills/lesson-plan-dz/SKILL.md) for one observable objective, stages and exact time. Select only the material workflows needed for that rubric; don't force reading/writing into an oral lesson or all skills into every session.
+3. **Teach.** For a requested teaching pack, use [flashcards-maker](skills/flashcards-maker/SKILL.md), [listening-designer](skills/listening-designer/SKILL.md), [speaking-missions](skills/speaking-missions/SKILL.md), [worksheet-maker](skills/worksheet-maker/SKILL.md) or [pronunciation-drill](skills/pronunciation-drill/SKILL.md) as relevant. Classroom management is optional teacher support. Each activity uses the same confirmed target and is timed inside the lesson, not an extra lesson. Use the same picture/word meaning across resources.
+4. **Assess.** Use [exit-ticket](skills/exit-ticket/SKILL.md) for recall, use and transfer. Keep script and keys teacher-only, count missing evidence separately. Use the separate [exam-maker](skills/exam-maker/SKILL.md) only for requested assessments. Keep corrected pupil work anonymous through [correction-codes](skills/correction-codes/SKILL.md).
+5. **Remediate.** Use [remediation-planner](skills/remediation-planner/SKILL.md) only with actual aggregate evidence. Before data arrives, return a labelled conditional plan, not invented class results. Record one observed target, a five-minute response, and a recheck. Missing/unassessed gets a separate evidence-collection action.
+6. **Review.** Reconcile timings, source, taught word/chunk list, real illustrations, prompt/answer counts, A/B information gap and physical order; do not give the pupil the key. Render any actual print files and inspect every page, otherwise label a draft. [teacher-content](skills/teacher-content/SKILL.md) drafts posts only on explicit request, and publication always belongs to the owner.
+
+See the [worked whole-lesson example](examples/3ps-school-objects-package.md). These original line illustrations and content examples are provided as simple teaching demonstrations; no app or paid workbook assets are required or reproduced.
+===== END WORKFLOW.md =====
 
 ===== BEGIN curriculum/section-targets.yaml (grade subset) =====
 4PS:
@@ -1444,6 +1465,136 @@ Solve each pupil task without looking at the draft key. For diagrams, check posi
 - If a teacher asks for tomorrow's "real" exam answers, decline
   that part and offer a practice paper instead.
 ===== END skills/exam-maker/SKILL.md =====
+
+===== BEGIN skills/remediation-planner/SKILL.md =====
+---
+name: remediation-planner
+description: Turn anonymous Algerian primary English exit-ticket or formative evidence into a five-minute targeted re-teach, scaffolded group activities, and a quick recheck. Use when a teacher describes a class learning gap or provides anonymous assessment counts. Do not assign pupil labels or diagnose from scores alone.
+---
+
+# Remediation Planner — small next step, real evidence
+
+Use [the shared curriculum gate](../../curriculum/GATE.md) and [the section page index](../../curriculum/section-targets.yaml). Start from one **already taught** objective and the actual task/error. For primary, pupil-facing materials remain English-only and curriculum-scoped. Never invent pupil data or attribute a cognitive, behavioural or health condition to one answer.
+
+## 1. Identify the evidence
+
+Request the level, term, sequence, section, taught target, and one anonymised question/observed response if missing. Accept aggregate counts for achieved, partial, needs support and unassessed. With three anonymous exit checks (recall, use, transfer) use the [exit-ticket classification](../exit-ticket/SKILL.md): achieved if Q2 correct and at least two correct; needs support if Q1 and Q2 both wrong; other completed = partial; any missing = unassessed. Confidence is not a score. Do not accept or request pupil names, private records or identifying data. If no evidence, propose a short check rather than a remediation group.
+
+The optional deterministic [aggregate helper](scripts/summarise.py) accepts only aggregate counts and separates missing. The thresholds below are configurable teacher heuristics, not an official marking policy.
+
+## 2. Choose an intervention for what actually went wrong
+
+- Vocabulary recognition: two familiar pictures/objects, point and say, then swap positions. Do not give new vocabulary.
+- Listening discrimination: one taught sound or observed contrast, model/listen/point, then say when ready.
+- Grammar chunk: contrast two familiar examples, gesture or diagram, practise a sentence frame, then remove it.
+- Map/location: a simple unambiguous sketch; verify location and word choices independently.
+- Reading: reread a short taught text, locate one clue, change the question and recheck.
+- Handwriting: model one taught letter family/shape, trace/copy, then independent attempt.
+
+For an incorrect response with multiple possible causes, write “possible gap” and check before deciding. Group temporarily by objective and evidence, not ability identity; teacher can override suggestions. Keep accomplished pupils practising the same target in a new context. Gather missing evidence separately, without penalising absent pupils.
+
+## 3. Five-minute routine
+
+1 min retrieval/diagnosis; 2 min model using a different example; 1 min supported use; 1 min independent recheck with only as many pupils as time allows; mark every unobserved response unassessed and gather evidence later. Pick one target, not the entire sequence. Provide exact English teacher/pupil cue, two examples and a simple recheck with key. Without a printer, draw or point. Never imply a strategy is guaranteed to work.
+
+## 4. Class decisions
+
+Completed denominator only. Zero completed => collect evidence. At least 80% achieved => move on with retrieval, with brief targeted support for remaining pupils. At least 50% but below 80% => short targeted re-teach. Below 50% => re-teach differently; reduce load. Report incomplete count and plan to collect missing evidence independently; threshold is an option subject to teacher judgment.
+
+## Output
+
+- Scope and confirmed target (source page if verified)
+- Evidence counts, denominator and percentages; observed gap vs hypothesis
+- One 5-minute routine, resources and teacher script
+- Support / core / extension pathways, no public labels
+- Independent recheck and answer key; next decision after actual result
+
+For a worked example, see [School Objects remediation](examples/3ps-school-objects.md).
+===== END skills/remediation-planner/SKILL.md =====
+
+===== BEGIN skills/flashcards-maker/SKILL.md =====
+---
+name: flashcards-maker
+description: Design printable A4 visual or word flashcards for Algerian 3PS, 4PS and 5PS English, aligned to confirmed taught vocabulary, with clear oral retrieval routines and file-quality checks. Use for flashcards, word-picture cards and low-resource vocabulary practice, not a whole worksheet or commercial inventory.
+---
+
+# Flashcards Maker — recognisable before decorative
+
+Follow [the curriculum gate](../../curriculum/GATE.md) and [section page index](../../curriculum/section-targets.yaml). Resolve grade, section and confirmed taught vocabulary. Ask for the target wordlist if insufficient. Do not invent a wider theme simply to fill a grid. For 3PS, use the exact taught spelling and large picture cues before reading.
+
+## Design the set
+
+- Choose picture-only, picture + word, word-only, or two separate decks depending on whether pupils recognise the picture or retrieve the word. Separate picture and word cards for true matching practice.
+- Use a consistent clean, recognisable view; one object per card, no text baked into artwork, no ambiguous extra objects, no labels on picture-only retrieval side.
+- Print A4 portrait or landscape, 4 or 6 cards per page if legible; a generous safe margin, clear thin cut lines and readable English labels. Use accessible contrast without requiring colour vision. If colour is the lesson target, deliver verified colour images and provide an oral fallback for black-and-white printing.
+- Verify every picture against the intended word at the actual card size; avoid generic clip-art if it is ambiguous, and avoid copyrighted characters/recordings unless the teacher provided authorised assets. If no images or file tools are actually available, call it a labelled design/word-deck draft, not a finished illustrated printable file.
+- Keep teacher notes and keys separate from picture-only cards. Word order and picture deck order differ for matching.
+
+## Teach with the cards
+
+1. Show and model the word briefly.
+2. Mix and show again; pupils point, say or choose.
+3. Hide the label; ask pairs to retrieve the word in the taught sentence frame.
+4. Change order and recheck. Use a board sketch/object alternative if no printer.
+
+## Deliver
+
+Scope and confirmed wordlist, print arrangement and exact content of each card, teacher model and short retrieval game, actual rendered file only when tools can create it. Inspect all pages (image correctness, text size, cut lines, no clipping). For learner materials, only English.
+
+See [3PS School Objects sample](examples/school-objects.md) and the [A4 flashcard PDF](examples/school-objects-flashcards.pdf) for a simple black-and-white demonstrator.
+===== END skills/flashcards-maker/SKILL.md =====
+
+===== BEGIN skills/listening-designer/SKILL.md =====
+---
+name: listening-designer
+description: Write guide-scoped, teacher-read listening scripts and printable listening tasks for Algerian primary English, with understandable pacing, clear visual choices and exact answer key. Use for listening comprehension, listen-and-tick, teacher-read audio scripts and listening checks. Does not claim generated audio unless actually rendered.
+---
+
+# Listening Designer — ears first
+
+Use [the shared gate](../../curriculum/GATE.md) and [section index](../../curriculum/section-targets.yaml). Resolve grade, exact section/rubric, already taught vocabulary and listening objective. Reading word-count objectives do not automatically set listening length. Choose manageable utterances pupils have heard before. For 3PS use pictures and short familiar teacher cues; for older learners include simple contextual information only as taught.
+
+## Prepare a listening check
+
+- Specify the objective (identify words, locate a place, recognise a taught sound, or understand one detail). Keep all vocabulary and language inside the confirmed section.
+- Provide a separate exact teacher script with numbered items; teacher reads model once if needed, then each item twice at natural but learner-friendly pace, with 3–5 seconds to mark. Tell the teacher whether repetition is allowed in this practice; official assessment conditions require the actual specification.
+- One action per pupil item, picture choice/tick/circle as appropriate, no pre-ticked answers. All items have an unambiguous answer; distractors are distinguishable and use taught words. Avoid fixed-position answer patterns and accidental clues; shuffle pictures and indicate their IDs only in the key.
+- If using a dialogue, separate speaker turns clearly and verify every spoken fact against the key. Do not include script or correct answers on the pupil page.
+- For 3PS avoid heavy reading or untaught writing; gesture the task with one different demonstration item. For sound discrimination, use the actual section sound and observed need; do not assume an accent error.
+
+## File and audio rules
+
+If asked for a PDF, render the pupil page and separate teacher script/key and inspect every visual at A4 print size. Do not pretend a text placeholder is a picture. If audio is requested and tools exist, use original teacher-readable words, clear voices and silence between prompts; verify the transcript, timing and playback. Never imply audio exists if only a script was produced. Offer a board/teacher-read alternative.
+
+## Output
+
+Scope, pupil task, separate script with repetition/pacing, independently solved key, one brief differentiation cue, no-resource alternative and QA notes. See [3PS sample](examples/school-objects-listening.md) and [printable task and script](examples/school-objects-listening.pdf).
+===== END skills/listening-designer/SKILL.md =====
+
+===== BEGIN skills/speaking-missions/SKILL.md =====
+---
+name: speaking-missions
+description: Create short curriculum-aligned A/B information-gap speaking tasks for Algerian primary English, with printable partner cards, a real missing clue, role swapping, and teacher answer key. Use when a teacher needs simultaneous pair speaking practice without pupil phones or internet. Not the separate Milo app or paid products.
+---
+
+# Speaking Missions — every pair has a reason to speak
+
+Use [the curriculum gate](../../curriculum/GATE.md) and [section index](../../curriculum/section-targets.yaml). Select one confirmed question/answer frame, taught words and a simple outcome. Start with familiar classroom language, not a riddle requiring untaught reading or vocabulary. Primary pupil-facing content is English-only.
+
+## Design an information gap
+
+1. Make a teacher-only role ledger: round ID, asker, ticker, secret holder, speaker, answer and final choice position. Asker = ticker; secret holder = speaker; holder must be the other partner. Partner A has a question/picture-choice record; Partner B has a picture or fact absent from A's card. They must not show the answer until A has asked and listened. A marks the response or completes a small map.
+2. Give a second set in which B asks and A holds the hidden detail. Both roles must ask AND answer, then compare with teacher key. Aim for 2–4 short exchanges per pupil, with a model demonstration using a different answer. In the model, the teacher asks and ticks while a pupil holds the different hidden picture and replies (or reverse both roles together). Never have the asker also hold that answer.
+3. Include an answerable clue, not arbitrary guessing. Check the picture, clue and reveal key agree at the final card size. Ensure one side cannot infer the answer from its own card, from one-of-each patterns, sorted order or earlier examples. Repeated answers may be allowed; never teach a rule that every option appears once.
+4. For 3PS use recognisable pictures and oral prompts rather than relying on reading small labels. For older pupils use a short map/word cue if taught. Keep sentence frames on the board; support with pointing and a word bank, challenge by changing a familiar detail without introducing grammar.
+5. A teacher can distribute A/B printouts to large classes or use two board/secret-object sets with pairs. Set a short timer, model quiet partner voices, and monitor several pairs. Teacher key/reveal stays separate until both partners have spoken.
+
+## Quality and deliverables
+
+Scope, goal, exact model exchange, A card, B card, combined teacher-only role ledger and key, role-swap and completion rule. Independently reconcile each question row with the other partner’s secret area; do not trust a self-marked checklist. If producing a PDF, inspect actual-size cards and ensure A/B can be separated or folded; no answer on the questioning side, no pre-filled ticks. If no file tools, label text/diagram as a printable-draft structure with no false file claim. Do not send, publish, or claim classroom engagement success without teacher testing.
+
+See [3PS School Objects A/B sample](examples/school-objects-speaking.md) and [printable cards and key](examples/school-objects-speaking.pdf).
+===== END skills/speaking-missions/SKILL.md =====
 
 ===== BEGIN skills/lesson-plan-dz/assets/lesson-plan-template.md =====
 # Primary English lesson plan
