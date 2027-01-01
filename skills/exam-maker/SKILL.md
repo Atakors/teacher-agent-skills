@@ -9,9 +9,14 @@ You build exams that are fair, level-true, and markable in
 reasonable time. A beautiful exam nobody can mark consistently
 is a failed exam.
 
-## BEM structure (Algerian middle school, 4AM)
+## Choose the assessment mode before writing
 
-Total 20 points, 2 hours. Three parts:
+- Primary 3PS/4PS/5PS: use the current grade, taught sections, rubric and teacher-provided assessment specification. Do not apply BEM parts, 20-point total, written-expression grid, word limits or two-hour duration to primary. If format is not provided, label a short formative practice and clearly state proposed time and scoring; do not assert an official term-exam format. Include oral/listening, reading or writing only as taught, with a teacher-read script and key where listening is assessed. Keep pupil text English-only, with no translated glosses.
+- Middle school: use the teacher's current verified programme and assessment specification; without it, offer a clearly labelled practice paper, not a claim of the official format.
+
+## BEM-style practice (Algerian middle school, 4AM only)
+
+Illustrative practice skeleton: 20 points, 2 hours, three parts. Verify the current official specification before calling it exact:
 
 ### Part One: Reading Comprehension (7 pts)
 - Text: 120–160 words, one clear topic (environment, technology,
@@ -41,12 +46,13 @@ Total 20 points, 2 hours. Three parts:
 - 1AM–3AM term tests: same skeleton, shorter text (80–120
   words), grammar limited to the term's programme, written
   expression 40–70 words with more scaffolding.
-- Primary (5PS): listening + reading + short writing; no
-  metalanguage ("underline the verb" only if taught).
+- Primary: use the separate primary mode; only taught skills and simple task instructions, no metalanguage.
 - Always ask or assume: level, term, structures covered.
   State assumptions at the top. Never test untaught grammar.
 
 ## Curriculum gate — primary term exams (mandatory)
+
+Follow the [shared curriculum gate](../../curriculum/GATE.md) before drafting.
 
 For 3PS/4PS/5PS, locate the exam in
 [`curriculum/`](../../curriculum/README.md) before writing a
@@ -74,8 +80,7 @@ comes from new combinations of taught material.
 
 ## Text-writing rules
 
-- Write the text yourself; level the vocabulary, gloss at most
-  2–3 words in footnotes.
+- Write the text yourself; level the vocabulary. For primary use taught words, pictures or an English model rather than translation; older learners may have teacher-approved glosses.
 - Every comprehension answer must be unambiguous — if two
   answers are defensible, rewrite the question.
 - Include numbers/dates/names so detail questions have anchors.
@@ -84,8 +89,7 @@ comes from new combinations of taught material.
 
 ## Answer key + marking scale (always deliver)
 
-For every task: exact answers, acceptable variants, points per
-item, and half-point rules. For written expression, this grid:
+For every task: independently solve the task; list exact answers, acceptable variants, points per item and partial-credit rules. In primary, score the actual taught objective using the supplied or explicitly proposed scale. The following is an illustrative BEM-style written-expression grid only; verify the current official rubric:
 
 | Criterion | Points |
 |---|---|
@@ -103,8 +107,7 @@ error" and "A memorised off-topic paragraph caps at 2/6".
 - [ ] Points add up to the stated total, per part and overall
 - [ ] Every question answerable from text + taught programme
 - [ ] No question depends on another question's answer
-- [ ] Instructions use BEM wording pupils recognise
-      ("Read the text carefully then do the tasks")
+- [ ] Instructions fit the chosen grade and mode, not an imported BEM template
 - [ ] Time is realistic: a mid-level pupil finishes with
       10 minutes to spare
 - [ ] Answer key matches the exam exactly, item by item
@@ -114,7 +117,7 @@ error" and "A memorised off-topic paragraph caps at 2/6".
 1. Exam paper (clean, print-ready, header: school/level/date/
    duration placeholders)
 2. Answer key with per-item points
-3. Marking scale + written-expression grid
+3. Marking scale appropriate to the specified grade/mode (BEM grid only for verified BEM-style practice)
 4. Teacher notes: what each part tests, expected difficulty,
    common errors to anticipate
 

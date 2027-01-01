@@ -20,6 +20,8 @@ State your assumptions in one line, then deliver. Don't interrogate.
 
 ## Curriculum gate — check before you write (mandatory)
 
+Follow the [shared curriculum gate](../../curriculum/GATE.md) before drafting.
+
 Locate the worksheet in [`curriculum/`](../../curriculum/README.md)
 (level + term + sequence + section; `curriculum.yaml` is machine-readable).
 Exercises use **only that sequence's lexis theme and the level's

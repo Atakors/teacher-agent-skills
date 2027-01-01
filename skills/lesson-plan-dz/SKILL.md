@@ -15,10 +15,10 @@ in 3PS and 4PS (maintainer; the Didactic Guides say 45) and
 
 ## First: collect the essentials
 
-If the teacher did not specify, assume sensible defaults and state
-them at the top of the plan — never block on questions:
+If a missing detail changes the curriculum target, ask one focused
+question. Otherwise state a reversible assumption at the top:
 
-- Level: 3PS / 4PS / 5PS (default 4PS)
+- Level: 3PS / 4PS / 5PS (confirm if unclear)
 - Sequence and section (e.g. 3PS Sequence 2 "My School", Section 1)
 - Session focus: vocabulary, grammar, phonics, listening, speaking,
   reading, or writing
@@ -28,12 +28,13 @@ them at the top of the plan — never block on questions:
 
 ## Curriculum gate — check before you plan (mandatory)
 
+Follow the [shared curriculum gate](../../curriculum/GATE.md) before drafting.
+
 The real programme lives in [`curriculum/`](../../curriculum/README.md)
 (`3ps.md`, `4ps.md`, `5ps.md`, machine-readable `curriculum.yaml`).
 Before writing any plan:
 
-1. **Locate the request**: level + term + sequence. A topic maps to
-   exactly one sequence — "colours" is 3PS *My School* (Term 1),
+1. **Locate the request**: level + term + sequence. A topic may occur in more than one section or level; resolve it with the teacher — "colours" is 3PS *My School* (Term 1),
    "healthy food" is 4PS *Food and Health* (Term 2), "directions"
    is 5PS *Hometown / Directions / Signs* (Term 2). If the topic
    is in no sequence at that level, say so and offer the nearest
@@ -69,10 +70,7 @@ Before writing any plan:
 3. **Name the session rubrics** for the level (guide order):
    3PS *I Sing & Have Fun + I Listen & Repeat / I Read &
    Discover / I Read & Write / I Play Roles* (4/section);
-   4PS adds *I Read & Enjoy* (5/section); 5PS *I Get Ready /
-   I Listen & Interact / I Listen & Discover / I Read &
-   Understand / I Read & Discover / I Learn & Enjoy / I Learn
-   to Write / I Write / I Check my Progress* (8/section).
+   4PS adds *I Read & Enjoy* (5/section); 5PS *I Get Ready* (Section 1 only), then *I Listen & Interact / I Listen & Discover / I Read & Understand / I Read & Discover / I Learn & Enjoy / I Learn to Write / I Write*. In Section 2, omit *I Get Ready* and close with *I Check my Progress* (8 sessions per section).
    Inspectors look for them.
 4. Anything the curriculum files mark "verify" (allotment-level
    detail: sound order inside a sequence, term-exam months,
@@ -97,13 +95,12 @@ Every plan follows Pre / During / Post:
   song, chant, TPR commands, or a 60-second retrieval game.
 - Retrieval starter: 3 quick questions from the previous session.
 
-### 2. Pre-stage — set the scene (8–10 min)
+### 2. Pre-stage — set the scene (10 min)
 - Present the context with a picture, real object, mime, or a
   3-sentence story. Elicit, don't tell: "What's this?"
 - Pre-teach only the blocking vocabulary (max 5 items).
 
-### 3. During-stage — guided practice (20–25 min, split into
-two rounds so no single activity exceeds 20 min)
+### 3. During-stage — guided practice (25 min: 15 + 10)
 - Model the target structure with 2–3 clear examples on the board.
 - Choral drilling → half-class → pairs. Always move from controlled
   to freer practice.
@@ -112,7 +109,7 @@ two rounds so no single activity exceeds 20 min)
 - Monitor with a notebook: note 3 common errors for delayed
   correction at the end.
 
-### 4. Post-stage — produce and check (12–15 min)
+### 4. Post-stage — produce and check (15 min)
 - Pupils produce something personal: one sentence about themselves,
   a drawing + label, a 30-second talk to a partner.
 - Exit check: exactly 3 questions (see the `exit-ticket` skill —
@@ -125,17 +122,14 @@ two rounds so no single activity exceeds 20 min)
 
 ## Timing rules
 
-- Timings must add up to the session length. Show minutes per stage.
-- The stage ranges above are for 60-minute sessions (their
-  minimums sum to ~50). For a 45-minute 5PS session use the
-  short set instead: Warm-up 3, Pre 5–7, During 15–20,
-  Post 8–10, Wrap-up 2, buffer 3 — minimums sum to 36,
-  maximums sum to exactly 45.
-- No single activity over 20 minutes for primary pupils;
-  split longer stages into rounds (e.g. During = guided
-  practice + pair practice).
-- Build in a 3-minute buffer; note where to cut if time runs short
-  ("If short on time, drop the second pair round").
+- 60-minute default: Warm-up 5, Pre 10, During 25 (rounds 15 + 10),
+  Post 15 (including the 3 exit checks), Wrap-up 2, reserve 3 = 60.
+- 45-minute default: Warm-up 3, Pre 7, During 20, Post 10, Wrap-up 2,
+  reserve 3 = 45. Follow the requested rubric and approved timetable;
+  label a justified alternate split and show its total.
+- Reserve time is for transitions or overrun, not a new activity.
+- No single primary activity over 20 minutes. State what to shorten
+  without dropping the learning objective or assessment.
 
 ## Low-resource rule
 
@@ -153,7 +147,8 @@ alternative in one line: "No flashcards? Draw 4 quick sketches."
 
 ```
 LESSON PLAN — [Level] · Sequence [n]: [title] · Section [n]
-Session: [focus] | Duration: [x] min | Materials: [...]
+Session: [focus and one relevant guide rubric] | Duration: [x] min | Materials: [...]
+Scope: [grade-file section, objective, verified source or pending detail]
 Learning objective: By the end, pupils can [observable verb] …
 Key vocabulary: … | Target structure: …
 Success criteria: observable actions using today's target.
@@ -161,11 +156,12 @@ Pupil self-rating: 😀 😐 😟 + one taught word or model sentence.
 
 | Stage | Time | Teacher does/says | Pupils do | Interaction |
 |---|---|---|---|---|
-| Warm-up | 5' | … | … | Whole class |
+| Warm-up | [3 or 5]' | … | … | Whole class |
 | Pre | … | … | … | … |
 | During | … | … | … | Pairs |
 | Post | … | … | … | Individual |
 | Wrap-up | 2' | … | … | Whole class |
+| Reserve | 3' | Transitions / overrun | … | — |
 
 Differentiation: Support … · Core … · Challenge …
 Assessment: exit check questions …

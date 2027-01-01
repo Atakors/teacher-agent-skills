@@ -1,15 +1,15 @@
 ---
 name: pronunciation-drill
-description: Build short wrong-vs-right pronunciation drills for Arabic-speaking learners of English — the sounds Arabic speakers actually get wrong, mouth cues, minimal pairs, and a 3-minute classroom routine. Use when a teacher asks about pronunciation, نطق, phonics, silent letters, or words pupils mispronounce.
+description: Build short wrong-vs-right pronunciation drills for Arabic-speaking learners of English — observed sound substitutions, not assumed accent errors, mouth cues, minimal pairs, and a 3-minute classroom routine. Use when a teacher asks about pronunciation, نطق, phonics, silent letters, or words pupils mispronounce.
 ---
 
 # Pronunciation Drill — Wrong vs Right
 
-Arabic speakers do not mispronounce English randomly. The errors
-are predictable, because Arabic lacks certain sounds. Teach the
-contrast, not just the word.
+Learners may substitute English sounds in different ways. Listen first; teach the contrast actually heard and taught in the section. If no error has been observed, model the target and listen to a few pupils before choosing a contrast. Never infer a pronunciation error from a pupil’s first language or region.
 
 ## Curriculum gate — phonics in programme order (mandatory)
+
+Follow the [shared curriculum gate](../../curriculum/GATE.md) before drafting.
 
 Check [`curriculum/`](../../curriculum/README.md) first
 (`curriculum.yaml` is machine-readable): drill the sound the
@@ -35,19 +35,19 @@ follows the guide's learning plan / your allotment.
 
 Use the error map below for remediation only when the sound and words have already been taught at that level. Label it recycling/remediation, not this section's phonics. Do not use past-tense -ed practice or untaught grammar as primary remediation.
 
-## The classic Arabic-speaker error map
+## Possible observed contrasts (remediation only)
 
-| Trap | Wrong | Right | Why |
+| Target contrast | Possible observed substitution | Target example | What to listen for |
 |---|---|---|---|
-| /p/ vs /b/ | *bark* for park | park | Arabic has no /p/ |
-| /v/ vs /f/ | *fery* | very | Arabic has no /v/ |
+| /p/ vs /b/ | *bark* for park | park | Voicing/airflow contrast |
+| /v/ vs /f/ | *fery* | very | Voicing contrast |
 | /tʃ/ vs /ʃ/ | *sheese* | cheese | sounds merge |
 | /dʒ/ vs /ʒ/ | *pleasure* w/ j | pleasure | mirror trap |
-| th /θ/ /ð/ | *tree / zis* | three / this | no th in Arabic |
+| /θ/ and /ð/ (distinct) | /t/ for /θ/; /d/ or /z/ for /ð/ | three; this | Place and voicing; Arabic varieties differ |
 | Short /ɪ/ vs long /iː/ | *sheep* for ship | ship | vowel length |
-| /æ/ vs /e/ | *bed* for bad | bad | no /æ/ in Arabic |
+| /æ/ vs /e/ | *bed* for bad | bad | Vowel quality |
 | Silent letters | *knight* with k | night | spelling ≠ sound |
-| Word stress | *comFORtable* | COMFtable | Arabic stress differs |
+| Word stress | *comFORtable* | COMFtable | Observed stress placement |
 | Final consonants | *book-uh* | book | added vowel ending |
 | /ŋ/ ending | *sing-guh* | sing | hard g added |
 | -ed endings | *walk-ed* (2 syll.) | walked (1) | three -ed sounds |
@@ -60,33 +60,31 @@ island, listen, often, answer, hour, honest.
 
 Give a physical instruction, not "say it like me":
 
-- /p/: "Lips pop, air bursts — hold a tissue, it must move.
-  /b/ = voice on, tissue still."
+- /p/: "Lips close, then release air for /p/. Contrast /b/ with voice and less aspiration in word-initial position; listen rather than relying on tissue movement alone."
 - /v/: "Top teeth bite your bottom lip, buzz like a bee: vvv."
 - /θ/: tongue tip lightly between teeth, air out, voice off. /ð/: same tongue position, voice on (feel the throat vibrate).
 - ship vs sheep: "ship = short, relaxed, quick smile.
   sheep = long, big smile, hold it."
 - bad vs bed: "bad = mouth wide open, like a doctor visit.
   bed = smaller, relaxed."
-- comfortable: "Swallow the middle: COMF-tə-ble. 3 beats, not 4."
+- comfortable: "Model the natural stress and reduced syllables for your pronunciation variety; do not force a single syllable count." (older learners only if taught)
 - Wednesday: "WENS-day. The first d is silent — it retired."
 - -ed: "After t/d sounds, add a syllable (wanted). Otherwise
   just /t/ or /d/: walked, played."
 
 ## The 3-minute drill routine
 
-1. **Hook (20s):** Write the wrong and right versions huge:
+1. **Hook (20s):** Model the taught target; use an observed contrast only if heard:
    For 4PS School Mapping, model /də/ vs /ðə/ in *the library* if /d/ substitution has been observed.
-2. **Hear it (30s):** Teacher says both; pupils point left/right.
+2. **Hear it (25s):** Teacher says the taught model and, when observed, the contrast; pupils point.
    Ears before mouths — if they can't hear it, they can't say it.
-3. **Mouth cue (30s):** One physical instruction. Everyone tries
+3. **Mouth cue (25s):** One physical instruction. Everyone tries
    silently, then whisper, then voice.
-4. **Drill (60s):** Choral ×3 → half-class ×2 → 3 volunteers.
+4. **Drill (50s):** Choral ×3 → half-class ×2 → 3 volunteers.
    Keep the target clear; use stress claps only for taught stress targets.
-5. **Use it (40s):** One sentence containing the word, said to a
+5. **Use it (30s):** One sentence containing the word, said to a
    partner. For 4PS Mapping: "Where is the library?" "It is next to the staffroom."
-6. **Loop close:** Repeat the word once, whole class, as the
-   "password" to sit down / leave / start the next activity.
+6. **Check (30s):** Listen to individual or pair examples, note the target that needs practice, and model once more. Total 180 seconds.
 
 ## Minimal-pair sets (ready to use)
 
@@ -111,7 +109,7 @@ Dialogue: Where is the library? It is next to the staffroom.
 
 ## Rules
 
-- One sound or one word per drill. Two targets = zero learning.
+- One taught target or one meaningful contrast per short drill.
 - Contrast the taught target with an observed error; do not invent errors or mock pupils.
 - Keep pupil-facing instructions and practice English-only; use gesture and modelling rather than Arabic transliteration.
 - Never mock a pupil's accent; celebrate the attempt, fix the

@@ -12,7 +12,7 @@ Algerian dialect, and BEM-style exams with marking scales.
 Built by **[aitadz](https://aitadz.pro)** 🇩🇿 — AI Teacher Assistant,
 for teachers who have 40 pupils, one board, and no time.
 
-**[⬇ Download Teacher Agent Skills v1.2.1 (ZIP)](https://github.com/Atakors/teacher-agent-skills/releases/download/v1.2.1/teacher-agent-skills-v1.2.1.zip)** · [Quick-start guide](QUICKSTART.md) · [Release notes](https://github.com/Atakors/teacher-agent-skills/releases/tag/v1.2.1)
+**[⬇ Download Teacher Agent Skills v1.2.2 (ZIP)](https://github.com/Atakors/teacher-agent-skills/releases/download/v1.2.2/teacher-agent-skills-v1.2.2.zip)** · [Quick-start guide](QUICKSTART.md) · [Release notes](https://github.com/Atakors/teacher-agent-skills/releases/tag/v1.2.2)
 
 
 ---
@@ -23,8 +23,8 @@ Generic AI writes generic lessons. It doesn't know that:
 
 - Algerian primary English runs on **sequences** (3PS, 4PS, 5PS)
   and the **PDP framework**, in 60-minute sessions (3PS/4PS).
-- Arabic speakers say *bark* for **park**, *fery* for **very**,
-  or substitute /d/ for /ð/ in *the library* — targeted practice helps.
+- Some learners substitute sounds; listen to the actual mispronunciation
+  before choosing a taught contrast, such as /d/ vs /ð/ in *the library*.
 - A classroom may have **no projector, no internet, no printer**
   — and the lesson still has to work.
 - Teachers comment on posts written in **their dialect**, in a
@@ -33,8 +33,7 @@ Generic AI writes generic lessons. It doesn't know that:
   scale matters as much as the questions.
 
 These skills encode that knowledge as instructions any agent can
-follow. No account, no subscription, no platform. Copy a folder,
-get a colleague.
+follow. The pack is free and open source. Your chosen AI app may require an account or have usage limits.
 
 ## The skills
 
@@ -82,8 +81,7 @@ flagged where they apply:
   (Some allotments add Food & Health / Animals in Term 3 —
   flagged in the files, not hidden.)
 
-Every content skill (`lesson-plan-dz`, `exit-ticket`,
-`worksheet-maker`, `exam-maker`, `pronunciation-drill`) must
+Every primary content skill (including `correction-codes`) must follow the [shared curriculum gate](curriculum/GATE.md) and
 locate level + term + sequence in the curriculum before
 generating, and must never teach or test out-of-sequence
 grammar. Session rubrics (*I sing and have fun · I listen and
@@ -98,7 +96,7 @@ annual allotment" — this repo does not invent programme facts.
 
 ## Install
 
-New to skills? Start with the [step-by-step teacher quick-start](QUICKSTART.md), including a manual ChatGPT workflow and desktop installation options.
+New to skills? Use one grade-specific starter file in ordinary ChatGPT: [3PS](starters/3PS.txt) · [4PS](starters/4PS.txt) · [5PS](starters/5PS.txt). One upload, or copy/paste the text. Read the [step-by-step teacher quick-start](QUICKSTART.md) for the full pack and desktop installation options.
 
 Skills are just folders with a `SKILL.md` inside. Copy what you need.
 
@@ -121,7 +119,7 @@ git clone https://github.com/Atakors/teacher-agent-skills.git
 mkdir -p .cursor/skills .cursor/curriculum && cp -r teacher-agent-skills/skills/* .cursor/skills/ && cp -r teacher-agent-skills/curriculum/. .cursor/curriculum/
 ```
 
-> **Why copy `curriculum/` too?** Five skills link to the
+> **Why copy `curriculum/` too?** Six primary content skills link to the
 > programme as `../../curriculum` (the curriculum gate). From
 > `~/.claude/skills/<skill>/` that resolves to
 > `~/.claude/curriculum`; from `.cursor/skills/<skill>/` it
@@ -205,6 +203,8 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 - ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
 
 ## Changelog
+
+**v1.2.2** — grade-specific single-file ChatGPT starters, shared curriculum decision gate, exact timing defaults, primary correction and assessment modes, and observed-error pronunciation drills. See [QA notes](QA-v1.2.2.md).
 
 **v1.2.1** — section-specific School phonics, English-only pupil and lesson materials, guide-scoped writing and challenge prompts, and regression checks. See [QA notes](QA-v1.2.1.md).
 

@@ -13,6 +13,7 @@ never happens.
 | [`4ps.md`](4ps.md) | Year 4: timing, term map, 5 sequences × 2 sections, objectives |
 | [`5ps.md`](5ps.md) | Year 5: timing, term map, 3 sequences × 2 sections, objectives (+ allotment variation note) |
 | [`curriculum.yaml`](curriculum.yaml) | The same data, machine-readable — parse this, don't scrape the Markdown |
+| [`GATE.md`](GATE.md) | Shared scope, timing, assessment and QA decisions |
 
 ## Sources
 
@@ -70,6 +71,8 @@ Year (3PS / 4PS / 5PS)
   5PS *My booklet*.
 
 ## How agents must use this folder
+
+Use [the shared curriculum gate](GATE.md). If exact section phonics or grammar are not recorded, confirm the taught target with the teacher; a year-level list is not a section-level assignment.
 
 1. **Locate before generating.** Identify level + term +
    sequence + section from the teacher's request. If the teacher

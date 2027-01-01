@@ -4,7 +4,7 @@ No coding is required for the ordinary ChatGPT workflow. The pack is free and op
 
 ## 1. Download and extract
 
-Click **[Download Teacher Agent Skills v1.2.1 (ZIP)](https://github.com/Atakors/teacher-agent-skills/releases/download/v1.2.1/teacher-agent-skills-v1.2.1.zip)** to get the tested release. Then extract the ZIP (Windows: right-click → Extract All; Mac: double-click). Keep **skills/** and **curriculum/** together: the skills contain the teaching workflows and curriculum provides the grade, term, sequence and section rules.
+Click **[Download Teacher Agent Skills v1.2.2 (ZIP)](https://github.com/Atakors/teacher-agent-skills/releases/download/v1.2.2/teacher-agent-skills-v1.2.2.zip)** to get the tested release. Then extract the ZIP (Windows: right-click → Extract All; Mac: double-click). Keep **skills/** and **curriculum/** together: the skills contain the teaching workflows and curriculum provides the grade, term, sequence and section rules.
 
 For later versions, check the [latest release](https://github.com/Atakors/teacher-agent-skills/releases/latest) and download the named ZIP under **Assets**. GitHub's **Code → Download ZIP** is an alternative source snapshot, not the tested release asset.
 
@@ -12,14 +12,13 @@ For later versions, check the [latest release](https://github.com/Atakors/teache
 
 This is a manual context workflow, not native skill installation.
 
-1. Start a new chat.
-2. Upload the SKILL.md for the task you need, e.g. `skills/lesson-plan-dz/SKILL.md`.
-3. Upload `curriculum/README.md`, `curriculum/curriculum.yaml` and the grade file, e.g. `curriculum/4ps.md`.
-4. Ask:
+1. Open the extracted `starters/` folder. Choose one file: [3PS.txt](starters/3PS.txt), [4PS.txt](starters/4PS.txt), or [5PS.txt](starters/5PS.txt). Each file contains the curriculum for that grade, the common gate, and all eight skill instructions.
+2. Start a new ChatGPT chat. Attach **that one TXT file** using + / Add photos & files. If upload is unavailable or your quota is reached, paste the text instead. For long pasted context, send labelled parts in the same chat and ask it to wait until you finish; app access and limits vary.
+3. Ask a specific request. For the 4PS starter, for example:
 
-> Use the attached lesson-plan-dz skill and curriculum files. Identify the level, term, sequence and section first. Create a 60-minute 4PS School Mapping lesson using the board and notebooks only, with differentiation, exactly three exit checks and their answer key. English only. Keep grammar and phonics within the taught section.
+> Use the attached 4PS starter and its lesson-plan-dz instructions. Identify the term, sequence and section first. Create a 60-minute 4PS School Mapping lesson using the board and notebooks only. The confirmed target chunks are next to and opposite; phonics is voiced /ð/. Include differentiation, exactly three exit checks and their answer key. English only. Verify every map relationship; do not add untaught location language.
 
-If Markdown or YAML uploads are unavailable, paste the relevant files' text instead. Reattach them in a fresh chat or use project materials where supported. Always review against the real Didactic Guide and your allotment.
+The original multi-file route still works where your upload quota allows: attach the relevant `skills/<skill>/SKILL.md`, `curriculum/GATE.md`, `curriculum/README.md`, `curriculum/curriculum.yaml` and your grade file. Paste any file you cannot attach. A one-file starter is easier on a limited plan. Reattach the starter in a new chat or add it to a ChatGPT Project where available. This is manual context, not a native skill installation; always check outcomes against the real guide and your allotment.
 
 ## 3. Optional: native desktop-agent installation
 
@@ -45,6 +44,7 @@ Your structure must look like this (example shown for Claude Code):
     ...six more skill folders...
   curriculum/
     README.md
+    GATE.md
     curriculum.yaml
     3ps.md
     4ps.md

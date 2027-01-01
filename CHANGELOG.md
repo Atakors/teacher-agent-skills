@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.2 — 2027-01-01 · One-file starters and curriculum safeguards
+
+- Added reproducible, grade-specific TXT starters; one upload or copy/paste, with eight skill workflows and the grade's curriculum embedded.
+- Centralised the primary curriculum gate; verified scope and taught section are required before selecting a target.
+- Set explicit 60-minute and 45-minute daily timing defaults, clarified 5PS Section 1/2 rubrics, and aligned the worked lesson.
+- Replaced the generic pronunciation example with a 4PS Mapping /ð/ drill and removed blanket accent assumptions.
+- Separated English-only primary correction and assessment modes from older-learner guidance.
+- Added 85 deterministic foundation checks covering all 29 structural section records, exact starter bytes, timing, and simulated install paths. Existing 36 checks still pass. See QA-v1.2.2.md for scope and limitations.
+- The v1.2.1 tagged ZIP and download count are unchanged.
+
 ## v1.2.1 — 2027-01-01 · Curriculum consistency
 
 - Correct School Mapping phonics to voiced /ð/ and distinguish Facilities /ʊ/ vs /uː/ (KS1 guide printed pp. 65–66); record both in the Markdown and YAML curriculum.

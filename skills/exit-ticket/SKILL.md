@@ -10,6 +10,8 @@ Did they learn today's objective, yes or no — and who didn't?
 
 ## Curriculum gate — check before you write (mandatory)
 
+Follow the [shared curriculum gate](../../curriculum/GATE.md) before drafting.
+
 Locate the lesson in [`curriculum/`](../../curriculum/README.md)
 (level + term + sequence + section; `curriculum.yaml` is machine-readable).
 The ticket tests **only that section's taught lexis and grammar** —

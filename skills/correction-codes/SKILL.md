@@ -1,45 +1,37 @@
 ---
 name: correction-codes
-description: Mark pupil writing faster and teach more with correction codes — underline, code in the margin, pupils self-correct. Includes the standard code set, Arabic explanations for pupils, a self-correction lesson routine, and worked examples. Use when a teacher asks about marking writing, تصحيح, feedback codes, or correcting compositions.
+description: Mark pupil writing faster and teach more with correction codes — underline, code in the margin, pupils self-correct. Includes age-appropriate correction codes, English-only primary examples, a self-correction routine and teacher-facing answer key. Use when a teacher asks about marking writing, تصحيح, feedback codes, or correcting compositions.
 ---
 
 # Correction Codes — Mark Less, Teach More
 
 Writing every correction yourself teaches pupils to ignore red ink.
-Codes flip the work: you point, they fix. Marking time drops by
-half and pupils actually read the feedback.
+Codes flip the work: you point, they fix. Choose a small, teachable set of errors and check whether pupils can correct them.
 
-## The standard code set (teach these first)
+## Primary mode — check level and taught target first
 
-| Code | Meaning | Example error |
+Follow the [shared curriculum gate](../../curriculum/GATE.md). Ask the teacher for level and section if missing, and remove identifying details before using pupil work. Do not give a pupil a correction they have not been taught.
+
+| Code | Meaning | Primary example (use only in a matching taught section) |
 |---|---|---|
-| Sp | Spelling | *becouse* → because |
-| Gr | Grammar (verb form/tense) | *He go* → He goes |
-| T | Wrong tense | *Yesterday I go* → went |
-| WO | Word order | *I very like it* → I like it very much |
-| WW | Wrong word | *I did a photo* → took |
-| ^ | Missing word | *She is teacher* → a teacher |
-| X | Extra word | *I am agree* → I agree |
-| P | Punctuation | *where are you* → ? |
-| Cap | Capital letter | *algeria* → Algeria |
-| Prep | Wrong preposition | *married with* → to |
-| Art | Article a/an/the | *I saw a elephant* → an |
-| Pl | Plural | *two childs* → children |
-| ? | Meaning unclear — rewrite | — |
-| VF | Verb form after modal/to | *can to swim* → can swim |
+| Sp | Spelling | modher → mother (3PS Family) |
+| Cap | Capital letter | this is my mother. → This is my mother. |
+| P | Punctuation | This is my mother → This is my mother. |
+| ^ | Missing word | This my mother. → This is my mother. |
+| Gr | Taught language chunk | This are my mother. → This is my mother. (if this frame is taught) |
 
-For primary pupils (3–5PS) use only 5 codes: Sp, Cap, P, ^, Gr.
-Add the rest from middle school upward. Never introduce more than
-5 new codes at once.
+Teach a few codes using a model, then use only those the pupil understands. For 3PS copying/tracing and emergent writers, one or two modelled corrections are enough. No past-tense correction system in primary; no ability modal, and no can/can't in 3PS/4PS pupil work. Primary 5PS can only for taught requests.
+
+## Older-learner mode (middle school or above; separate)
+
+Use the teacher's verified taught programme before adding T (tense), WO (word order), WW (word choice), X (extra word), Prep (preposition), Art (article), Pl (plural), VF (verb form) and ? (meaning unclear). Do not apply the middle-school code inventory to primary. Do not infer a child's age or level from their error.
 
 ## How to mark with codes
 
 1. Underline the error — do not write the correction.
 2. Write the code in the margin on the same line.
-3. Maximum 8–10 codes per piece. More than that demoralises;
-   choose the errors linked to recent lessons first.
-4. End with one genuine strength, specific: "Great use of
-   'because' in line 3" — not "Good work".
+3. Use at most 2–3 codes for primary beginners; for older learners choose a manageable subset linked to the taught lesson.
+4. End with one genuine strength, specific: "Your family sentence has the right frame" — not "Good work".
 5. Give a code count, not just a mark: "7 codes: 3×Gr, 2×Sp…"
    Pupils track their own most-frequent code over the term.
 
@@ -54,27 +46,21 @@ Add the rest from middle school upward. Never introduce more than
 5. Pupils write their "code to beat" at the top of the next piece:
    "Last time: 3×Gr. Target: 1×Gr."
 
-## Arabic explanations for pupils
+## Worked primary example — 3PS Family
 
-Give the code table bilingually so beginners are not lost:
+Anonymous pupil sentence: "this is my modher."
 
-- Sp = خطأ في الإملاء · Gr = خطأ في القواعد · T = الزمن غلط
-- WO = ترتيب الكلمات · WW = كلمة غلط · ^ = كلمة ناقصة
-- X = كلمة زائدة · P = علامات الترقيم · Cap = حرف كبير
-- Prep = حرف جر غلط · Art = a/an/the · Pl = الجمع
+- Mark Cap at "this" and Sp at "modher". There is no missing punctuation: the full stop is present.
+- Code count: 2 (one Cap, one Sp). Strength: correct family sentence frame.
+- Pupil-facing: model a capital letter and the taught word using an English picture/word card. Give the pupil time to fix both; then recheck.
+- Teacher-only corrected line: "This is my mother."
+- Follow-up: compare mother and father, copy the taught word once, then use the same sentence frame.
 
-## Worked example
-
-Pupil sentence: *"yesterday i go to the market with my mother and
-we buyed many thing"*
-
-Marked: Cap (yesterday), Cap (i), T (go), T/Gr (buyed), Pl (thing)
-→ 5 codes. Pupil rewrite: "Yesterday I went to the market with my
-mother and we bought many things." The pupil did the thinking.
+Primary pupil-facing code legends and materials are English-only. If the teacher requests an Arabic/Darija explanation, provide it as a separate teacher note, not on the pupil sheet.
 
 ## When NOT to use codes
 
-- Very weak pupils who cannot self-correct yet: correct directly,
+- Pupils who are not yet ready to self-correct: model directly,
   but only 3 errors, and have them copy the corrected sentences.
 - Exam conditions / official marking: follow the official scale
   (see the `exam-maker` skill).
@@ -92,8 +78,7 @@ mother and we bought many things." The pupil did the thinking.
 
 ## Quality rules
 
-- Never code an error the pupil has never been taught; either
-  ignore it or correct it directly with a note.
+- Never assign a code for an untaught form; flag it privately for the teacher or model an in-scope alternative.
 - Be consistent: same error, same code, every time.
 - If meaning is genuinely unclear, use ? and ask — do not guess
   and "correct" a sentence into something the pupil didn't mean.

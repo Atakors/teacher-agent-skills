@@ -24,10 +24,10 @@ complete sentence: "There is a library next to the office."
 | Pre | 10' | Draw a simple school map on the board: gate, playground in the middle, buildings around it, no labels yet. Elicit: "What's this? Where do we eat? Where do we read?" Pre-teach max 5 facilities with quick sketches, pointing and mime (eating in the canteen; books in the library). Pupils copy the blank map into notebooks. No projector needed — the board map is the material. | Guess, repeat new words, copy the map | Whole class |
 | During | 25' | Two rounds. Round 1 (15 min) — label the map together. Model: "There is a library next to the office. There are classrooms opposite the playground." Drill choral → half-class, pointing at the map. Phonics minute: model the voiced /ð/ in *the library, the staffroom, the office*: tongue tip lightly between teeth, voice on. Say the phrases while pointing to the map; pupils listen, repeat and identify the recurring sound. Round 2 (10 min) — pair task: pupil A points at a place on their map, pupil B says the sentence; swap. Monitor with notebook, note 3 errors (expect *there is classrooms*, missing *a*). | Label maps; drill; phonics listening game; pair map talk | Pairs |
 | Post | 15' | Pupils label their own map from memory and write 2 sentences about their real school: "There is a … next to the …" 4 volunteers read aloud / play roles: one is a new pupil, one shows the school ("This is the canteen. It is opposite the garden."). Delayed correction of noted errors on the board. Exit check: exactly 3 questions (below). | Write, read, role-play, correct, answer exit check | Individual → pairs |
-| Buffer | 3' | Built-in slack for transitions and overrun (map copying always takes longer than planned). If unused, extend the Post role-play — never start a new activity. | Finish writing / extra role-play round | — |
 | Wrap-up | 2' | Emoji self-rating 😀 😐 😟 and one location sentence; set homework | Self-rate | Whole class |
+| Buffer | 3' | Reserve for transitions or overrun anywhere in the lesson, listed last for accounting. If unused, extend Post role-play before wrap-up; never start a new activity. | Finish writing / extra role-play round | — |
 
-Timings: 5 + 10 + 25 + 15 + 3 (buffer) + 2 = 60'.
+Timings: 5 + 10 + 25 (15 + 10) + 15 + 2 + 3 (reserve) = 60'.
 
 Differentiation:
 - 🌱 Support: word bank + sentence frame stay on the board
