@@ -12,6 +12,9 @@ Algerian dialect, and BEM-style exams with marking scales.
 Built by **[aitadz](https://aitadz.pro)** 🇩🇿 — AI Teacher Assistant,
 for teachers who have 40 pupils, one board, and no time.
 
+**[⬇ Download Teacher Agent Skills v1.2.1 (ZIP)](https://github.com/Atakors/teacher-agent-skills/releases/download/v1.2.1/teacher-agent-skills-v1.2.1.zip)** · [Quick-start guide](QUICKSTART.md) · [Release notes](https://github.com/Atakors/teacher-agent-skills/releases/tag/v1.2.1)
+
+
 ---
 
 ## Why this exists

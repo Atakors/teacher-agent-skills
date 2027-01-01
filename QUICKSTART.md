@@ -4,7 +4,9 @@ No coding is required for the ordinary ChatGPT workflow. The pack is free and op
 
 ## 1. Download and extract
 
-Open [Teacher Agent Skills on GitHub](https://github.com/Atakors/teacher-agent-skills), click **Code → Download ZIP**, then extract the ZIP (Windows: right-click → Extract All; Mac: double-click). Keep **skills/** and **curriculum/** together: the skills contain the teaching workflows and curriculum provides the grade, term, sequence and section rules.
+Click **[Download Teacher Agent Skills v1.2.1 (ZIP)](https://github.com/Atakors/teacher-agent-skills/releases/download/v1.2.1/teacher-agent-skills-v1.2.1.zip)** to get the tested release. Then extract the ZIP (Windows: right-click → Extract All; Mac: double-click). Keep **skills/** and **curriculum/** together: the skills contain the teaching workflows and curriculum provides the grade, term, sequence and section rules.
+
+For later versions, check the [latest release](https://github.com/Atakors/teacher-agent-skills/releases/latest) and download the named ZIP under **Assets**. GitHub's **Code → Download ZIP** is an alternative source snapshot, not the tested release asset.
 
 ## 2. Easiest route: ordinary ChatGPT
 
@@ -75,6 +77,6 @@ Never nest `curriculum/curriculum/` or `skills/skills/`. Restart or reopen the a
 
 ## 6. Update
 
-Download the newest ZIP when a version changes. Back up your customisations, replace only these eight skill folders and their curriculum files, keep your other skills/configuration, and verify that no folder was nested. Reopen the app.
+Download the named ZIP from the [latest release](https://github.com/Atakors/teacher-agent-skills/releases/latest) when a version changes. Back up your customisations, replace only these eight skill folders and their curriculum files, keep your other skills/configuration, and verify that no folder was nested. Reopen the app.
 
 Platform references: [Claude Code skills](https://code.claude.com/docs/en/skills) · [Cursor skills](https://cursor.com/docs/context/skills) · [Codex skills](https://developers.openai.com/codex/skills). Platform features and account requirements can change.
