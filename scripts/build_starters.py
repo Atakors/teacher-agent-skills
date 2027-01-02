@@ -7,7 +7,7 @@ from pathlib import Path
 import yaml
 
 ROOT=Path(__file__).resolve().parents[1]
-VERSION='1.4.1'
+VERSION='1.4.2'
 SKILLS=('lesson-plan-dz','exit-ticket','worksheet-maker','pronunciation-drill',
         'correction-codes','classroom-management','teacher-content','exam-maker',
         'remediation-planner','flashcards-maker','listening-designer','speaking-missions')

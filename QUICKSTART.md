@@ -2,7 +2,7 @@
 
 No coding is required for the ordinary ChatGPT workflow. The pack is free and open source; the AI app you use may have separate access or usage requirements.
 
-> v1.4.1 quick-start. Teacher review remains essential; actual classroom and native-agent trials are pending.
+> v1.4.2 quick-start. Teacher review remains essential; actual classroom and native-agent trials are pending.
 
 ## 1. Download and extract
 

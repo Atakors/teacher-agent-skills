@@ -1,4 +1,4 @@
-Teacher Agent Skills v1.4.1 | 4PS | aitadz.pro
+Teacher Agent Skills v1.4.2 | 4PS | aitadz.pro
 One-file ordinary ChatGPT starter (manual context, not native installation).
 
 TEACHER: Attach this TXT once or paste its text. Start a normal request below:
@@ -1341,44 +1341,28 @@ is a failed exam.
 
 ## Choose the assessment mode before writing
 
-- Primary 3PS/4PS/5PS: use the current grade, taught sections, rubric and teacher-provided assessment specification. Do not apply BEM parts, 20-point total, written-expression grid, word limits or two-hour duration to primary. If format is not provided, label a short formative practice and clearly state proposed time and scoring; do not assert an official term-exam format. Include oral/listening, reading or writing only as taught, with a teacher-read script and key where listening is assessed. Keep pupil text English-only, with no translated glosses.
+- Primary 3PS/4PS/5PS: use the current grade, taught sections, rubric and teacher-provided assessment specification. Do not apply BEM parts, 20-point total, written-expression grid, word limits or BEM duration to primary. If format is not provided, label a short formative practice and clearly state proposed time and scoring; do not assert an official term-exam format. Include oral/listening, reading or writing only as taught, with a teacher-read script and key where listening is assessed. Keep pupil text English-only, with no translated glosses.
 - Middle school: use the teacher's current verified programme and assessment specification; without it, offer a clearly labelled practice paper, not a claim of the official format.
 
 ## BEM-style practice (Algerian middle school, 4AM only)
 
-Illustrative practice skeleton: 20 points, 2 hours, three parts. Verify the current official specification before calling it exact:
+Use the observed **2026** English paper as a historical precedent, not the confirmed 2027 format. The [2026 paper and marking scan](https://examsdz.dziriapps.com/api/pdfs/ddec3a11-f3b2-4301-a298-d641e95e9db0) shows 90 minutes and 20 points in **two numbered parts**. Part I contains two subsections: reading (7) and mastery of language (7). Part II is integration (6).
 
-### Part One: Reading Comprehension (7 pts)
-- Text: 120–160 words, one clear topic (environment, technology,
-  health, school life, a biography). Original text — never copy
-  a published BEM text verbatim.
-- Task 1: comprehension questions (true/false, answer questions,
-  fill a table) — answers must be findable in the text.
-- Task 2: lexical work — synonyms/antonyms from the text,
-  reference words (what do "it/they" refer to?).
+### Part I — 14 points
 
-### Part Two: Mastery of Language (7 pts)
-- Grammar in context, not isolated tricks: supply the correct
-  form, rewrite sentences (passive, reported speech, conditionals,
-  relative clauses — only what 4AM covers).
-- Pronunciation: classify words by final -s / -ed sounds or
-  stress pattern.
-- One task must test sentence-level production, not only choice.
+**A. Reading comprehension — 7 points.** The 2026 task groups were worth 3 + 2 + 2. Use an original level-appropriate text, unambiguous evidence-based comprehension and lexical tasks. Do not impose a fixed text length unless the applicable specification states it; use a teacher-selected length otherwise.
 
-### Part Three: Written Expression (6 pts)
-- Topic linked to the text's theme, with guiding cues
-  (3–4 bullet prompts) so learners needing support can start.
-- Length guidance: 80–100 words for BEM.
-- State the marking grid in the key (below).
+**B. Mastery of language — 7 points.** The 2026 task groups were worth 2 + 3 + 2. Test only confirmed taught vocabulary, grammar and pronunciation in context. Do not import resources from another grade or sequence.
+
+### Part II — Integration — 6 points
+
+Write an original contextualized problem-solving situation with clear cues. The 2026 question did not print a mandatory word count. Do not present an arbitrary word quota as an official BEM requirement. Use a teacher-selected practice target only if explicitly labelled; see historical marking grid below.
 
 ## Level adaptations
 
-- 1AM–3AM term tests: same skeleton, shorter text (80–120
-  words), grammar limited to the term's programme, written
-  expression 40–70 words with more scaffolding.
+- 1AM–3AM term tests: use the teacher's verified current level-specific scope, assessment format, duration and scoring. Do not reuse the 4AM BEM skeleton by default. Without a current specification, ask for it or offer a clearly labelled practice with proposed time and marks; do not certify official alignment.
 - Primary: use the separate primary mode; only taught skills and simple task instructions, no metalanguage.
-- Always ask or assume: level, term, structures covered.
-  State assumptions at the top. Never test untaught grammar.
+- Confirm explicit grade, term or sequence, taught targets and purpose; label any assumptions. If the grade's programme is missing, ask for the applicable source or offer a conditional draft. Never test untaught grammar.
 
 ## Curriculum gate — primary term exams (mandatory)
 
@@ -1419,18 +1403,17 @@ comes from new combinations of taught material.
 
 ## Answer key + marking scale (always deliver)
 
-For every task: independently solve the task; list exact answers, acceptable variants, points per item and partial-credit rules. In primary, score the actual taught objective using the supplied or explicitly proposed scale. The following is an illustrative BEM-style written-expression grid only; verify the current official rubric:
+For every task: independently solve the task; list exact answers, acceptable variants, points per item and partial-credit rules. In primary, score the actual taught objective using the supplied or explicitly proposed scale. The following historical integration grid is from the 2026 BEM correction scan; it is not a claim about the 2027 rubric:
 
 | Criterion | Points |
-|---|---|
-| Relevance to topic + cues covered | 1.5 |
-| Organisation (intro/body/conclusion, linkers) | 1.5 |
-| Grammar accuracy (taught structures) | 1.5 |
-| Vocabulary range + spelling | 1.0 |
-| Presentation / length respected | 0.5 |
+|---|---:|
+| Relevance | 2 |
+| Coherence | 1.5 |
+| Appropriate use of language | 1.5 |
+| Excellence | 1 |
+| Total | 6 |
 
-Add marking guidance: "Do not deduct twice for the same repeated
-error" and "A memorised off-topic paragraph caps at 2/6".
+Describe how actual answers earn the verified criteria. Do not invent a fixed penalty or off-topic cap, length requirement, or marking rule. Confirm the current official instructions for consequential exams.
 
 ## Fairness checklist (run before delivering)
 
@@ -1444,7 +1427,7 @@ error" and "A memorised off-topic paragraph caps at 2/6".
 
 ## v1.3 assessment construction and independent solve
 
-For primary, use the [section index](../../curriculum/section-targets.yaml) and supplied taught objectives. Build a blueprint (task ID, assessed objective, skill, marks, answer evidence, expected time) before drafting. Primary 3PS should be image/word and taught handwriting or oral/listening as appropriate; 4PS use short reading and form/copy targets; 5PS use section-specific approximate reading and written-message targets. For teacher-read listening, include an exact script and permitted repetitions in the teacher key. Never import BEM tasks, word counts or marking rubric. If an official exam is requested, require current verified specification; otherwise label a practice assessment. BEM mode requires current source or teacher-provided format, not a generic marking split presented as authoritative.
+For primary, use the [section index](../../curriculum/section-targets.yaml) and supplied taught objectives. Build a blueprint (task ID, assessed objective, skill, marks, answer evidence, expected time) before drafting. Primary 3PS should be image/word and taught handwriting or oral/listening as appropriate; 4PS use short reading and form/copy targets; 5PS use section-specific approximate reading and written-message targets. For teacher-read listening, include an exact script and permitted repetitions in the teacher key. Never import BEM tasks, word counts or marking rubric. If an official exam is requested, require current verified specification; otherwise label a practice assessment. BEM mode requires a current verified source or teacher-provided format for claims about the current exam; otherwise label the cited 2026 historical-pattern practice explicitly. Never present a generic marking split as authoritative.
 
 Solve each pupil task without looking at the draft key. For diagrams, check positions after layout. Validate every point total and all acceptable variants, remove independent-answer leakage, keep blank answer spaces and put the key on separate pages. If file tools are available, render and visually inspect the exam and key before calling it print-ready; otherwise deliver a text draft with honest limitations.
 
@@ -1453,7 +1436,7 @@ Solve each pupil task without looking at the draft key. For diagrams, check posi
 1. Exam paper (clean, print-ready, header: school/level/date/
    duration placeholders)
 2. Answer key with per-item points
-3. Marking scale appropriate to the specified grade/mode (BEM grid only for verified BEM-style practice)
+3. Marking scale appropriate to the specified grade/mode (historical 2026 BEM grid only for explicitly labelled 4AM historical practice or a confirmed current format)
 4. Teacher notes: what each part tests, expected difficulty,
    common errors to anticipate
 

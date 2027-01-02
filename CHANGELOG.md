@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.2 — assessment guidance patch
+
+- Corrected the historical 2026 BEM duration (90 minutes), two-part paper, 7+7+6 marking and integration criteria. No invented fixed writing quota or off-topic cap.
+- 1AM–3AM require their own assessment specifications; primary scope remains unchanged. No current 2027 BEM specification claimed.
+- Regenerated the three grade-specific starters; the v1.4.1 tag, ZIP, counts and pilot dashboard remain intact.
+
 ## v1.4.1 — public pilot release
 
 - Added 16 realistic review fixtures spanning all 12 workflows, plus an offline pass/fail/not-tested dashboard and anonymous review export/import.

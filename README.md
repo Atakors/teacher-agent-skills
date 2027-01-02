@@ -1,6 +1,6 @@
 # 🐸 Teacher Agent Skills
 
-> **v1.4.1 — public release for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
+> **v1.4.2 — assessment guidance patch for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
 
 ### Turn any AI agent into an Algerian English teacher's assistant.
 
@@ -31,8 +31,7 @@ Generic AI writes generic lessons. It doesn't know that:
   — and the lesson still has to work.
 - Teachers comment on posts written in **their dialect**, in a
   staff-room voice — not in brand-speak with hashtag spam.
-- A typical BEM-style practice framework uses **20 points, 3 parts, 2 hours** (verify the current official specification) — and the marking
-  scale matters as much as the questions.
+- The [2026 English BEM paper and correction](https://examsdz.dziriapps.com/api/pdfs/ddec3a11-f3b2-4301-a298-d641e95e9db0) used **90 minutes, 20 points, two numbered parts**: Part I reading (7) and language (7), Part II integration (6). This is a historical precedent, not a verified 2027 specification.
 
 These skills encode that knowledge as instructions any agent can
 follow. The pack is free and open source. Your chosen AI app may require an account or have usage limits.
@@ -48,7 +47,7 @@ follow. The pack is free and open source. Your chosen AI app may require an acco
 | [`worksheet-maker`](skills/worksheet-maker/SKILL.md) | Printable A4 worksheets, 3 levels on one page, answer key included |
 | [`classroom-management`](skills/classroom-management/SKILL.md) | Attention signals, noise routines, exact scripts in English + Arabic |
 | [`teacher-content`](skills/teacher-content/SKILL.md) | Dialect Facebook posts, utility tips, captions — hooks without engagement bait |
-| [`exam-maker`](skills/exam-maker/SKILL.md) | BEM-style exams (20 pts, 3 parts) + answer key + marking grid |
+| [`exam-maker`](skills/exam-maker/SKILL.md) | Level-specific assessment, historical 4AM BEM practice, answer key and marking grid |
 | [`remediation-planner`](skills/remediation-planner/SKILL.md) | Anonymous evidence to targeted five-minute re-teach and recheck |
 | [`flashcards-maker`](skills/flashcards-maker/SKILL.md) | Guide-scoped picture/word cards and classroom retrieval |
 | [`listening-designer`](skills/listening-designer/SKILL.md) | Teacher-read scripts, actual listening picture choices and separate key |
@@ -211,6 +210,8 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 - ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
 
 ## Changelog
+
+**v1.4.2** — corrected historical BEM guidance in exam-maker, README and all three one-file starters. See [assessment patch QA](QA-v1.4.2.md). Primary curriculum and the existing pilot kit remain unchanged.
 
 **v1.4.1** — [teacher pilot kit](pilot/README.md), sixteen scenarios and an offline review dashboard; classroom trials and actual browser visual check remain pending. See [QA-v1.4.1-preview.md](QA-v1.4.1-preview.md).
 
