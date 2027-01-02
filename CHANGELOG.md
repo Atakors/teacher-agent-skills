@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.3 — illustrated flashcards patch
+
+- Teachers choose 1–9 flashcards per A4 page before creation; optional validated raster layout helper supports each density and either orientation, with no invented filler cards.
+- Use the actual available AI image-generation tool for requested picture cards; no SVG/programmatic object art fallback. Explicitly report host limits, use separate typed labels and inspect actual assets and final print pages.
+- Replaced the default School Objects demonstrator with original AI raster illustrations; updated reproducible sample renderer and grade starters. Retained the paid-resource catalogue, listening/speaking fixtures, curriculum, previous release assets and BEM guidance unchanged.
+
 ## v1.4.2 — assessment guidance patch
 
 - Corrected the historical 2026 BEM duration (90 minutes), two-part paper, 7+7+6 marking and integration criteria. No invented fixed writing quota or off-topic cap.

@@ -1,5 +1,5 @@
-"""Render the original line-art 3PS sample PDFs for flashcards, listening and A/B.
-No external graphics, voices or network. Requires reportlab. Inspect rendered pages
+"""Render the 3PS sample PDFs: flashcards use bundled, visually checked AI-generated JPEG artwork; listening and A/B retain the original line-art fixtures.
+No network or generation required to reproduce these examples. Requires reportlab. Inspect rendered pages
 and semantic keys before classroom use. These are educational examples, not commercial designs.
 """
 from pathlib import Path
@@ -69,7 +69,11 @@ def flashcards(path):
     for i,name in enumerate(OBJECTS):
         x=x0+(i%2)*(cw+10); y=ytop-(i//2+1)*ch-(i//2)*10
         box(c,x,y,cw,ch-8)
-        icon(c,name,x+cw/2,y+ch*.59, min(cw*.65,ch*.54))
+        asset=ROOT/"skills/flashcards-maker/examples/art"/(name+".jpg")
+        if not asset.is_file():
+            raise FileNotFoundError(f"Missing generated artwork {name}; do not substitute vector art")
+        size=min(cw*.89,ch*.70)
+        c.drawImage(str(asset),x+cw/2-size/2,y+ch*.59-size/2,width=size,height=size,preserveAspectRatio=True,anchor="c")
         text(c,x+cw/2,y+36,name,26,True,True)
     cut(c,W/2,M+40,W/2,ytop)
     cut(c,M,ytop-ch-4,W-M,ytop-ch-4)

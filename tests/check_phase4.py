@@ -32,7 +32,7 @@ check('fetch(' not in html and 'XMLHttpRequest' not in html and 'sendBeacon' not
 for lvl in ('3PS','4PS','5PS'):
  s=(R/'starters'/f'{lvl}.txt').read_text()
  check('do not run all twelve' in s and 'do not run all eight' not in s,f'{lvl} selection wording')
- check(s.startswith(f'Teacher Agent Skills v1.4.2 | {lvl}'),f'{lvl} pilot version')
+ check(s.startswith(f'Teacher Agent Skills v1.4.3 | {lvl}'),f'{lvl} pilot version')
 for lvl,rubric in [('3PS','I Listen & Repeat'),('3PS','I Read & Discover'),('4PS','I Read & Discover'),('4PS','I Play Roles'),('5PS','I Read & Understand')]:
  check(rubric in (R/'curriculum'/f'{lvl.lower()}.md').read_text(),f'{lvl} selected rubric {rubric}')
 # Enumerate complete class sizes 0..60, each count of achieved, and three

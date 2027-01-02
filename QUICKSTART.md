@@ -2,7 +2,7 @@
 
 No coding is required for the ordinary ChatGPT workflow. The pack is free and open source; the AI app you use may have separate access or usage requirements.
 
-> v1.4.2 quick-start. Teacher review remains essential; actual classroom and native-agent trials are pending.
+> v1.4.3 quick-start. Teacher review remains essential; actual classroom and native-agent trials are pending.
 
 ## 1. Download and extract
 
@@ -12,7 +12,7 @@ For later versions, check the [latest release](https://github.com/Atakors/teache
 
 ## 2. Easiest route: ordinary ChatGPT
 
-This is a manual context workflow, not native skill installation.
+This is a manual context workflow, not native skill installation. For flashcards select 1–9 cards per A4 page first; full pages follow your choice, and the final page contains only remaining words. For illustrated flashcards enable or choose an image-generation-capable ChatGPT session; request the actual image tool, then A4 PDF layout. If unavailable, the skill returns image prompts or a clearly labelled word-only draft, not SVG artwork.
 
 1. Open the extracted `starters/` folder. Choose one file: [3PS.txt](starters/3PS.txt), [4PS.txt](starters/4PS.txt), or [5PS.txt](starters/5PS.txt). Each file contains the curriculum for that grade, the shared gate, exact section page/phonics/literacy index, twelve skill instructions and the plain editable lesson template.
 2. Start a new ChatGPT chat. Attach **that one TXT file** using + / Add photos & files. If upload is unavailable or your quota is reached, paste the text instead. For long pasted context, send labelled parts in the same chat and ask it to wait until you finish; app access and limits vary.
@@ -69,7 +69,7 @@ Never nest `curriculum/curriculum/` or `skills/skills/`. Restart or reopen the a
 | teacher-content | Write a natural Algerian Darija post about wait time |
 | exam-maker | Create a labelled practice assessment using the verified grade and format |
 | remediation-planner | Use anonymous 3PS School Objects evidence to propose a five-minute re-teach |
-| flashcards-maker | Four picture-word cards for taught 3PS School Objects |
+| flashcards-maker | Four AI-illustrated picture-word cards for taught 3PS School Objects |
 | listening-designer | Three teacher-read School Objects listening items with separate key |
 | speaking-missions | A/B hidden-object partner cards with two asks and two answers each |
 

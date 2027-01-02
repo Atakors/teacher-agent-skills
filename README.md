@@ -1,6 +1,6 @@
 # 🐸 Teacher Agent Skills
 
-> **v1.4.2 — assessment guidance patch for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
+> **v1.4.3 — illustrated flashcards patch for teacher review.** Free and open source; not an official Ministry resource or a classroom-certified product. Actual native-agent and classroom trials remain pending.
 
 ### Turn any AI agent into an Algerian English teacher's assistant.
 
@@ -49,7 +49,7 @@ follow. The pack is free and open source. Your chosen AI app may require an acco
 | [`teacher-content`](skills/teacher-content/SKILL.md) | Dialect Facebook posts, utility tips, captions — hooks without engagement bait |
 | [`exam-maker`](skills/exam-maker/SKILL.md) | Level-specific assessment, historical 4AM BEM practice, answer key and marking grid |
 | [`remediation-planner`](skills/remediation-planner/SKILL.md) | Anonymous evidence to targeted five-minute re-teach and recheck |
-| [`flashcards-maker`](skills/flashcards-maker/SKILL.md) | Guide-scoped picture/word cards and classroom retrieval |
+| [`flashcards-maker`](skills/flashcards-maker/SKILL.md) | Guide-scoped AI-illustrated picture/word cards and classroom retrieval |
 | [`listening-designer`](skills/listening-designer/SKILL.md) | Teacher-read scripts, actual listening picture choices and separate key |
 | [`speaking-missions`](skills/speaking-missions/SKILL.md) | Complementary A/B pair clues, role swapping and teacher reveal |
 
@@ -210,6 +210,8 @@ and a tired teacher named Mr. Milo Hart (and Gerald the frog 🐸).
 - ✈️ Telegram: [t.me/aitadz](https://t.me/aitadz)
 
 ## Changelog
+
+**v1.4.3** — flashcards let teachers choose 1–9 per A4 page and use the actual available AI image tool, not programmatic artwork; the sample uses real generated raster images. See [flashcard QA](QA-v1.4.3.md).
 
 **v1.4.2** — corrected historical BEM guidance in exam-maker, README and all three one-file starters. See [assessment patch QA](QA-v1.4.2.md). Primary curriculum and the existing pilot kit remain unchanged.
 
